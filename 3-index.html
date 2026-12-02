@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff4d6">
+<title>حلبة الأسئلة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="top"><div class="logo">حلبة <b>الأسئلة</b><span class="dot"></span></div><div id="roomtag" class="hidden"></div></header>
+
+  <main>
+  <!-- HOME -->
+  <section id="s-home" class="screen">
+    <div class="hero">
+      <h1>اتحدّى صحابك<br><span>في حلبة الأسئلة</span></h1>
+      <p>اعمل غرفة، ابعت الكود، وابدأوا. لحد ١٠ لاعبين.</p>
+    </div>
+    <label class="field">اسمك<input id="name" maxlength="16" placeholder="اكتب اسمك" autocomplete="off"></label>
+    <div class="row2">
+      <button class="btn big pop-a" id="btn-create">اعمل غرفة</button>
+      <button class="btn big pop-b" id="btn-join">ادخل بكود</button>
+    </div>
+    <div id="joinbox" class="card hidden">
+      <label class="field">كود الغرفة<input id="code" maxlength="5" class="codein" placeholder="•••••" autocomplete="off" autocapitalize="characters"></label>
+      <button class="btn pop-b" id="btn-join-go">انضم</button>
+    </div>
+  </section>
+
+  <!-- CREATE -->
+  <section id="s-create" class="screen hidden">
+    <h2>إعدادات الغرفة</h2>
+    <div class="lbl">المجال</div>
+    <div id="cats" class="cats"></div>
+    <div class="lbl">الصعوبة</div>
+    <div class="seg" id="diffseg"><button data-v="e" class="on">سهل (متوسط)</button><button data-v="h">صعب جدًا</button></div>
+    <div class="lbl">عدد الأسئلة</div>
+    <div class="seg" id="nseg"><button data-v="5">٥</button><button data-v="10" class="on">١٠</button><button data-v="15">١٥</button><button data-v="20">٢٠</button><button data-v="30">٣٠</button></div>
+    <div class="lbl">وقت السؤال (ثانية)</div>
+    <div class="seg" id="tseg"><button data-v="10">١٠</button><button data-v="15">١٥</button><button data-v="20" class="on">٢٠</button><button data-v="30">٣٠</button></div>
+    <div class="row2"><button class="btn ghost" data-go="home">رجوع</button><button class="btn big pop-a" id="btn-create-go">إنشاء الغرفة</button></div>
+  </section>
+
+  <!-- LOBBY -->
+  <section id="s-lobby" class="screen hidden">
+    <div class="codecard">
+      <div class="small">كود الغرفة</div>
+      <div id="bigcode" class="bigcode">-----</div>
+      <button class="btn mini" id="btn-copy">انسخ الكود</button>
+      <button class="btn mini" id="btn-share">شارك</button>
+    </div>
+    <div id="lobbyinfo" class="chips"></div>
+    <div class="lbl">اللاعبين <span id="pcount"></span></div>
+    <ul id="plist" class="plist"></ul>
+    <div id="hostctl" class="hidden">
+      <details class="card"><summary>تعديل الإعدادات</summary>
+        <div class="lbl">المجال</div><div id="cats2" class="cats"></div>
+        <div class="lbl">الصعوبة</div><div class="seg" id="diffseg2"><button data-v="e">سهل (متوسط)</button><button data-v="h">صعب جدًا</button></div>
+        <div class="lbl">عدد الأسئلة</div><div class="seg" id="nseg2"><button data-v="5">٥</button><button data-v="10">١٠</button><button data-v="15">١٥</button><button data-v="20">٢٠</button><button data-v="30">٣٠</button></div>
+        <div class="lbl">الوقت</div><div class="seg" id="tseg2"><button data-v="10">١٠</button><button data-v="15">١٥</button><button data-v="20">٢٠</button><button data-v="30">٣٠</button></div>
+      </details>
+      <button class="btn big pop-a" id="btn-start">ابدأ اللعبة</button>
+    </div>
+    <div id="waitHost" class="muted hidden">مستنيين المضيف يبدأ اللعبة…</div>
+    <button class="btn ghost" id="btn-leave">اخرج من الغرفة</button>
+  </section>
+
+  <!-- GAME -->
+  <section id="s-game" class="screen hidden">
+    <div class="gtop"><span id="qnum"></span><span id="ansinfo" class="small"></span><span id="myscore" class="score"></span></div>
+    <div class="timer"><i id="tbar"></i><b id="tnum"></b></div>
+    <div id="qtext" class="qtext"></div>
+    <div id="choices" class="choices"></div>
+    <div id="revealbox" class="hidden">
+      <div id="gainmsg" class="gain"></div>
+      <ol id="mini" class="mini"></ol>
+      <button class="btn pop-b" id="btn-next">السؤال التالي</button>
+      <div id="autonext" class="small muted">السؤال الجاي كمان ثواني…</div>
+    </div>
+  </section>
+
+  <!-- DONE -->
+  <section id="s-done" class="screen hidden">
+    <h2>النتيجة النهائية</h2>
+    <div id="podium" class="podium"></div>
+    <ol id="board" class="mini"></ol>
+    <button class="btn big pop-a hidden" id="btn-again">العب تاني</button>
+    <button class="btn ghost" id="btn-leave2">اخرج</button>
+  </section>
+  </main>
+</div>
+
+<!-- CHAT -->
+<button id="chatfab" class="fab hidden" aria-label="الشات"><svg viewBox="0 0 24 24" width="28" height="28" fill="#fff" stroke="#1d1630" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span id="badge" class="badge hidden">0</span></button>
+<div id="chatpop" class="chatpop hidden">
+  <div class="chathead"><b>شات الغرفة</b><button id="chatclose" aria-label="إغلاق">✕</button></div>
+  <div id="chatmsgs" class="chatmsgs"></div>
+  <form id="chatform"><input id="chatin" maxlength="200" placeholder="اكتب رسالة…" autocomplete="off"><button class="btn mini pop-b">إرسال</button></form>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>

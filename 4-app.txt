@@ -1,0 +1,137 @@
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const ICO = {"all": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18\"/></svg>", "science": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3\"/><path d=\"M8 15h8\"/></svg>", "living": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 19c0-8 5-14 15-14 0 10-6 15-14 15\"/><path d=\"M5 19c3-5 6-8 10-10\"/></svg>", "geo": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>", "nature": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 20l6-10 4 6 3-4 5 8z\"/><circle cx=\"17\" cy=\"6\" r=\"2\"/></svg>", "history": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M3 10l9-6 9 6z\"/></svg>"};
+const CATS = [['all','كل المجالات'],['science','طب وعلوم'],['living','كائنات حية'],['geo','جغرافيا'],['nature','طبيعة'],['history','تاريخ']];
+const COLORS = ['#ff5c4d','#16c2a3','#ffc83d','#7b5cff','#ff9bb0','#6ec1ff','#ff9f43','#a3e635','#f472b6','#34d399'];
+const LET = ['أ','ب','ج','د'];
+let ws, me = null, room = null, curQ = null, myAns = -1, tick = null, unread = 0, chatOpen = false, mySettings = { cat: 'all', diff: 'e', n: 10, time: 20 };
+const nm = $('#name'); nm.value = localStorage.getItem('qname') || '';
+
+function toast(t) { const e = $('#toast'); e.textContent = t; e.classList.remove('hidden'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.add('hidden'), 2800); }
+function show(id) { $$('.screen').forEach(s => s.classList.add('hidden')); $('#s-' + id).classList.remove('hidden'); window.scrollTo(0, 0); }
+function connect(cb) {
+  if (ws && ws.readyState <= 1) { if (ws.readyState === 1) cb && cb(); else ws.addEventListener('open', () => cb && cb(), { once: true }); return; }
+  ws = new WebSocket((location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host);
+  ws.onopen = () => { const t = sessionStorage.getItem('qtoken'); if (t && !me) send({ t: 'resume', token: t }); cb && cb(); };
+  ws.onmessage = e => handle(JSON.parse(e.data));
+  ws.onclose = () => { if (sessionStorage.getItem('qtoken')) { toast('الاتصال انقطع، بنحاول نرجع…'); setTimeout(() => connect(), 1500); } };
+}
+const send = o => ws && ws.readyState === 1 && ws.send(JSON.stringify(o));
+
+function cats(el, key, onPick) {
+  el.innerHTML = CATS.map(c => `<button class="cat" data-v="${c[0]}"><span class="e">${ICO[c[0]]}</span>${c[1]}</button>`).join('');
+  const mark = () => $$('#' + el.id + ' .cat').forEach(b => b.classList.toggle('on', b.dataset.v === mySettings[key]));
+  el.onclick = e => { const b = e.target.closest('.cat'); if (!b) return; mySettings[key] = b.dataset.v; mark(); onPick && onPick(); };
+  mark();
+}
+function seg(id, key, onPick) {
+  const el = $(id);
+  const mark = () => $$(id + ' button').forEach(b => b.classList.toggle('on', String(mySettings[key]) === b.dataset.v));
+  el.onclick = e => { const b = e.target.closest('button'); if (!b) return; mySettings[key] = key === 'diff' ? b.dataset.v : +b.dataset.v; mark(); onPick && onPick(); };
+  mark();
+}
+const pushSettings = () => send({ t: 'settings', ...mySettings });
+cats($('#cats'), 'cat'); seg('#diffseg', 'diff'); seg('#nseg', 'n'); seg('#tseg', 'time');
+
+function needName() { const v = nm.value.trim(); if (!v) { toast('اكتب اسمك الأول'); nm.focus(); return null; } localStorage.setItem('qname', v); return v; }
+$('#btn-create').onclick = () => { if (needName()) show('create'); };
+$('#btn-join').onclick = () => { $('#joinbox').classList.toggle('hidden'); $('#code').focus(); };
+$$('[data-go]').forEach(b => b.onclick = () => show(b.dataset.go));
+$('#btn-create-go').onclick = () => { const name = needName(); if (name) connect(() => send({ t: 'create', name, ...mySettings })); };
+$('#btn-join-go').onclick = () => { const name = needName(); const code = $('#code').value.trim().toUpperCase(); if (name && code.length === 5) connect(() => send({ t: 'join', name, code })); else if (name) toast('الكود لازم يكون ٥ حروف'); };
+$('#code').addEventListener('keydown', e => { if (e.key === 'Enter') $('#btn-join-go').click(); });
+$('#btn-start').onclick = () => send({ t: 'start', solo: room && room.players.length < 2 && confirm('انت لوحدك في الغرفة. تبدأ للتجربة؟') });
+$('#btn-next').onclick = () => send({ t: 'skip' });
+$('#btn-again').onclick = () => send({ t: 'again' });
+const leave = () => { send({ t: 'leave' }); };
+$('#btn-leave').onclick = leave; $('#btn-leave2').onclick = leave;
+$('#btn-copy').onclick = () => { navigator.clipboard && navigator.clipboard.writeText(room.code); toast('تم نسخ الكود'); };
+$('#btn-share').onclick = () => { const t = 'تعالى العب معايا في حلبة الأسئلة! كود الغرفة: ' + room.code + '\n' + location.origin; if (navigator.share) navigator.share({ text: t }).catch(() => {}); else { navigator.clipboard && navigator.clipboard.writeText(t); toast('تم نسخ الدعوة'); } };
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const col = id => COLORS[parseInt(id.slice(0, 4), 16) % COLORS.length];
+const avatar = p => `<span class="av" style="background:${col(p.id)}">${esc([...p.name][0])}</span>`;
+const ar = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+
+function renderRoom() {
+  if (!room) return;
+  $('#roomtag').textContent = room.code; $('#roomtag').classList.remove('hidden');
+  $('#bigcode').textContent = room.code;
+  $('#lobbyinfo').innerHTML = [room.catName, room.diff === 'h' ? 'صعب جدًا' : 'سهل (متوسط)', ar(room.n) + ' سؤال', ar(room.time) + ' ثانية'].map(x => `<span class="chip">${x}</span>`).join('');
+  $('#pcount').textContent = `(${ar(room.players.length)}/١٠)`;
+  const isHost = room.host === me;
+  $('#plist').innerHTML = room.players.map(p => `<li class="${p.online ? '' : 'off'}">${p.id === room.host ? '<span class="crown"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z" fill="#ffc83d" stroke="#1d1630" stroke-width="2" stroke-linejoin="round"/></svg></span>' : ''}${avatar(p)}<span>${esc(p.name)}${p.id === me ? ' (انت)' : ''}</span>${isHost && p.id !== me ? `<button class="kick" data-k="${p.id}" title="طرد">✕</button>` : ''}</li>`).join('');
+  $$('.kick').forEach(b => b.onclick = () => send({ t: 'kick', id: b.dataset.k }));
+  $('#hostctl').classList.toggle('hidden', !isHost); $('#waitHost').classList.toggle('hidden', isHost);
+  Object.assign(mySettings, { cat: room.cat, diff: room.diff, n: room.n, time: room.time });
+  if (isHost) { cats($('#cats2'), 'cat', pushSettings); seg('#diffseg2', 'diff', pushSettings); seg('#nseg2', 'n', pushSettings); seg('#tseg2', 'time', pushSettings); }
+  const mp = room.players.find(p => p.id === me); if (mp) $('#myscore').textContent = ar(mp.score);
+  $('#btn-next').classList.toggle('hidden', !isHost);
+}
+function handle(m) {
+  switch (m.t) {
+    case 'err': toast(m.text); break;
+    case 'joined': me = m.id; sessionStorage.setItem('qtoken', m.token); $('#chatfab').classList.remove('hidden'); show('lobby'); break;
+    case 'gone': sessionStorage.removeItem('qtoken'); break;
+    case 'room': room = m.room; renderRoom(); break;
+    case 'lobby': show('lobby'); break;
+    case 'q': startQ(m); break;
+    case 'ack': break;
+    case 'answered': $('#ansinfo').textContent = 'جاوب ' + ar(m.count) + ' من ' + ar(room.players.length); break;
+    case 'reveal': doReveal(m); break;
+    case 'done': finish(m); break;
+    case 'kicked': toast('تم طردك من الغرفة'); reset(); break;
+    case 'left': reset(); break;
+    case 'chathist': $('#chatmsgs').innerHTML = ''; m.msgs.forEach(addMsg); unread = 0; badge(); break;
+    case 'chat': addMsg(m); if (!chatOpen && m.id !== me) { unread++; badge(); } break;
+    case 'sys': sysMsg(m.text); break;
+  }
+}
+function reset() { me = null; room = null; sessionStorage.removeItem('qtoken'); $('#roomtag').classList.add('hidden'); $('#chatfab').classList.add('hidden'); $('#chatpop').classList.add('hidden'); chatOpen = false; clearInterval(tick); show('home'); }
+
+function startQ(m) {
+  curQ = m; myAns = m.answered != null ? m.answered : -1;
+  show('game'); $('#revealbox').classList.add('hidden');
+  $('#qnum').textContent = `سؤال ${ar(m.i + 1)} من ${ar(m.total)}`;
+  $('#ansinfo').textContent = '';
+  $('#qtext').textContent = m.q;
+  $('#choices').innerHTML = m.ch.map((c, i) => `<button class="ch" data-i="${i}"><i>${LET[i]}</i><span>${esc(c)}</span></button>`).join('');
+  $$('.ch').forEach(b => { if (+b.dataset.i === myAns) b.classList.add('sel'); if (myAns >= 0) b.disabled = true; b.onclick = () => answer(+b.dataset.i); });
+  clearInterval(tick);
+  const total = m.time * 1000, bar = $('#tbar'), num = $('#tnum');
+  const end = Date.now() + (m.left || 0);
+  const upd = () => { const left = Math.max(0, end - Date.now()); bar.style.width = (left / total * 100) + '%'; bar.classList.toggle('low', left < 5000); num.textContent = ar(Math.ceil(left / 1000)); if (left <= 0) clearInterval(tick); };
+  upd(); tick = setInterval(upd, 200);
+}
+function answer(i) {
+  if (myAns >= 0) return; myAns = i; send({ t: 'answer', k: i });
+  $$('.ch').forEach(b => { b.disabled = true; b.classList.toggle('sel', +b.dataset.i === i); });
+}
+function doReveal(m) {
+  clearInterval(tick);
+  $$('.ch').forEach(b => { b.disabled = true; const i = +b.dataset.i; b.classList.remove('sel'); if (i === m.a) b.classList.add('right'); else if (i === myAns) b.classList.add('wrong'); });
+  const r = m.res[me] || { gain: 0, k: -1 };
+  $('#gainmsg').textContent = r.k === -1 ? 'خلص الوقت' : r.k === m.a ? `صح! +${ar(r.gain)}` : 'غلط';
+  const sorted = [...room.players].sort((a, b) => b.score - a.score);
+  $('#mini').innerHTML = sorted.map(p => { const g = (m.res[p.id] || {}).gain; return `<li>${avatar(p)}${esc(p.name)}${g ? ` <small>+${ar(g)}</small>` : ''}<span class="s">${ar(p.score)}</span></li>`; }).join('');
+  $('#revealbox').classList.remove('hidden');
+  $('#btn-next').textContent = m.last ? 'النتيجة النهائية' : 'السؤال التالي';
+  $('#revealbox').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+function finish(m) {
+  clearInterval(tick); show('done');
+  const top = m.board.slice(0, 3), order = [1, 0, 2], hs = [110, 150, 80], cs = ['#d9d9e3', '#ffc83d', '#ff9f43'];
+  $('#podium').innerHTML = order.filter(i => top[i]).map(i => `<div class="pod">${esc(top[i].name)}<div class="bar" style="height:${hs[i]}px;background:${cs[i]}">${ar(i + 1)}</div><small>${ar(top[i].score)}</small></div>`).join('');
+  $('#board').innerHTML = m.board.map(p => `<li>${avatar(p)}${esc(p.name)}<span class="s">${ar(p.score)}</span></li>`).join('');
+  $('#btn-again').classList.toggle('hidden', !(room && room.host === me));
+}
+// chat
+function badge() { const b = $('#badge'); b.textContent = unread; b.classList.toggle('hidden', !unread); }
+function addMsg(m) { const d = document.createElement('div'); d.className = 'msg' + (m.id === me ? ' me' : ''); d.innerHTML = `<b>${esc(m.name)}</b>${esc(m.text)}`; const box = $('#chatmsgs'); box.appendChild(d); box.scrollTop = box.scrollHeight; }
+function sysMsg(t) { const d = document.createElement('div'); d.className = 'msg sys'; d.textContent = t; const box = $('#chatmsgs'); box.appendChild(d); box.scrollTop = box.scrollHeight; }
+$('#chatfab').onclick = () => { chatOpen = !chatOpen; $('#chatpop').classList.toggle('hidden', !chatOpen); unread = 0; badge(); if (chatOpen) $('#chatmsgs').scrollTop = 1e9; };
+$('#chatclose').onclick = () => { chatOpen = false; $('#chatpop').classList.add('hidden'); };
+$('#chatform').onsubmit = e => { e.preventDefault(); const v = $('#chatin').value.trim(); if (v) send({ t: 'chat', text: v }); $('#chatin').value = ''; };
+// keep-alive heartbeat (counts as websocket traffic)
+setInterval(()=>{ if(ws&&ws.readyState===1) send({t:'ping'}); },20000);
+// resume
+if (sessionStorage.getItem('qtoken')) connect();

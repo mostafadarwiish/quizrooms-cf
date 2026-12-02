@@ -1,0 +1,8 @@
+{
+  "name": "quiz-arena",
+  "main": "worker.js",
+  "compatibility_date": "2025-01-01",
+  "durable_objects": { "bindings": [{ "name": "HUB", "class_name": "Hub" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Hub"] }],
+  "rules": [{ "type": "Text", "globs": ["**/*.txt"], "fallthrough": true }]
+}
