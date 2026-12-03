@@ -119,8 +119,8 @@ function doReveal(m) {
 }
 function finish(m) {
   clearInterval(tick); show('done');
-  const top = m.board.slice(0, 3), order = [1, 0, 2], hs = [110, 150, 80], cs = ['#d9d9e3', '#ffc83d', '#ff9f43'];
-  $('#podium').innerHTML = order.filter(i => top[i]).map(i => `<div class="pod">${esc(top[i].name)}<div class="bar" style="height:${hs[i]}px;background:${cs[i]}">${ar(i + 1)}</div><small>${ar(top[i].score)}</small></div>`).join('');
+  const top = m.board.slice(0, 3), order = [1, 0, 2], H = [150, 110, 80], C = ['#ffc83d', '#d9d9e3', '#ff9f43'], rk = top.map(p => top.filter(q => q.score > p.score).length), hs = rk.map(r => H[r]), cs = rk.map(r => C[r]);
+  $('#podium').innerHTML = order.filter(i => top[i]).map(i => `<div class="pod">${esc(top[i].name)}<div class="bar" style="height:${hs[i]}px;background:${cs[i]}">${ar(rk[i] + 1)}</div><small>${ar(top[i].score)}</small></div>`).join('');
   $('#board').innerHTML = m.board.map(p => `<li>${avatar(p)}${esc(p.name)}<span class="s">${ar(p.score)}</span></li>`).join('');
   $('#btn-again').classList.toggle('hidden', !(room && room.host === me));
 }
