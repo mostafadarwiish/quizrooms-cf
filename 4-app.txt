@@ -45,7 +45,7 @@ $('#btn-again').onclick = () => send({ t: 'again' });
 const leave = () => { send({ t: 'leave' }); };
 $('#btn-leave').onclick = leave; $('#btn-leave2').onclick = leave;
 $('#btn-copy').onclick = () => { navigator.clipboard && navigator.clipboard.writeText(room.code); toast('تم نسخ الكود'); };
-$('#btn-share').onclick = () => { const t = 'تعالى العب معايا في حلبة الأسئلة! كود الغرفة: ' + room.code + '\n' + location.origin; if (navigator.share) navigator.share({ text: t }).catch(() => {}); else { navigator.clipboard && navigator.clipboard.writeText(t); toast('تم نسخ الدعوة'); } };
+$('#btn-share').onclick = () => { const t = 'تعالى العب معايا في كويزاوي! كود الغرفة: ' + room.code + '\n' + location.origin; if (navigator.share) navigator.share({ text: t }).catch(() => {}); else { navigator.clipboard && navigator.clipboard.writeText(t); toast('تم نسخ الدعوة'); } };
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const col = id => COLORS[parseInt(id.slice(0, 4), 16) % COLORS.length];
