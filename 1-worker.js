@@ -4,7 +4,7 @@ import living from './8-living.json';
 import nature from './9-nature.json';
 import history from './10-history.json';
 import art from './11-art.json';
-import MEDB from './12-med.json';
+import MEDB from './2-med.json';
 import INDEX from './3-index.html';
 import APPJS from './4-app.txt';
 import CSS from './5-style.txt';
