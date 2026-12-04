@@ -86,3 +86,5 @@ details summary{font-weight:800;cursor:pointer}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 .ico{width:30px;height:30px;display:block;margin:0 auto 2px}.crown{display:block;line-height:0}.cat .e{display:block}
+
+.subs{margin-top:10px}.subgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.subb{font:inherit;font-weight:700;font-size:15px;background:#fff;border:3px solid var(--ink);border-radius:12px;padding:10px 6px;box-shadow:2px 2px 0 var(--ink);cursor:pointer;color:var(--ink)}.subb.on{background:var(--c);transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}.qtext[dir=ltr]{text-align:left}

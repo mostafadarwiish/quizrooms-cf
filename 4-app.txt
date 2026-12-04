@@ -1,9 +1,10 @@
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-const ICO = {"all": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18\"/></svg>", "science": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3\"/><path d=\"M8 15h8\"/></svg>", "living": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 19c0-8 5-14 15-14 0 10-6 15-14 15\"/><path d=\"M5 19c3-5 6-8 10-10\"/></svg>", "geo": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>", "nature": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 20l6-10 4 6 3-4 5 8z\"/><circle cx=\"17\" cy=\"6\" r=\"2\"/></svg>", "history": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M3 10l9-6 9 6z\"/></svg>", "art": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a3 3 0 0 0 3-3c0-6-4-11-8-11z\"/><circle cx=\"7.5\" cy=\"11\" r=\"1\"/><circle cx=\"10\" cy=\"7\" r=\"1\"/><circle cx=\"15\" cy=\"7\" r=\"1\"/></svg>"};
-const CATS = [['all','كل المجالات'],['science','طب وعلوم'],['living','كائنات حية'],['geo','جغرافيا'],['nature','طبيعة'],['history','تاريخ'],['art','فن وترفيه']];
+const ICO = {"med": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 3h6v6h6v6h-6v6H9v-6H3V9h6z\"/></svg>", "all": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18\"/></svg>", "science": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3\"/><path d=\"M8 15h8\"/></svg>", "living": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 19c0-8 5-14 15-14 0 10-6 15-14 15\"/><path d=\"M5 19c3-5 6-8 10-10\"/></svg>", "geo": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>", "nature": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 20l6-10 4 6 3-4 5 8z\"/><circle cx=\"17\" cy=\"6\" r=\"2\"/></svg>", "history": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M3 10l9-6 9 6z\"/></svg>", "art": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a3 3 0 0 0 3-3c0-6-4-11-8-11z\"/><circle cx=\"7.5\" cy=\"11\" r=\"1\"/><circle cx=\"10\" cy=\"7\" r=\"1\"/><circle cx=\"15\" cy=\"7\" r=\"1\"/></svg>"};
+const CATS = [['all','كل المجالات'],['science','طب وعلوم'],['living','كائنات حية'],['geo','جغرافيا'],['nature','طبيعة'],['history','تاريخ'],['art','فن وترفيه'],['med','تخصصات طبية']];
+const SUBS = [['mix','Mix'],['anatomy','Anatomy'],['physiology','Physiology'],['pathology','Pathology'],['pharmacology','Pharmacology'],['microbiology','Microbiology'],['biochemistry','Biochemistry'],['cardiology','Cardiology'],['neurology','Neurology'],['pediatrics','Pediatrics'],['internal','Internal Medicine'],['surgery','General Surgery'],['obgyn','Obstetrics & Gynecology'],['psychiatry','Psychiatry'],['dermatology','Dermatology'],['orthopedics','Orthopedics'],['ent','ENT (Otolaryngology)'],['radiology','Radiology'],['anesthesia','Anesthesia'],['immunology','Immunology'],['emergency','Emergency Medicine']];
 const COLORS = ['#ff5c4d','#16c2a3','#ffc83d','#7b5cff','#ff9bb0','#6ec1ff','#ff9f43','#a3e635','#f472b6','#34d399'];
 const LET = ['أ','ب','ج','د'];
-let ws, me = null, room = null, curQ = null, myAns = -1, tick = null, unread = 0, chatOpen = false, mySettings = { cat: 'all', diff: 'e', n: 10, time: 20 };
+let ws, me = null, room = null, curQ = null, myAns = -1, tick = null, unread = 0, chatOpen = false, mySettings = { cat: 'all', subs: ['mix'], diff: 'e', n: 10, time: 20 };
 const nm = $('#name'); nm.value = localStorage.getItem('qname') || '';
 
 function toast(t) { const e = $('#toast'); e.textContent = t; e.classList.remove('hidden'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.add('hidden'), 2800); }
@@ -19,8 +20,20 @@ const send = o => ws && ws.readyState === 1 && ws.send(JSON.stringify(o));
 
 function cats(el, key, onPick) {
   el.innerHTML = CATS.map(c => `<button class="cat" data-v="${c[0]}"><span class="e">${ICO[c[0]]}</span>${c[1]}</button>`).join('');
-  const mark = () => $$('#' + el.id + ' .cat').forEach(b => b.classList.toggle('on', b.dataset.v === mySettings[key]));
+  const sid = el.id + '-sub';
+  let sub = document.getElementById(sid);
+  if (!sub) { sub = document.createElement('div'); sub.id = sid; sub.className = 'subs hidden'; el.insertAdjacentElement('afterend', sub); }
+  sub.innerHTML = '<div class="lbl">التخصصات (اختار لحد ٥) <span class="subcnt"></span></div><div class="subgrid">' + SUBS.map(s => `<button class="subb" data-v="${s[0]}" dir="ltr">${s[1]}</button>`).join('') + '</div>';
+  const mark = () => {
+    $$('#' + el.id + ' .cat').forEach(b => b.classList.toggle('on', b.dataset.v === mySettings[key]));
+    sub.classList.toggle('hidden', mySettings[key] !== 'med');
+    $$('#' + sid + ' .subb').forEach(b => b.classList.toggle('on', mySettings.subs.includes(b.dataset.v)));
+    const cnt = sub.querySelector('.subcnt'); if (cnt) cnt.textContent = mySettings.subs.includes('mix') ? 'Mix: كل التخصصات' : mySettings.subs.length + ' / 5';
+  };
   el.onclick = e => { const b = e.target.closest('.cat'); if (!b) return; mySettings[key] = b.dataset.v; mark(); onPick && onPick(); };
+  sub.onclick = e => { const b = e.target.closest('.subb'); if (!b) return; const v = b.dataset.v; let s = mySettings.subs.slice();
+    if (v === 'mix') s = ['mix']; else { s = s.filter(x => x !== 'mix'); if (s.includes(v)) s = s.filter(x => x !== v); else { if (s.length >= 5) { toast('تقدر تختار لحد ٥ تخصصات'); return; } s.push(v); } if (!s.length) s = ['mix']; }
+    mySettings.subs = s; mark(); onPick && onPick(); };
   mark();
 }
 function seg(id, key, onPick) {
@@ -56,13 +69,13 @@ function renderRoom() {
   if (!room) return;
   $('#roomtag').textContent = room.code; $('#roomtag').classList.remove('hidden');
   $('#bigcode').textContent = room.code;
-  $('#lobbyinfo').innerHTML = [room.catName, room.diff === 'h' ? 'صعب جدًا' : 'سهل (متوسط)', ar(room.n) + ' سؤال', ar(room.time) + ' ثانية'].map(x => `<span class="chip">${x}</span>`).join('');
+  $('#lobbyinfo').innerHTML = [room.cat === 'med' ? room.catName + ' · ' + room.subName : room.catName, room.diff === 'h' ? 'صعب جدًا' : 'سهل (متوسط)', ar(room.n) + ' سؤال', ar(room.time) + ' ثانية'].map(x => `<span class="chip">${x}</span>`).join('');
   $('#pcount').textContent = `(${ar(room.players.length)}/١٠)`;
   const isHost = room.host === me;
   $('#plist').innerHTML = room.players.map(p => `<li class="${p.online ? '' : 'off'}">${p.id === room.host ? '<span class="crown"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z" fill="#ffc83d" stroke="#1d1630" stroke-width="2" stroke-linejoin="round"/></svg></span>' : ''}${avatar(p)}<span>${esc(p.name)}${p.id === me ? ' (انت)' : ''}</span>${isHost && p.id !== me ? `<button class="kick" data-k="${p.id}" title="طرد">✕</button>` : ''}</li>`).join('');
   $$('.kick').forEach(b => b.onclick = () => send({ t: 'kick', id: b.dataset.k }));
   $('#hostctl').classList.toggle('hidden', !isHost); $('#waitHost').classList.toggle('hidden', isHost);
-  Object.assign(mySettings, { cat: room.cat, diff: room.diff, n: room.n, time: room.time });
+  Object.assign(mySettings, { cat: room.cat, subs: room.subs || ['mix'], diff: room.diff, n: room.n, time: room.time });
   if (isHost) { cats($('#cats2'), 'cat', pushSettings); seg('#diffseg2', 'diff', pushSettings); seg('#nseg2', 'n', pushSettings); seg('#tseg2', 'time', pushSettings); }
   const mp = room.players.find(p => p.id === me); if (mp) $('#myscore').textContent = ar(mp.score);
   $('#btn-next').classList.toggle('hidden', !isHost);
@@ -93,8 +106,8 @@ function startQ(m) {
   show('game'); $('#revealbox').classList.add('hidden');
   $('#qnum').textContent = `سؤال ${ar(m.i + 1)} من ${ar(m.total)}`;
   $('#ansinfo').textContent = '';
-  $('#qtext').textContent = m.q;
-  $('#choices').innerHTML = m.ch.map((c, i) => `<button class="ch" data-i="${i}"><i>${LET[i]}</i><span>${esc(c)}</span></button>`).join('');
+  $('#qtext').textContent = m.q; $('#qtext').dir = /[\u0600-\u06FF]/.test(m.q) ? 'rtl' : 'ltr';
+  $('#choices').innerHTML = m.ch.map((c, i) => `<button class="ch" data-i="${i}"><i>${LET[i]}</i><span dir="auto">${esc(c)}</span></button>`).join('');
   $$('.ch').forEach(b => { if (+b.dataset.i === myAns) b.classList.add('sel'); if (myAns >= 0) b.disabled = true; b.onclick = () => answer(+b.dataset.i); });
   clearInterval(tick);
   const total = m.time * 1000, bar = $('#tbar'), num = $('#tnum');

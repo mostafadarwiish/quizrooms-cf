@@ -4,12 +4,15 @@ import living from './8-living.json';
 import nature from './9-nature.json';
 import history from './10-history.json';
 import art from './11-art.json';
+import MEDB from './12-med.json';
 import INDEX from './3-index.html';
 import APPJS from './4-app.txt';
 import CSS from './5-style.txt';
 const MAX_PLAYERS = 10;
-const CATS = { all: 'كل المجالات', science: 'طب وعلوم', living: 'كائنات حية', geo: 'جغرافيا', nature: 'طبيعة', history: 'تاريخ', art: 'فن وترفيه' };
+const CATS = { all: 'كل المجالات', science: 'طب وعلوم', living: 'كائنات حية', geo: 'جغرافيا', nature: 'طبيعة', history: 'تاريخ', art: 'فن وترفيه', med: 'تخصصات طبية' };
+const SUBS = { mix: 'Mix', anatomy: 'Anatomy', physiology: 'Physiology', pathology: 'Pathology', pharmacology: 'Pharmacology', microbiology: 'Microbiology', biochemistry: 'Biochemistry', cardiology: 'Cardiology', neurology: 'Neurology', pediatrics: 'Pediatrics', internal: 'Internal Medicine', surgery: 'General Surgery', obgyn: 'Obstetrics & Gynecology', psychiatry: 'Psychiatry', dermatology: 'Dermatology', orthopedics: 'Orthopedics', ent: 'ENT (Otolaryngology)', radiology: 'Radiology', anesthesia: 'Anesthesia', immunology: 'Immunology', emergency: 'Emergency Medicine' };
 const BANK = { geo, science, living, nature, history, art };
+const MED = MEDB;
 const rint = n => { const b = new Uint32Array(1); const lim = Math.floor(4294967296 / n) * n; do { crypto.getRandomValues(b); } while (b[0] >= lim); return b[0] % n; };
 const rhex = () => { const b = new Uint8Array(8); crypto.getRandomValues(b); return [...b].map(x => x.toString(16).padStart(2, '0')).join(''); };
 const rooms = new Map();
@@ -24,14 +27,26 @@ const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = rint(i
 const send = (ws, o) => { if (ws && ws.readyState === 1) ws.send(JSON.stringify(o)); };
 const cleanName = s => String(s || '').replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, 16);
 
-function pickQuestions(cat, diff, n) {
-  const cats = cat === 'all' ? Object.keys(BANK) : [cat];
+function cleanSubs(s) { const a = (Array.isArray(s) ? s : []).filter((x, i, arr) => SUBS[x] && arr.indexOf(x) === i); if (!a.length || a.includes('mix')) return ['mix']; return a.slice(0, 5); }
+function pickQuestions(cat, diff, n, subs) {
   let pool = [];
-  for (const c of cats) {
-    let p = BANK[c].filter(q => q.d === diff);
-    if (p.length < 50) p = BANK[c];
-    p = shuffle(p.slice()).slice(0, cat === 'all' ? Math.ceil(n / cats.length) + 2 : n);
-    pool = pool.concat(p);
+  if (cat === 'med') {
+    const sl = cleanSubs(subs).filter(k => k === 'mix' || (MED[k] && MED[k].length));
+    const specs = sl[0] !== 'mix' && sl.length ? sl : Object.keys(MED).filter(k => MED[k].length);
+    for (const c of specs) {
+      let p = MED[c].filter(q => q.d === diff);
+      if (p.length < 50) p = MED[c];
+      p = shuffle(p.slice()).slice(0, specs.length === 1 ? n : Math.ceil(n / specs.length) + 2);
+      pool = pool.concat(p);
+    }
+  } else {
+    const cats = cat === 'all' ? Object.keys(BANK) : [cat];
+    for (const c of cats) {
+      let p = BANK[c].filter(q => q.d === diff);
+      if (p.length < 50) p = BANK[c];
+      p = shuffle(p.slice()).slice(0, cat === 'all' ? Math.ceil(n / cats.length) + 2 : n);
+      pool = pool.concat(p);
+    }
   }
   pool = shuffle(pool);
   const seenQ = new Set(); pool = pool.filter(q => !seenQ.has(q.q) && seenQ.add(q.q)).slice(0, n);
@@ -44,7 +59,7 @@ function pickQuestions(cat, diff, n) {
 
 function pub(room) {
   return {
-    code: room.code, cat: room.cat, catName: CATS[room.cat], diff: room.diff, n: room.n, time: room.time,
+    code: room.code, cat: room.cat, catName: CATS[room.cat], subs: room.subs, subName: room.cat === 'med' ? room.subs.map(x => SUBS[x]).join(' + ') : '', diff: room.diff, n: room.n, time: room.time,
     state: room.state, host: room.host,
     players: [...room.players.values()].map(p => ({ id: p.id, name: p.name, score: p.score, online: !!p.ws, ready: p.ready }))
   };
@@ -119,7 +134,7 @@ function onConn(ws) {
         const time = [10, 15, 20, 30].includes(m.time) ? m.time : 20;
         const code = newCode();
         const id = rhex();
-        const r = { code, cat: m.cat, diff, n, time, state: 'lobby', players: new Map(), host: id, qs: [], i: 0, answers: new Map(), chat: [] };
+        const r = { code, cat: m.cat, subs: cleanSubs(m.subs), diff, n, time, state: 'lobby', players: new Map(), host: id, qs: [], i: 0, answers: new Map(), chat: [] };
         r.players.set(id, { id, name, score: 0, ws });
         rooms.set(code, r);
         ws.pid = id; ws.room = r;
@@ -169,7 +184,7 @@ function onConn(ws) {
       case 'start': {
         if (!room || room.host !== ws.pid || room.state !== 'lobby') return;
         if (room.players.size < 2 && !m.solo) return send(ws, { t: 'err', text: 'محتاج لاعبين اتنين على الأقل (أو ابدأ لوحدك للتجربة)' });
-        room.qs = pickQuestions(room.cat, room.diff, room.n);
+        room.qs = pickQuestions(room.cat, room.diff, room.n, room.subs);
         if (!room.qs.length) return send(ws, { t: 'err', text: 'مفيش أسئلة في المجال ده' });
         room.i = 0;
         bcast(room, { t: 'sys', text: 'المضيف بدأ اللعبة!' });
@@ -202,6 +217,7 @@ function onConn(ws) {
       case 'settings': {
         if (!room || room.host !== ws.pid || room.state !== 'lobby') return;
         if (CATS[m.cat]) room.cat = m.cat;
+        if (m.subs) room.subs = cleanSubs(m.subs);
         if (m.diff === 'e' || m.diff === 'h') room.diff = m.diff;
         if ([5, 10, 15, 20, 30].includes(m.n)) room.n = m.n;
         if ([10, 15, 20, 30].includes(m.time)) room.time = m.time;
@@ -274,7 +290,8 @@ export default {
     if (p === '/api/info') {
       const counts = {};
       for (const k in BANK) counts[k] = { e: BANK[k].filter(x => x.d === 'e').length, h: BANK[k].filter(x => x.d === 'h').length };
-      return Response.json({ cats: CATS, counts });
+      counts.med = {}; for (const k in MED) counts.med[k] = { e: MED[k].filter(x => x.d === 'e').length, h: MED[k].filter(x => x.d === 'h').length };
+      return Response.json({ cats: CATS, subs: SUBS, counts });
     }
     if (p === '/app.js') return new Response(APPJS, { headers: { ...H, 'content-type': 'text/javascript; charset=utf-8' } });
     if (p === '/style.css') return new Response(CSS, { headers: { ...H, 'content-type': 'text/css; charset=utf-8' } });
