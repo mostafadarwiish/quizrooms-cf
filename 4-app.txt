@@ -221,6 +221,7 @@ function doGuess() {
   if (v.length < 2) { toast('اكتب التشخيص الأول'); return; }
   send({ t: 'guess', text: v });
   $('#csug').classList.add('hidden');
+  if (typeof dxClose === 'function') dxClose();
   $('#cguess').value = '';
 }
 function sugFor(q) {
