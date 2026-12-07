@@ -161,7 +161,7 @@ function startCaseUI(m) {
   upd(); tick = setInterval(upd, 250);
 }
 function drawCase() {
-  $('#ctries').textContent = myLeft > 0 ? ('محاولات متبقية: ' + ar2(myLeft)) : 'خلصت محاولاتك في الحالة دي';
+  $('#ctries').textContent = myLeft > 0 ? ('محاولات متبقية: ' + myLeft + ' من 5') : 'خلصت محاولاتك في الحالة دي';
   $('#cclues').innerHTML = myClues.map((c, i) => `<li class="${i === myClues.length - 1 ? 'new' : ''}"><b>clue ${ar2(i + 1)}</b>${esc(c)}</li>`).join('');
 }
 function guessRes(m) {
