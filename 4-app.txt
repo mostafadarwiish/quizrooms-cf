@@ -14,7 +14,7 @@ function show(id) { $$('.screen').forEach(s => s.classList.add('hidden')); $('#s
 function connect(cb) {
   if (ws && ws.readyState <= 1) { if (ws.readyState === 1) cb && cb(); else ws.addEventListener('open', () => cb && cb(), { once: true }); return; }
   ws = new WebSocket((location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host);
-  ws.onopen = () => { const t = sessionStorage.getItem('qtoken'); if (t && !me) send({ t: 'resume', token: t }); cb && cb(); };
+  ws.onopen = () => { const t = sessionStorage.getItem('qtoken'); if (t) send({ t: 'resume', token: t }); cb && cb(); };
   ws.onmessage = e => handle(JSON.parse(e.data));
   ws.onclose = () => { if (sessionStorage.getItem('qtoken')) { toast('الاتصال انقطع، بنحاول نرجع…'); setTimeout(() => connect(), 1500); } };
 }
@@ -255,4 +255,5 @@ $('#chatform').onsubmit = e => { e.preventDefault(); const v = $('#chatin').valu
 // keep-alive heartbeat (counts as websocket traffic)
 setInterval(()=>{ if(ws&&ws.readyState===1) send({t:'ping'}); },20000);
 // resume
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') connect(); });
 if (sessionStorage.getItem('qtoken')) connect();
