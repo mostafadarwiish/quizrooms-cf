@@ -422,7 +422,7 @@ export class Hub {
     return new Response(null, { status: 101, webSocket: pair[0] });
   }
 }
-const H = { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' };
+const H = { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache' };
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
