@@ -44,6 +44,7 @@ function cats(el, key, onPick) {
       mySettings.subs = (b.dataset.v === 'med' || b.dataset.v === 'cases') ? ['mix'] : [];
       if (b.dataset.v === 'cases' && ![60, 90, 120].includes(+mySettings.time)) mySettings.time = 120;
       if (b.dataset.v !== 'cases' && ![10, 15, 20, 30].includes(+mySettings.time)) mySettings.time = 20;
+      cats(el, key, onPick); onPick && onPick(); return;
     }
     mark(); onPick && onPick();
   };
@@ -74,7 +75,7 @@ function seg(id, key, onPick) {
   mark();
 }
 const pushSettings = () => send({ t: 'settings', ...mySettings });
-cats($('#cats'), 'cat'); seg('#diffseg', 'diff'); seg('#nseg', 'n'); seg('#tseg', 'time');
+cats($('#cats'), 'cat', () => { seg('#diffseg', 'diff'); seg('#nseg', 'n'); seg('#tseg', 'time'); }); seg('#diffseg', 'diff'); seg('#nseg', 'n'); seg('#tseg', 'time');
 
 function needName() { const v = nm.value.trim(); if (!v) { toast('اكتب اسمك الأول'); nm.focus(); return null; } localStorage.setItem('qname', v); return v; }
 $('#btn-create').onclick = () => { if (needName()) show('create'); };
