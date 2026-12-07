@@ -88,3 +88,20 @@ details summary{font-weight:800;cursor:pointer}
 .ico{width:30px;height:30px;display:block;margin:0 auto 2px}.crown{display:block;line-height:0}.cat .e{display:block}
 
 .subs{margin-top:10px}.subgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.subb{font:inherit;font-weight:700;font-size:15px;background:#fff;border:3px solid var(--ink);border-radius:12px;padding:10px 6px;box-shadow:2px 2px 0 var(--ink);cursor:pointer;color:var(--ink)}.subb.on{background:var(--c);transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}.qtext[dir=ltr]{text-align:left}
+
+/* ===== Cases ===== */
+.case-text{text-align:left;font-size:1.02rem;line-height:1.6;background:#fff;border:2px solid #1d1630;border-radius:16px;padding:14px 16px;box-shadow:3px 3px 0 #1d1630}
+.casein-row{display:flex;gap:8px;margin-top:12px;align-items:stretch}
+.casein{flex:1;min-width:0;font:inherit;font-size:1rem;padding:12px 14px;border:2px solid #1d1630;border-radius:14px;background:#fff;box-shadow:3px 3px 0 #1d1630;text-align:left}
+.casein:disabled{opacity:.55}
+#csubmit{white-space:nowrap}
+.sug{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sugb{font:inherit;font-size:.9rem;padding:7px 12px;border:2px solid #7b5cff;border-radius:999px;background:#efe9ff;color:#1d1630;cursor:pointer}
+.sugb:active{transform:translateY(1px)}
+.clues{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-direction:column;gap:8px}
+.clues li{background:#fff8e1;border:2px solid #1d1630;border-radius:14px;padding:10px 12px;font-size:.92rem;line-height:1.5;direction:ltr;text-align:left}
+.clues li b{display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:#8a6d00;margin-bottom:2px}
+.clues li.new{background:#ffe9a8;box-shadow:3px 3px 0 #1d1630}
+.reveal-card{margin-top:14px;background:#e8fff7;border:2px solid #1d1630;border-radius:16px;padding:14px 16px;box-shadow:3px 3px 0 #1d1630}
+.dx{font-weight:800;font-size:1.15rem;margin:2px 0 8px;text-align:left}
+.exp{margin:0;font-size:.92rem;line-height:1.55;text-align:left;color:#243}

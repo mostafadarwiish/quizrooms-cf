@@ -84,6 +84,31 @@
     </div>
   </section>
 
+  <!-- CASE -->
+  <section id="s-case" class="screen hidden">
+    <div class="gtop"><span id="cnum"></span><span id="cspec" class="small"></span><span id="cscore" class="score"></span></div>
+    <div class="timer"><i id="ctbar"></i><b id="ctnum"></b></div>
+    <div id="ctext" class="qtext case-text" dir="ltr"></div>
+    <form id="caseform" autocomplete="off">
+      <div class="casein-row">
+        <input id="cguess" class="casein" dir="ltr" maxlength="60" placeholder="Type the diagnosis…" autocapitalize="off" autocorrect="off" spellcheck="false">
+        <button class="btn pop-a" id="csubmit" type="submit">تأكيد</button>
+      </div>
+    </form>
+    <div id="csug" class="sug hidden"></div>
+    <div id="ctries" class="small muted"></div>
+    <ol id="cclues" class="clues"></ol>
+    <div id="creveal" class="hidden">
+      <div class="reveal-card">
+        <div class="small muted">التشخيص</div>
+        <div id="cdx" class="dx" dir="ltr"></div>
+        <p id="cexp" class="exp" dir="ltr"></p>
+      </div>
+      <button class="btn pop-b hidden" id="cnext">الحالة التالية</button>
+      <div class="small muted">الحالة الجاية كمان ثواني…</div>
+    </div>
+  </section>
+
   <!-- DONE -->
   <section id="s-done" class="screen hidden">
     <h2>النتيجة النهائية</h2>
