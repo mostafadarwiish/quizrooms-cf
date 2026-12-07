@@ -91,8 +91,8 @@ details summary{font-weight:800;cursor:pointer}
 
 /* ===== Cases ===== */
 .case-text{text-align:left;font-size:1.02rem;line-height:1.6;background:#fff;border:2px solid #1d1630;border-radius:16px;padding:14px 16px;box-shadow:3px 3px 0 #1d1630}
-.casein-row{display:flex;gap:8px;margin-top:12px;align-items:stretch}
-.casein{flex:1;min-width:0;font:inherit;font-size:1rem;padding:12px 14px;border:2px solid #1d1630;border-radius:14px;background:#fff;box-shadow:3px 3px 0 #1d1630;text-align:left}
+.casein-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:stretch}
+.casein{flex:1 1 240px;min-width:0;width:auto;font:inherit;font-size:1rem;padding:12px 14px;border:2px solid #1d1630;border-radius:14px;background:#fff;box-shadow:3px 3px 0 #1d1630;text-align:left}
 .casein:disabled{opacity:.55}
 #csubmit{white-space:nowrap;flex:0 0 auto;width:auto;padding:12px 22px}
 .sug{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
