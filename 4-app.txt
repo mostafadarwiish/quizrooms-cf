@@ -20,6 +20,7 @@ function connect(cb) {
 }
 const send = o => ws && ws.readyState === 1 && ws.send(JSON.stringify(o));
 
+const ar = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 function cats(el, key, onPick) {
   el.innerHTML = CATS.map(c => `<button class="cat" data-v="${c[0]}"><span class="e">${ICO[c[0]] || ''}</span>${c[1]}</button>`).join('');
   const sid = el.id + '-sub';
@@ -96,7 +97,6 @@ $('#btn-share').onclick = () => { const t = 'تعالى العب معايا في
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const col = id => COLORS[parseInt(id.slice(0, 4), 16) % COLORS.length];
 const avatar = p => `<span class="av" style="background:${col(p.id)}">${esc([...p.name][0])}</span>`;
-const ar = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 
 function renderRoom() {
   if (!room) return;
