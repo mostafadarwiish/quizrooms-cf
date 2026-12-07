@@ -94,7 +94,7 @@ details summary{font-weight:800;cursor:pointer}
 .casein-row{display:flex;gap:8px;margin-top:12px;align-items:stretch}
 .casein{flex:1;min-width:0;font:inherit;font-size:1rem;padding:12px 14px;border:2px solid #1d1630;border-radius:14px;background:#fff;box-shadow:3px 3px 0 #1d1630;text-align:left}
 .casein:disabled{opacity:.55}
-#csubmit{white-space:nowrap}
+#csubmit{white-space:nowrap;flex:0 0 auto;width:auto;padding:12px 22px}
 .sug{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .sugb{font:inherit;font-size:.9rem;padding:7px 12px;border:2px solid #7b5cff;border-radius:999px;background:#efe9ff;color:#1d1630;cursor:pointer}
 .sugb:active{transform:translateY(1px)}
