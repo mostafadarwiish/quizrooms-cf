@@ -88,6 +88,34 @@ $('#btn-start').onclick = () => send({ t: 'start', solo: room && room.players.le
 $('#btn-next').onclick = () => send({ t: 'skip' });
 $('#caseform').onsubmit = e => { e.preventDefault(); doGuess(); };
 $('#cguess').addEventListener('input', e => { clearTimeout(sugT); const v = e.target.value; sugT = setTimeout(() => sugFor(v), 350); });
+$('#cguess').addEventListener('input', e => { clearTimeout(dxT); const v = e.target.value; dxT = setTimeout(() => dxFetch(v), 140); });
+$('#cguess').addEventListener('keydown', e => {
+  if (e.key === 'ArrowDown') { if (!dxItems.length) return; e.preventDefault(); dxIdx = Math.min(dxIdx + 1, dxItems.length - 1); dxRender(); }
+  else if (e.key === 'ArrowUp') { if (!dxItems.length) return; e.preventDefault(); dxIdx = Math.max(dxIdx - 1, 0); dxRender(); }
+  else if (e.key === 'Escape') { if (dxItems.length) { e.preventDefault(); dxClose(); } }
+  else if (e.key === 'Enter' && dxItems.length && dxIdx >= 0) { e.preventDefault(); dxPick(dxIdx); }
+});
+$('#cguess').addEventListener('blur', () => setTimeout(dxClose, 120));
+var dxT = null, dxItems = [], dxIdx = -1;
+function dxClose() { dxItems = []; dxIdx = -1; const el = $('#dxlist'); if (!el) return; el.classList.add('hidden'); el.innerHTML = ''; }
+function dxRender() {
+  const el = $('#dxlist');
+  el.innerHTML = dxItems.map((n, i) => '<div class="dxitem' + (i === dxIdx ? ' on' : '') + '" data-i="' + i + '" dir="ltr">' + esc(n) + '</div>').join('');
+  el.classList.toggle('hidden', !dxItems.length);
+  $$('#dxlist .dxitem').forEach(d => {
+    d.onmousedown = ev => { ev.preventDefault(); dxPick(+d.dataset.i); };
+    d.ontouchstart = ev => { ev.preventDefault(); dxPick(+d.dataset.i); };
+  });
+}
+function dxPick(i) { const n = dxItems[i]; if (!n) return; $('#cguess').value = n; dxClose(); try { $('#cguess').focus(); } catch (e) {} }
+function dxFetch(q) {
+  const v = (q || '').trim();
+  if (v.length < 2 || $('#cguess').disabled) { dxClose(); return; }
+  fetch('/api/dx', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ q: v }) })
+    .then(r => r.json())
+    .then(d => { if ($('#cguess').value.trim() !== v) return; dxItems = d.names || []; dxIdx = -1; dxRender(); })
+    .catch(() => {});
+}
 $('#cnext').onclick = () => send({ t: 'skip' });
 $('#btn-again').onclick = () => send({ t: 'again' });
 const leave = () => { send({ t: 'leave' }); };
@@ -151,7 +179,7 @@ function startCaseUI(m) {
   $('#cspec').textContent = m.spec || '';
   const mp = room && room.players.find(p => p.id === me); if (mp) $('#cscore').textContent = ar2(mp.score);
   $('#ctext').textContent = m.text;
-  $('#cguess').value = ''; $('#cguess').disabled = false; $('#csubmit').disabled = false;
+  $('#cguess').value = ''; $('#cguess').disabled = false; $('#csubmit').disabled = false; if (typeof dxClose === 'function') dxClose();
   $('#csug').classList.add('hidden'); $('#csug').innerHTML = ''; sugLast = '';
   drawCase();
   clearInterval(tick);
