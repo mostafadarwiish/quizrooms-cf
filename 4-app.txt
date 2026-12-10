@@ -95,22 +95,26 @@ $('#cguess').addEventListener('keydown', e => {
   else if (e.key === 'Escape') { if (dxItems.length) { e.preventDefault(); dxClose(); } }
   else if (e.key === 'Enter' && dxItems.length && dxIdx >= 0) { e.preventDefault(); dxPick(dxIdx); }
 });
-$('#cguess').addEventListener('blur', () => setTimeout(dxClose, 120));
-var dxT = null, dxItems = [], dxIdx = -1;
+$('#cguess').addEventListener('blur', () => { dxBlurT = setTimeout(dxClose, 180); });
+var dxT = null, dxItems = [], dxIdx = -1, dxBlurT = null;
 function dxClose() { dxItems = []; dxIdx = -1; const el = $('#dxlist'); if (!el) return; el.classList.add('hidden'); el.innerHTML = ''; }
 function dxRender() {
   const el = $('#dxlist');
   el.innerHTML = dxItems.map((n, i) => '<div class="dxitem' + (i === dxIdx ? ' on' : '') + '" data-i="' + i + '" dir="ltr">' + esc(n) + '</div>').join('');
   el.classList.toggle('hidden', !dxItems.length);
   $$('#dxlist .dxitem').forEach(d => {
-    d.onmousedown = ev => { ev.preventDefault(); dxPick(+d.dataset.i); };
-    d.ontouchstart = ev => { ev.preventDefault(); dxPick(+d.dataset.i); };
+    const i = +d.dataset.i;
+    d.addEventListener('mousedown', ev => { ev.preventDefault(); clearTimeout(dxBlurT); dxPick(i); });
+    d.addEventListener('touchstart', ev => { clearTimeout(dxBlurT); d._y = ev.touches[0].clientY; d._x = ev.touches[0].clientX; d._moved = false; }, { passive: true });
+    d.addEventListener('touchmove', ev => { const t0 = ev.touches[0]; if (Math.abs(t0.clientY - d._y) > 8 || Math.abs(t0.clientX - d._x) > 8) d._moved = true; }, { passive: true });
+    d.addEventListener('touchend', ev => { if (!d._moved) { ev.preventDefault(); dxPick(i); } }, { passive: false });
+    d.addEventListener('touchcancel', () => { d._moved = true; }, { passive: true });
   });
 }
 function dxPick(i) { const n = dxItems[i]; if (!n) return; $('#cguess').value = n; dxClose(); try { $('#cguess').focus(); } catch (e) {} }
 function dxFetch(q) {
   const v = (q || '').trim();
-  if (v.length < 2 || $('#cguess').disabled) { dxClose(); return; }
+  if (!v.length || $('#cguess').disabled) { dxClose(); return; }
   fetch('/api/dx', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ q: v }) })
     .then(r => r.json())
     .then(d => { if ($('#cguess').value.trim() !== v) return; dxItems = d.names || []; dxIdx = -1; dxRender(); })
@@ -176,7 +180,9 @@ function startCaseUI(m) {
   show('case');
   $('#creveal').classList.add('hidden');
   $('#cnum').textContent = 'حالة ' + ar2(m.i + 1) + ' من ' + ar2(m.total);
-  $('#cspec').textContent = m.spec || '';
+  const csubs = (room && room.caseSubs) || [];
+  const singleSpec = csubs.length === 1 && csubs[0] !== 'mix';
+  $('#cspec').textContent = singleSpec ? (m.spec || '') : '';
   const mp = room && room.players.find(p => p.id === me); if (mp) $('#cscore').textContent = ar2(mp.score);
   $('#ctext').textContent = m.text;
   $('#cguess').value = ''; $('#cguess').disabled = false; $('#csubmit').disabled = false; if (typeof dxClose === 'function') dxClose();
