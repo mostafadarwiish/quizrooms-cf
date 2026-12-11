@@ -192,7 +192,7 @@ function endCase(room, winnerId) {
   bcast(room, { t: 'caseend', dx: c.dx, exp: c.exp, spec: c.spec, by: winnerId ? (room.players.get(winnerId) || {}).name || null : null,
     next: room.ci + 1 < room.cases.length,
     board: [...room.players.values()].sort((a, b) => b.score - a.score).map(p => ({ id: p.id, name: p.name, score: p.score })) });
-  room.timer = setTimeout(() => nextCase(room), 6000);
+  room.timer = null;
 }
 function nextCase(room) {
   if (room.state !== 'caseend') return;

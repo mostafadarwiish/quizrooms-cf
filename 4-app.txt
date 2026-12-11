@@ -207,6 +207,8 @@ function guessRes(m) {
   myLeft = m.left_tries == null ? 0 : m.left_tries;
   if (m.clue) myClues.push(m.clue);
   drawCase();
+  const leftTxt = myLeft > 0 ? ('محاولات متبقية: ' + ar2(myLeft) + ' من ٥') : 'خلصت محاولاتك';
+  $('#ctries').textContent = m.clue ? ('غلط — الدليل ' + ar2(myClues.length) + ' من ٥ · ' + leftTxt) : ('غلط — ' + leftTxt);
   if (m.out) { $('#cguess').disabled = true; $('#csubmit').disabled = true; $('#csug').classList.add('hidden'); }
   else { $('#cguess').focus(); }
 }
@@ -216,9 +218,15 @@ function caseEnd(m) {
   $('#cdx').textContent = m.dx;
   $('#cexp').textContent = m.exp || '';
   $('#creveal').classList.remove('hidden');
-  $('#cnext').classList.toggle('hidden', !(room && room.host === me));
+  try { $('#cguess').blur(); } catch (e) {}
+  const iAmHost = room && room.host === me;
+  const myName = room ? ((room.players.find(p => p.id === me) || {}).name || '') : '';
+  $('#cnext').classList.toggle('hidden', !iAmHost);
   $('#cnext').textContent = m.next ? 'الحالة التالية' : 'النتيجة النهائية';
-  if (m.by) $('#ctries').textContent = 'جاوبها ' + m.by;
+  if (m.by) $('#ctries').textContent = (myName && m.by === myName) ? 'صح! جاوبتها' : ('جاوبها ' + m.by);
+  else $('#ctries').textContent = 'خلصت الحالة';
+  const hint = document.getElementById('cnexthint');
+  if (hint) hint.textContent = iAmHost ? 'اضغط الحالة التالية لما تكون جاهز' : 'استنى المضيف يفتح الحالة الجاية';
   $('#creveal').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 function doGuess() {
