@@ -374,7 +374,7 @@ function aUpdateSeen(items) {
   const byChap = {};
   let got = 0, tot = 0;
   list.forEach(it => { const c = it.chap || '-'; const o = byChap[c] = byChap[c] || [0, 0]; o[1]++; tot++; if (seen[it.id]) { o[0]++; got++; } });
-  let html = 'شفت ' + arA(got) + ' من ' + arA(tot) + ' صورة';
+  let html = 'شفت ' + arA(got) + ' من ' + arA(tot) + ' صورة <span class="small muted" style="opacity:.6">v1.8.0</span>';
   const parts = Object.keys(byChap).map(c => A_CHAP_AR[c] ? (A_CHAP_AR[c] + ' ' + arA(byChap[c][0]) + '/' + arA(byChap[c][1])) : null).filter(Boolean);
   if (parts.length) html += '<div class="small muted" style="margin-top:6px">' + parts.join(' · ') + '</div>';
   el.innerHTML = html;
