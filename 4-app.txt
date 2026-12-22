@@ -377,8 +377,16 @@ function aItem() {
   AE('a-prog').textContent = 'صورة ' + arA(AS.i + 1) + ' من ' + arA(AS.list.length);
   AE('a-score').textContent = arA(AS.score);
   const img = AE('a-img');
-  img.src = '/' + cur.it.img;
+  const qid = cur.it.id;
+  img.dataset.qid = qid;
   img.alt = '';
+  img.classList.add('a-pending');
+  img.onload = () => { if (img.dataset.qid === qid) img.classList.remove('a-pending'); };
+  img.onerror = () => { if (img.dataset.qid === qid) img.classList.remove('a-pending'); };
+  img.src = '/' + cur.it.img;
+  if (img.complete && img.naturalWidth) img.classList.remove('a-pending');
+  const nx = AS.list[AS.i + 1];
+  if (nx) { const pre = new Image(); pre.src = '/' + nx.it.img; }
   aStep();
 }
 function aStopTimer() { clearInterval(ATICK); ATICK = null; AE('a-tleft').textContent = ''; }
@@ -409,17 +417,19 @@ function aStep() {
       const near = (cur.it.near || []);
       let pool;
       if (AS.lvl === 'h') {
-        pool = AITEMS.filter(x => x.label !== cur.it.label && near.indexOf(x.label) >= 0).map(x => x.label);
-        pool = aShuffle(pool).slice(0, 3);
+        pool = aShuffle(near.filter(x => x !== cur.it.label)).slice(0, 3);
         if (pool.length < 3) {
-          const more = aShuffle(AITEMS.filter(x => x.label !== cur.it.label && near.indexOf(x.label) < 0 && pool.indexOf(x.label) < 0)).slice(0, 3 - pool.length).map(x => x.label);
-          pool = pool.concat(more);
+          const sameType = aShuffle(AITEMS.filter(x => x.label !== cur.it.label && x.type === cur.it.type && pool.indexOf(x.label) < 0)).slice(0, 3 - pool.length).map(x => x.label);
+          pool = pool.concat(sameType);
         }
       } else {
-        pool = aShuffle(AITEMS.filter(x => x.label !== cur.it.label && near.indexOf(x.label) < 0)).slice(0, 3).map(x => x.label);
+        const cands = AITEMS.filter(x => x.label !== cur.it.label && near.indexOf(x.label) < 0);
+        const diff = cands.filter(x => x.type !== cur.it.type);
+        const src = diff.length >= 3 ? diff : cands;
+        pool = aShuffle(src).slice(0, 3).map(x => x.label);
         if (pool.length < 3) pool = aShuffle(AITEMS.filter(x => x.label !== cur.it.label)).slice(0, 3).map(x => x.label);
       }
-      const others = pool;
+      const others = pool.filter((v, i, arr) => arr.indexOf(v) === i);
       const opts = aShuffle([cur.it.label].concat(others));
       st.opts = opts; st.a = opts.indexOf(cur.it.label);
       AE('a-opts').innerHTML = opts.map((o, k) => '<button class="aopt" data-k="' + k + '" dir="ltr">' + aEsc(o) + '</button>').join('');
