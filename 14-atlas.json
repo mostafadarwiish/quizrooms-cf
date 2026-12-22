@@ -4152,8 +4152,8 @@
   ],
   "near": [
    "Senile nuclear cataract",
-   "Senile intumescent cataract",
-   "Congenital lamellar cataract"
+   "Congenital lamellar cataract",
+   "Posterior polar cataract"
   ],
   "type": "dx",
   "grp": "cataract",
@@ -4163,8 +4163,8 @@
   "zone": "anterior",
   "nearEasy": [
    "Senile nuclear cataract",
-   "Senile intumescent cataract",
-   "Congenital lamellar cataract"
+   "Congenital lamellar cataract",
+   "Posterior polar cataract"
   ],
   "sib": [],
   "h": "4cce8713868cd070"
@@ -4347,7 +4347,7 @@
    "Dacryocystorhinostomy"
   ],
   "sib": [],
-  "h": "3260ccdee81570b2"
+  "h": "b970c6dfe49a78b1"
  },
  {
   "id": "a207",
