@@ -3763,9 +3763,9 @@
    }
   ],
   "near": [
-   "Central retinal artery occlusion",
    "Branch retinal artery occlusion",
-   "Branch retinal vein occlusion"
+   "Central retinal vein occlusion",
+   "Non-arteritic anterior ischaemic optic neuropathy"
   ],
   "type": "dx",
   "grp": "crao",
@@ -3774,9 +3774,9 @@
   "chap": "retina",
   "zone": "retina",
   "nearEasy": [
-   "Central retinal artery occlusion",
    "Branch retinal artery occlusion",
-   "Branch retinal vein occlusion"
+   "Central retinal vein occlusion",
+   "Non-arteritic anterior ischaemic optic neuropathy"
   ],
   "sib": [],
   "h": "8e070331210d0707"
@@ -4152,8 +4152,8 @@
   ],
   "near": [
    "Senile nuclear cataract",
-   "Intumescent cataract with phacomorphic glaucoma",
-   "Total cataract"
+   "Senile intumescent cataract",
+   "Congenital lamellar cataract"
   ],
   "type": "dx",
   "grp": "cataract",
@@ -4163,8 +4163,8 @@
   "zone": "anterior",
   "nearEasy": [
    "Senile nuclear cataract",
-   "Intumescent cataract with phacomorphic glaucoma",
-   "Total cataract"
+   "Senile intumescent cataract",
+   "Congenital lamellar cataract"
   ],
   "sib": [],
   "h": "4cce8713868cd070"
@@ -4223,9 +4223,9 @@
    }
   ],
   "near": [
-   "Posterior capsular opacification",
-   "Total cataract",
-   "Senile nuclear cataract"
+   "Neodymium:YAG laser posterior capsulotomy",
+   "Argon laser pan-retinal photocoagulation",
+   "Neodymium:YAG laser peripheral iridotomy"
   ],
   "type": "proc",
   "grp": "pco",
@@ -4234,9 +4234,9 @@
   "chap": "uvea",
   "zone": "anterior",
   "nearEasy": [
-   "Posterior capsular opacification",
-   "Total cataract",
-   "Senile nuclear cataract"
+   "Neodymium:YAG laser posterior capsulotomy",
+   "Argon laser pan-retinal photocoagulation",
+   "Neodymium:YAG laser peripheral iridotomy"
   ],
   "sib": [],
   "h": "0e33316d6d33170e"
@@ -4331,9 +4331,9 @@
    }
   ],
   "near": [
-   "Chronic Dacryocystitis",
-   "Regurgitation test",
-   "Fluorescein dye test"
+   "Probing of the nasolacrimal duct",
+   "Syringing of the lacrimal sac",
+   "Dacryocystorhinostomy"
   ],
   "type": "proc",
   "grp": "lacmassage",
@@ -4342,9 +4342,9 @@
   "chap": "lacrimal",
   "zone": "adnexa",
   "nearEasy": [
-   "Chronic Dacryocystitis",
-   "Acute dacryocystitis",
-   "Regurgitation test"
+   "Probing of the nasolacrimal duct",
+   "Syringing of the lacrimal sac",
+   "Dacryocystorhinostomy"
   ],
   "sib": [],
   "h": "3260ccdee81570b2"
@@ -4367,9 +4367,9 @@
    }
   ],
   "near": [
-   "Right sixth nerve palsy",
-   "Left oculomotor nerve palsy",
-   "Congenital Esotropia"
+   "Cover-uncover test for squint",
+   "Hirschberg corneal light reflex test",
+   "Stereopsis (Titmus) test"
   ],
   "type": "proc",
   "grp": "motility",
@@ -4378,9 +4378,9 @@
   "chap": "squint",
   "zone": "adnexa",
   "nearEasy": [
-   "Right sixth nerve palsy",
-   "Left oculomotor nerve palsy",
-   "Congenital Esotropia"
+   "Cover-uncover test for squint",
+   "Hirschberg corneal light reflex test",
+   "Stereopsis (Titmus) test"
   ],
   "sib": [],
   "h": "494949494b494996"
