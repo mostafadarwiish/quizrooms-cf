@@ -360,15 +360,36 @@ AE('a-start').onclick = () => aBegin();
 
 function aBegin() {
   if (!AITEMS || !AITEMS.length) { toast('الأطلس لسه فاضي'); return; }
-  const pool = aShuffle(AITEMS.slice());
-  const n = Math.min(AS.n, pool.length);
-  AS.list = pool.slice(0, n).map(it => ({
+  // one photo per session: dedupe by image fingerprint
+  const seen = {};
+  const uniq = [];
+  aShuffle(AITEMS.slice()).forEach(it => {
+    const k = it.h || it.img;
+    if (seen[k]) return;
+    seen[k] = 1; uniq.push(it);
+  });
+  // spread the draw over the chapters, then top up from whatever is left
+  const byChap = {};
+  uniq.forEach(it => { const c = it.chap || '-'; (byChap[c] = byChap[c] || []).push(it); });
+  const chaps = aShuffle(Object.keys(byChap));
+  const picked = [];
+  const n = Math.min(AS.n, uniq.length);
+  while (picked.length < n) {
+    let added = false;
+    for (let i = 0; i < chaps.length && picked.length < n; i++) {
+      const arr = byChap[chaps[i]];
+      if (arr && arr.length) { picked.push(arr.pop()); added = true; }
+    }
+    if (!added) break;
+  }
+  AS.list = aShuffle(picked).map(it => ({
     it,
     steps: [{ kind: 'dx' }].concat((it.qs || []).map(q => ({ kind: 'q', q })))
   }));
   AS.i = 0; AS.score = 0; AS.total = 0; AS.wrong = [];
   show('atlas');
   aItem();
+  if (AS.list.length < AS.n) toast('العدد المتاح ' + AS.list.length + ' صورة بس، مافيش تكرار للصور');
 }
 function aItem() {
   if (AS.i >= AS.list.length) { aFinish(); return; }
