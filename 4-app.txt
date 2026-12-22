@@ -460,11 +460,13 @@ function aItem() {
   const done = () => { pending--; if (pending <= 0) wrap.classList.remove('loading'); };
   const img = AE('a-img');
   put(img, list[0]);
+  img.classList.toggle('a-px', !!(cur && cur.it && cur.it.px));
   img.addEventListener('load', done, { once: true });
   img.addEventListener('error', done, { once: true });
   const img2 = AE('a-img2');
   if (list[1]) {
     img2.classList.remove('hidden'); put(img2, list[1]);
+    img2.classList.toggle('a-px', !!(cur && cur.it && cur.it.px));
     img2.addEventListener('load', done, { once: true });
     img2.addEventListener('error', done, { once: true });
   } else { img2.classList.add('hidden'); img2.removeAttribute('src'); img2.dataset.qid = ''; }
@@ -635,5 +637,5 @@ AE('a-zoomb').onclick = () => {
   ov.classList.remove('hidden');
 };
 
-AE('a-img').onclick = () => { const ov = AE('a-zoom'); ov.querySelector('img').src = AE('a-img').src; ov.classList.remove('hidden'); };
+AE('a-img').onclick = () => { const ov = AE('a-zoom'); const zi = ov.querySelector('img'); zi.src = AE('a-img').src; zi.className = AE('a-img').className; ov.classList.remove('hidden'); };
 AE('a-zoom').onclick = () => AE('a-zoom').classList.add('hidden');
