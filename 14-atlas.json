@@ -1,1 +1,764 @@
-[{"id":"a001","img":"a001.jpg","label":"Lid entropion.","qs":[{"q":"What is the definitive management of this condition?","opts":["Surgical correction of the lid margin position","Long-term topical antibiotic drops","Laser peripheral iridotomy","Systemic corticosteroids"],"a":0,"exp":"Entropion is corrected surgically; drops only protect the cornea until surgery."}]},{"id":"a002","img":"a002.jpg","label":"Symblepharon."},{"id":"a003","img":"a003.jpg","label":"Conjunctival Xerosis"},{"id":"a004","img":"a004.jpg","label":"Mucopurulent Conjunctivitis","qs":[{"q":"Which organism most commonly causes this condition?","opts":["Haemophilus aegypticus (Koch-Weeks bacillus)","Adenovirus","Morax-Axenfeld diplobacillus","Corynebacterium diphtheriae"],"a":0,"exp":"Acute mucopurulent conjunctivitis is typically due to H. aegypticus, with a summer epidemic pattern."}]},{"id":"a005","img":"a005.jpg","label":"Ophthalmia Neonatorum","qs":[{"q":"What is the main step in preventing this condition?","opts":["Treating the mother and applying antibiotic eye drops after birth","Giving systemic steroids to the newborn","Patching the eye for 48 hours","Giving vitamin A to the newborn"],"a":0,"exp":"Prevention is by treating maternal infection and routine neonatal ocular prophylaxis."}]},{"id":"a006","img":"a006.jpg","label":"Membranous Conjunctivitis","qs":[{"q":"Which complication is characteristic of this condition?","opts":["Cicatrization with symblepharon and trichiasis","Retinal detachment","Optic atrophy","Lens subluxation"],"a":0,"exp":"A true membrane heals with scarring: symblepharon, entropion, trichiasis, xerosis and corneal ulceration."}]},{"id":"a007","img":"a007.jpg","label":"Viral Conjunctivitis","qs":[{"q":"Which finding is most characteristic of this condition?","opts":["Watery discharge with a tender preauricular lymph node","Profuse purulent discharge","Foamy discharge at the canthi","A true membrane that bleeds when peeled"],"a":0,"exp":"Viral (adenoviral) conjunctivitis gives watery discharge, follicles and a tender preauricular node."}]},{"id":"a008","img":"a008.jpg","label":"Subconjunctival petechial hemorrhage","qs":[{"q":"Which statement about this finding is correct?","opts":["It is usually harmless and resolves in 1-2 weeks without treatment","It always indicates a bleeding disorder","It requires immediate surgical drainage","It causes permanent visual loss"],"a":0,"exp":"Most subconjunctival haemorrhages are spontaneous or follow minor strain and settle without treatment."}]},{"id":"a009","img":"a009.jpg","label":"Acute allergic Conjunctivitis"},{"id":"a010","img":"a010.jpg","label":"Angular Conjunctivitis","qs":[{"q":"Which organism causes this condition?","opts":["Morax-Axenfeld diplobacillus","Adenovirus","Chlamydia trachomatis","Corynebacterium diphtheriae"],"a":0,"exp":"Angular conjunctivitis is caused by Morax-Axenfeld diplobacillus; zinc drops neutralise its enzyme."}]},{"id":"a011","img":"a011.jpg","label":"Inclusion Conjunctivitis","qs":[{"q":"Which organism is responsible?","opts":["Chlamydia trachomatis serotypes D-K","Neisseria gonorrhoeae","Herpes simplex virus","Staphylococcus aureus"],"a":0,"exp":"Inclusion conjunctivitis is a chlamydial infection, often sexually transmitted in adults."}]},{"id":"a012","img":"a012.jpg","label":"Giant papillary conjunctivitis","qs":[{"q":"What is this condition most associated with?","opts":["Contact lens wear","Vitamin A deficiency","Gonococcal infection","Long-standing glaucoma"],"a":0,"exp":"Giant papillary conjunctivitis is a hypersensitivity reaction to contact lenses or prostheses."}]},{"id":"a013","img":"a013.jpg","label":"Conjunctival phlycten"},{"id":"a014","img":"a014.jpg","label":"Corneal phlycten"},{"id":"a015","img":"a015.jpg","label":"Post-trachomatous degeneration (PTDs)"},{"id":"a016","img":"a016.jpg","label":"Pannus"},{"id":"a017","img":"a017.jpg","label":"Pannus with Herbert's pits"},{"id":"a018","img":"a018.jpg","label":"Tranta's spots (limbal gelatinous masses)"},{"id":"a019","img":"a019.jpg","label":"Shield corneal ulcer"},{"id":"a020","img":"a020.jpg","label":"Acute closed angle glaucoma","qs":[{"q":"What is the definitive treatment for this condition?","opts":["Laser peripheral iridotomy","Topical antibiotics","Systemic steroids","Lens extraction in all cases"],"a":0,"exp":"Relieving pupillary block with a laser iridotomy (or surgical iridectomy) is definitive."}]},{"id":"a021","img":"a021.jpg","label":"Absolute Glaucoma","qs":[{"q":"What does 'absolute glaucoma' mean?","opts":["End-stage glaucoma with no perception of light","Acute angle closure with a fixed mid-dilated pupil","Raised pressure with a normal disc","Glaucoma secondary to trauma"],"a":0,"exp":"Absolute glaucoma is the painful blind end-stage eye, often treated by ablation or enucleation."}]},{"id":"a022","img":"a022.jpg","label":"Anterior lens dislocation","qs":[{"q":"Which systemic condition is classically associated with this finding?","opts":["Marfan syndrome","Wilson's disease","Neurofibromatosis","Myasthenia gravis"],"a":0,"exp":"Marfan syndrome causes ectopia lentis with superotemporal lens dislocation."}]},{"id":"a023","img":"a023.jpg","label":"Intumescent cataract with Phacomorphic Glaucoma","qs":[{"q":"What is the mechanism of the raised pressure here?","opts":["A swollen intumescent lens pushes the iris forward and closes the angle","Blood fills the anterior chamber","The trabecular meshwork is scarred by previous surgery","A retinal detachment pushes the lens forward"],"a":0,"exp":"Phacomorphic glaucoma follows lens swelling with secondary angle closure."}]},{"id":"a024","img":"a024.jpg","label":"Rubeosis iridis with neovascular glaucoma","qs":[{"q":"What is the commonest cause of this finding?","opts":["Central retinal vein occlusion or diabetic retinopathy","Acute bacterial conjunctivitis","Vitamin A deficiency","Retinitis pigmentosa"],"a":0,"exp":"Rubeosis iridis follows retinal ischaemia, most often CRVO or proliferative diabetic retinopathy."}]},{"id":"a025","img":"a025.jpg","label":"Neovascular glaucoma"},{"id":"a026","img":"a026.jpg","label":"Laser Peripheral Iridotomy","qs":[{"q":"What is the main indication for this procedure?","opts":["Angle-closure glaucoma with pupillary block","Bacterial corneal ulcer","Chronic dacryocystitis","Retinal detachment"],"a":0,"exp":"A laser peripheral iridotomy relieves pupillary block in angle closure."}]},{"id":"a027","img":"a027.jpg","label":"External Fistulizing operation","qs":[{"q":"What does this operation create?","opts":["A fistula from the anterior chamber to the subconjunctival space","A new drainage channel into the vitreous","A permanent pupil","A bypass of the lacrimal sac"],"a":0,"exp":"Fistulising surgery drains aqueous into a subconjunctival bleb."}]},{"id":"a028","img":"a028.jpg","label":"Sector Iridectomy"},{"id":"a029","img":"a029.jpg","label":"Peripheral Iridectomy"},{"id":"a030","img":"a030.jpg","label":"Festooned Shaped Pupil"},{"id":"a031","img":"a031.jpg","label":"Ring synechiae & complicated cataract"},{"id":"a032","img":"a032.jpg","label":"Keratic precipitates","qs":[{"q":"Keratic precipitates indicate inflammation of which structure?","opts":["The uvea (iritis / anterior uveitis)","The conjunctiva","The sclera","The retina"],"a":0,"exp":"Keratic precipitates are deposits of inflammatory cells on the corneal endothelium in anterior uveitis."}]},{"id":"a033","img":"a033.jpg","label":"Endophthalmitis","qs":[{"q":"What is the key treatment for this condition?","opts":["Intravitreal antibiotics","Topical steroid alone","Systemic vitamin A","Laser photocoagulation"],"a":0,"exp":"Endophthalmitis needs urgent intravitreal antibiotics, sometimes with vitrectomy."}]},{"id":"a034","img":"a034.jpg","label":"Panophthalmitis","qs":[{"q":"What is the usual management of this condition?","opts":["Systemic antibiotics with evisceration or enucleation","Topical antibiotic drops only","Observation","Laser iridotomy"],"a":0,"exp":"Panophthalmitis involves all coats of the eye; the eye is usually lost and needs removal."}]},{"id":"a035","img":"a035.jpg","label":"Corneal ulcer: greyish pit in the cornea","qs":[{"q":"What is the most serious complication of this lesion?","opts":["Corneal perforation","Pupillary block","Retinal detachment","Optic neuritis"],"a":0,"exp":"A corneal ulcer can perforate, causing iris prolapse, endophthalmitis or phthisis."}]},{"id":"a036","img":"a036.jpg","label":"Corneal ulcer stained with fluorescein"},{"id":"a037","img":"a037.jpg","label":"Dense Corneal Leucoma"},{"id":"a038","img":"a038.jpg","label":"Descemetocele","qs":[{"q":"What does this finding indicate?","opts":["Impending corneal perforation","A healed scar","A conjunctival cyst","A lens opacity"],"a":0,"exp":"A descemetocele is Descemet's membrane bulging through lost stroma: perforation is imminent."}]},{"id":"a039","img":"a039.jpg","label":"Adherent leucoma with iris prolapse"},{"id":"a040","img":"a040.jpg","label":"Anterior Staphyloma"},{"id":"a041","img":"a041.jpg","label":"Bacterial (hypopyon) corneal ulcer","qs":[{"q":"What does the hypopyon in this picture consist of?","opts":["Pus (white cells) in the anterior chamber","Blood in the anterior chamber","Lens material","Vitreous gel"],"a":0,"exp":"A hypopyon is a layer of pus in the anterior chamber, a sign of severe intraocular infection."}]},{"id":"a042","img":"a042.jpg","label":"Dendritic Corneal Ulcer","qs":[{"q":"What is the most appropriate treatment of this lesion?","opts":["Topical acyclovir with debridement avoided","Topical steroid alone","Systemic antibiotics","Laser photocoagulation"],"a":0,"exp":"A dendritic ulcer is herpetic; antivirals are used and steroids are avoided while the epithelium is ulcerated."}]},{"id":"a043","img":"a043.jpg","label":"Geographic Corneal Ulcer"},{"id":"a044","img":"a044.jpg","label":"Neuropathic keratopathy","qs":[{"q":"Which nerve lesion causes this condition?","opts":["Trigeminal (V) nerve damage","Facial (VII) nerve palsy","Oculomotor (III) nerve palsy","Optic nerve damage"],"a":0,"exp":"Loss of corneal sensation (V nerve) causes neurotrophic keratopathy."}]},{"id":"a045","img":"a045.jpg","label":"Exposure keratopathy"},{"id":"a046","img":"a046.jpg","label":"Photophthalmia","qs":[{"q":"What causes this condition?","opts":["Ultraviolet exposure, typically from arc welding or snow","Bacterial infection","Vitamin A deficiency","Raised intraocular pressure"],"a":0,"exp":"Photophthalmia is a UV burn of the corneal epithelium."}]},{"id":"a047","img":"a047.jpg","label":"Bitot’s Spots","qs":[{"q":"What deficiency causes this finding?","opts":["Vitamin A deficiency","Vitamin C deficiency","Vitamin D deficiency","Iron deficiency"],"a":0,"exp":"Bitot's spots are conjunctival keratin plaques of xerophthalmia due to vitamin A deficiency."}]},{"id":"a048","img":"a048.jpg","label":"Keratomalacia","qs":[{"q":"What is the treatment of this condition?","opts":["Systemic vitamin A plus corneal protection","Topical steroids","Laser iridotomy","Systemic antibiotics alone"],"a":0,"exp":"Keratomalacia is a medical emergency of vitamin A deficiency; the cornea can melt."}]},{"id":"a049","img":"a049.jpg","label":"Central Corneal Nebula"},{"id":"a050","img":"a050.jpg","label":"Vascularization"},{"id":"a051","img":"a051.jpg","label":"Penetrating keratoplasty (stitches in graft)"},{"id":"a052","img":"a052.jpg","label":"Soft & Rigid Contact Lens"},{"id":"a053","img":"a053.jpg","label":"Intracorneal Rings"},{"id":"a054","img":"a054.jpg","label":". Necrotizing Scleritis","qs":[{"q":"Which systemic disease is most associated with this condition?","opts":["Rheumatoid arthritis","Diabetes insipidus","Hyperthyroidism","Sickle cell disease"],"a":0,"exp":"Necrotising scleritis is strongly linked to rheumatoid arthritis and other collagen diseases."}]},{"id":"a055","img":"a055.jpg","label":"Scleromalacia perforans"},{"id":"a056","img":"a056.jpg","label":"Diabetic maculopathy","qs":[{"q":"What is the main treatment of this finding?","opts":["Glycaemic control with focal or grid laser and anti-VEGF","Topical antibiotics","Systemic steroids","Laser iridotomy"],"a":0,"exp":"Diabetic maculopathy is treated by controlling diabetes plus laser or anti-VEGF injections."}]},{"id":"a057","img":"a057.jpg","label":"Retinitis pigmentosa","qs":[{"q":"Which visual field change is typical of this disease?","opts":["Ring scotoma with night blindness","Central scotoma","Bitemporal hemianopia","Enlarged blind spot"],"a":0,"exp":"Retinitis pigmentosa causes night blindness, bone-spicule pigmentation and a ring scotoma."}]},{"id":"a058","img":"a058.jpg","label":"Senile hypermature cataract"},{"id":"a059","img":"a060.jpg","label":"Anterior dislocation of the crystalline lens"},{"id":"a060","img":"a061.jpg","label":"Sub-scleral trabeculectomy"},{"id":"a061","img":"a062.jpg","label":"Regular astigmatism"},{"id":"a062","img":"a063.jpg","label":"Fluorescein angiography in CRVO","qs":[{"q":"What is the classic angiographic appearance in this condition?","opts":["Blood and thunder fundus with delayed venous filling","Cherry-red spot","Leakage from disc neovascularisation only","Normal angiogram"],"a":0,"exp":"CRVO shows extensive haemorrhage ('blood and thunder') with delayed venous filling."}]},{"id":"a063","img":"a064.jpg","label":"Rubeosis iridis in CRVO"},{"id":"a064","img":"a065.jpg","label":"CRAO with sparing of Cilio-retinal artery","qs":[{"q":"Which sign is seen at the macula in this condition?","opts":["Cherry-red spot","Bull's eye maculopathy","Macular hole","Drusen"],"a":0,"exp":"CRAO spares the fovea's choroidal supply, giving a cherry-red spot against pale retina."}]},{"id":"a065","img":"a066.jpg","label":"Exudative retinal detachment"},{"id":"a066","img":"a067.jpg","label":"Vitreous Hemorrhage","qs":[{"q":"Which is the commonest cause of this finding?","opts":["Proliferative diabetic retinopathy","Acute conjunctivitis","Vitamin A deficiency","Corneal ulcer"],"a":0,"exp":"Vitreous haemorrhage most often comes from proliferative diabetic retinopathy or trauma."}]},{"id":"a067","img":"a068.jpg","label":"Papillitis","qs":[{"q":"Papillitis means inflammation of which structure?","opts":["The optic nerve head","The conjunctiva","The uvea","The sclera"],"a":0,"exp":"Papillitis is inflammation of the optic disc, with disc swelling and visual loss."}]},{"id":"a068","img":"a069.jpg","label":"Secondary Optic Atrophy"},{"id":"a069","img":"a070.jpg","label":"Enlargement of the blind spot"},{"id":"a070","img":"a071.jpg","label":"Argyll Robertson Pupil","qs":[{"q":"Which disease is classically associated with this pupil?","opts":["Neurosyphilis","Vitamin A deficiency","Acute glaucoma","Retinal detachment"],"a":0,"exp":"The Argyll Robertson pupil is small and irregular, reacting to accommodation but not to light, in neurosyphilis."}]},{"id":"a071","img":"a072.jpg","label":"Hutchinson's Pupil","qs":[{"q":"This pupil is a sign of palsy of which nerve?","opts":["Oculomotor (III) nerve","Facial (VII) nerve","Trigeminal (V) nerve","Optic (II) nerve"],"a":0,"exp":"Hutchinson's pupil is a fixed dilated pupil from a third nerve lesion."}]},{"id":"a072","img":"a073.jpg","label":"Enophthalmos &limited elevation"},{"id":"a073","img":"a074.jpg","label":"Corneal Foreign Body","qs":[{"q":"What is the first step in managing this?","opts":["Remove the foreign body and give topical antibiotic cover","Give systemic steroids","Patch the eye without removal","Laser the cornea"],"a":0,"exp":"The foreign body is removed under magnification, with antibiotic cover and a tetanus check."}]},{"id":"a074","img":"a075.jpg","label":"Blood Staining of Cornea"},{"id":"a075","img":"a076.jpg","label":"Corneal Rupture"},{"id":"a076","img":"a077.jpg","label":"Scleral Rupture"},{"id":"a077","img":"a078.jpg","label":"Traumatic hyphema","qs":[{"q":"Which complication should be watched for after this injury?","opts":["Secondary glaucoma and rebleeding","Cataract within hours in all cases","Retinal detachment within hours","Optic atrophy within hours"],"a":0,"exp":"Traumatic hyphema can rebleed and raise the pressure; it needs follow-up and usually a shield."}]},{"id":"a078","img":"a079.jpg","label":"Iris sphincter tears"},{"id":"a079","img":"a080.jpg","label":"Iridodialysis","qs":[{"q":"What does this injury do to the iris?","opts":["Tears the iris root from the ciliary body, giving a D-shaped pupil","Damages the lens capsule only","Paralyses the ciliary muscle only","Tears the retina at the ora serrata only"],"a":0,"exp":"Iridodialysis is a tear at the iris root; it gives a D-shaped pupil and sometimes monocular diplopia."}]},{"id":"a080","img":"a081.jpg","label":"Vossius ring","qs":[{"q":"What causes this ring on the lens?","opts":["Imprint of iris pigment after blunt trauma","Copper deposition","Iron deposition","Steroid use"],"a":0,"exp":"Vossius ring is a pigment imprint of the pupillary margin on the anterior lens capsule after blunt trauma."}]},{"id":"a081","img":"a082.jpg","label":"Subluxation of Lens"},{"id":"a082","img":"a083.jpg","label":"Retinal breaks & Detachment"},{"id":"a083","img":"a084.jpg","label":"Optic Nerve Avulsion"},{"id":"a084","img":"a085.jpg","label":"Corneal Laceration"},{"id":"a085","img":"a086.jpg","label":"Scleral Laceration"},{"id":"a086","img":"a087.jpg","label":"Kayser-Fleischer ring","qs":[{"q":"Which disease is associated with this finding?","opts":["Wilson's disease (copper)","Sickle cell disease","Haemochromatosis","Lead poisoning"],"a":0,"exp":"A Kayser-Fleischer ring is copper deposition in Descemet's membrane in Wilson's disease."}]},{"id":"a087","img":"a088.jpg","label":"Sunflower cataract.","qs":[{"q":"This cataract is caused by deposition of which metal?","opts":["Copper","Iron","Silver","Lead"],"a":0,"exp":"A sunflower cataract is chalcosis, copper deposition in the lens capsule after an intraocular foreign body."}]},{"id":"a088","img":"a089.jpg","label":"Sympathetic ophthalmitis","qs":[{"q":"What precedes this condition?","opts":["A penetrating injury to the other eye","Long-standing cataract","Chronic conjunctivitis","Vitamin A deficiency"],"a":0,"exp":"Sympathetic ophthalmitis is a bilateral granulomatous uveitis after penetrating trauma to the fellow eye."}]},{"id":"a089","img":"a090.jpg","label":"Fluorescein Dye test","qs":[{"q":"What does this test assess?","opts":["Corneal epithelial integrity and lacrimal drainage patency","Retinal perfusion","Optic nerve function","Lens opacity"],"a":0,"exp":"Fluorescein stains epithelial defects and is also used in the dye disappearance test of the lacrimal passages."}]},{"id":"a090","img":"a091.jpg","label":"Dacryocystography"},{"id":"a091","img":"a092.jpg","label":"Silicone intubation"},{"id":"a092","img":"a093.jpg","label":"Congenital Esotropia","qs":[{"q":"What is the usual treatment of this condition?","opts":["Surgery on the extraocular muscles in early childhood","Long-term patching only","Prisms for life","No treatment at all"],"a":0,"exp":"Congenital esotropia is managed by early squint surgery, with correction of refractive error."}]},{"id":"a093","img":"a094.jpg","label":"Accommodative esotropia (fully corrected by glasses)","qs":[{"q":"What is the first-line treatment of this squint?","opts":["Full correction of hypermetropia with glasses","Surgery on the medial rectus","Botulinum toxin to the lateral rectus","Occlusion of the good eye"],"a":0,"exp":"Accommodative esotropia is fully or partly corrected by the hypermetropic spectacle correction."}]},{"id":"a094","img":"a095.jpg","label":"Left Oculomotor Nerve Palsy","qs":[{"q":"Where does the eye deviate in this palsy?","opts":["Down and out, with ptosis and a dilated pupil","Up and in, with ptosis","Straight ahead with no ptosis","Down and in, with a small pupil"],"a":0,"exp":"Third nerve palsy leaves the eye down and out with ptosis and a fixed dilated pupil."}]},{"id":"a095","img":"a096.jpg","label":"Epicanthus causing Pseudo convergent squint"},{"id":"a096","img":"a097.jpg","label":"Coloboma of the lid Distichiasis"},{"id":"a097","img":"a098.jpg","label":"Senile ptosis","qs":[{"q":"What is the usual cause of this condition?","opts":["Age-related dehiscence of the levator aponeurosis","A third nerve palsy","Myasthenia gravis in all cases","A lid tumour"],"a":0,"exp":"Senile ptosis is usually aponeurotic; it is repaired surgically by levator advancement."}]},{"id":"a098","img":"a099.jpg","label":"Pseudo ptosis"},{"id":"a099","img":"a100.jpg","label":"Madarosis Poliosis"},{"id":"a100","img":"a101.jpg","label":"Senile Ectropion","qs":[{"q":"What is the underlying cause of this condition?","opts":["Horizontal lid laxity with age","A third nerve palsy","A seventh nerve palsy","Thyroid eye disease"],"a":0,"exp":"Senile ectropion results from horizontal lid laxity; a lateral tarsal strip or similar repair corrects it."}]},{"id":"a101","img":"a103.jpg","label":"Squamous blepharitis"},{"id":"a102","img":"a104.jpg","label":"Parasitic Blepharitis"},{"id":"a103","img":"a105.jpg","label":"blepharoconjunctivitis"},{"id":"a104","img":"a106.jpg","label":"Xanthelasma Dermatochalasis"},{"id":"a105","img":"a107.jpg","label":"Stye","qs":[{"q":"What is the initial treatment of this lesion?","opts":["Warm compresses and topical antibiotic","Immediate incision and curettage","Systemic steroids","Excision of the lid margin"],"a":0,"exp":"A stye (external hordeolum) usually settles with warm compresses and antibiotic cover."}]},{"id":"a106","img":"a108.jpg","label":"Chalazion","qs":[{"q":"What is the usual treatment of this lesion?","opts":["Incision and curettage if it persists","Warm compresses only for ever","Systemic steroids","Laser iridotomy"],"a":0,"exp":"A chalazion is a blocked meibomian gland; persistent lesions are treated by incision and curettage."}]},{"id":"a107","img":"a109.jpg","label":"Retrobulbar hemorrhage"},{"id":"a108","img":"a110.jpg","label":"Dilated & tortuous episcleral vessels"},{"id":"a109","img":"a111.jpg","label":"Panophthalmitis"},{"id":"a110","img":"a113.jpg","label":"Ophthalmia Neonatorum"},{"id":"a111","img":"a114.jpg","label":"Left Leucocoria","qs":[{"q":"What must be excluded when this sign is seen in a child?","opts":["Retinoblastoma","Acute conjunctivitis","Corneal ulcer","Chalazion"],"a":0,"exp":"Leucocoria in a child must be investigated urgently for retinoblastoma."}]},{"id":"a112","img":"a115.jpg","label":"Left Leukocoria with Retinoblastoma on Ophthalmoscopy"},{"id":"a113","img":"a116.jpg","label":"Chronic Dacryocystitis","qs":[{"q":"What is the definitive treatment of this condition?","opts":["Dacryocystorhinostomy","Topical antibiotic drops alone","Systemic steroids","Laser iridotomy"],"a":0,"exp":"Chronic dacryocystitis from nasolacrimal obstruction is treated by DCR."}]},{"id":"a114","img":"a117.jpg","label":"Dacryocystorhinostomy"},{"id":"a115","img":"a118.jpg","label":"Acute dacryocystitis","qs":[{"q":"What is the immediate treatment of this condition?","opts":["Systemic antibiotics with warm compresses and drainage if an abscess forms","Laser iridotomy","Intravitreal antibiotics","Corneal grafting"],"a":0,"exp":"Acute dacryocystitis is treated with systemic antibiotics; an abscess is drained, then DCR later."}]},{"id":"a116","img":"a119.jpg","label":"Canaliculitis"},{"id":"a117","img":"a120.jpg","label":"Rose bengal staining of conjunctiva"},{"id":"a118","img":"a121.jpg","label":"Fluorescein staining of cornea"},{"id":"a119","img":"a122.jpg","label":"Primary Congenital Glaucoma","qs":[{"q":"Which operation is used for this condition?","opts":["Opens the angle (goniotomy or trabeculotomy)","Trabeculectomy with mitomycin","Laser peripheral iridotomy","Corneal grafting"],"a":0,"exp":"Primary congenital glaucoma is treated by angle surgery (goniotomy or trabeculotomy)."}]},{"id":"a120","img":"a123.jpg","label":"Coronary Cataract"},{"id":"a121","img":"a124.jpg","label":"Blue dot Cataract"},{"id":"a122","img":"a125.jpg","label":"Sutural Cataract"}]
+[
+{
+"id": "a001",
+"img": "a001.jpg",
+"label": "Lid entropion.",
+"qs": [
+{
+"q": "What is the definitive management of this condition?",
+"opts": [
+"Surgical correction of the lid margin position",
+"Long-term topical antibiotic drops",
+"Laser peripheral iridotomy",
+"Systemic corticosteroids"
+],
+"a": 0,
+"exp": "Entropion is corrected surgically; drops only protect the cornea until surgery."
+}
+]
+},
+{
+"id": "a002",
+"img": "a002.jpg",
+"label": "Symblepharon."
+},
+{
+"id": "a003",
+"img": "a003.jpg",
+"label": "Purulent Conjunctivitis"
+},
+{
+"id": "a004",
+"img": "a004.jpg",
+"label": "Ophthalmia Neonatorum",
+"qs": [
+{
+"q": "What is the main step in preventing this condition?",
+"opts": [
+"Treating the mother and applying antibiotic eye drops after birth",
+"Giving systemic steroids to the newborn",
+"Patching the eye for 48 hours",
+"Giving vitamin A to the newborn"
+],
+"a": 0,
+"exp": "Prevention is by treating maternal infection and routine neonatal ocular prophylaxis."
+}
+]
+},
+{
+"id": "a005",
+"img": "a005.jpg",
+"label": "Viral Conjunctivitis",
+"qs": [
+{
+"q": "Which finding is most characteristic of this condition?",
+"opts": [
+"Watery discharge with a tender preauricular lymph node",
+"Profuse purulent discharge",
+"Foamy discharge at the canthi",
+"A true membrane that bleeds when peeled"
+],
+"a": 0,
+"exp": "Viral (adenoviral) conjunctivitis gives watery discharge, follicles and a tender preauricular node."
+}
+]
+},
+{
+"id": "a006",
+"img": "a006.jpg",
+"label": "Subconjunctival petechial haemorrhage"
+},
+{
+"id": "a007",
+"img": "a007.jpg",
+"label": "Angular Conjunctivitis",
+"qs": [
+{
+"q": "Which organism causes this condition?",
+"opts": [
+"Morax-Axenfeld diplobacillus",
+"Adenovirus",
+"Chlamydia trachomatis",
+"Corynebacterium diphtheriae"
+],
+"a": 0,
+"exp": "Angular conjunctivitis is caused by Morax-Axenfeld diplobacillus; zinc drops neutralise its enzyme."
+}
+]
+},
+{
+"id": "a008",
+"img": "a008.jpg",
+"label": "Giant papillary conjunctivitis",
+"qs": [
+{
+"q": "What is this condition most associated with?",
+"opts": [
+"Contact lens wear",
+"Vitamin A deficiency",
+"Gonococcal infection",
+"Long-standing glaucoma"
+],
+"a": 0,
+"exp": "Giant papillary conjunctivitis is a hypersensitivity reaction to contact lenses or prostheses."
+}
+]
+},
+{
+"id": "a009",
+"img": "a009.jpg",
+"label": "Shield corneal ulcer"
+},
+{
+"id": "a010",
+"img": "a010.jpg",
+"label": "Anterior lens dislocation",
+"qs": [
+{
+"q": "Which systemic condition is classically associated with this finding?",
+"opts": [
+"Marfan syndrome",
+"Wilson's disease",
+"Neurofibromatosis",
+"Myasthenia gravis"
+],
+"a": 0,
+"exp": "Marfan syndrome causes ectopia lentis with superotemporal lens dislocation."
+}
+]
+},
+{
+"id": "a011",
+"img": "a011.jpg",
+"label": "Rubeosis Iridis with N"
+},
+{
+"id": "a012",
+"img": "a012.jpg",
+"label": "vascular Glaucoma"
+},
+{
+"id": "a013",
+"img": "a013.jpg",
+"label": "Laser Peripheral lridotomy"
+},
+{
+"id": "a014",
+"img": "a014.jpg",
+"label": "Sector Iridectomy"
+},
+{
+"id": "a015",
+"img": "a015.jpg",
+"label": "Endophthalmitis",
+"qs": [
+{
+"q": "What is the key treatment for this condition?",
+"opts": [
+"Intravitreal antibiotics",
+"Topical steroid alone",
+"Systemic vitamin A",
+"Laser photocoagulation"
+],
+"a": 0,
+"exp": "Endophthalmitis needs urgent intravitreal antibiotics, sometimes with vitrectomy."
+}
+]
+},
+{
+"id": "a016",
+"img": "a016.jpg",
+"label": "Panophthalmitis",
+"qs": [
+{
+"q": "What is the usual management of this condition?",
+"opts": [
+"Systemic antibiotics with evisceration or enucleation",
+"Topical antibiotic drops only",
+"Observation",
+"Laser iridotomy"
+],
+"a": 0,
+"exp": "Panophthalmitis involves all coats of the eye; the eye is usually lost and needs removal."
+}
+]
+},
+{
+"id": "a017",
+"img": "a017.jpg",
+"label": "Corneal Ulcer: A: Grayish pit in the Cornea"
+},
+{
+"id": "a018",
+"img": "a018.jpg",
+"label": "Dense Corneal Leucoma"
+},
+{
+"id": "a019",
+"img": "a019.jpg",
+"label": "Neuropathic keratopathy",
+"qs": [
+{
+"q": "Which nerve lesion causes this condition?",
+"opts": [
+"Trigeminal (V) nerve damage",
+"Facial (VII) nerve palsy",
+"Oculomotor (III) nerve palsy",
+"Optic nerve damage"
+],
+"a": 0,
+"exp": "Loss of corneal sensation (V nerve) causes neurotrophic keratopathy."
+}
+]
+},
+{
+"id": "a020",
+"img": "a020.jpg",
+"label": "Exposure keratopathy"
+},
+{
+"id": "a021",
+"img": "a021.jpg",
+"label": "Photophthalmia",
+"qs": [
+{
+"q": "What causes this condition?",
+"opts": [
+"Ultraviolet exposure, typically from arc welding or snow",
+"Bacterial infection",
+"Vitamin A deficiency",
+"Raised intraocular pressure"
+],
+"a": 0,
+"exp": "Photophthalmia is a UV burn of the corneal epithelium."
+}
+]
+},
+{
+"id": "a022",
+"img": "a022.jpg",
+"label": "Keratomalacia",
+"qs": [
+{
+"q": "What is the treatment of this condition?",
+"opts": [
+"Systemic vitamin A plus corneal protection",
+"Topical steroids",
+"Laser iridotomy",
+"Systemic antibiotics alone"
+],
+"a": 0,
+"exp": "Keratomalacia is a medical emergency of vitamin A deficiency; the cornea can melt."
+}
+]
+},
+{
+"id": "a023",
+"img": "a023.jpg",
+"label": "Central Corneal Nebula"
+},
+{
+"id": "a024",
+"img": "a024.jpg",
+"label": "Apical protrusion of Cornea"
+},
+{
+"id": "a025",
+"img": "a025.jpg",
+"label": "Nodular Scleritis"
+},
+{
+"id": "a026",
+"img": "a026.jpg",
+"label": ". Necrotizing Scleritis",
+"qs": [
+{
+"q": "Which systemic disease is most associated with this condition?",
+"opts": [
+"Rheumatoid arthritis",
+"Diabetes insipidus",
+"Hyperthyroidism",
+"Sickle cell disease"
+],
+"a": 0,
+"exp": "Necrotising scleritis is strongly linked to rheumatoid arthritis and other collagen diseases."
+}
+]
+},
+{
+"id": "a027",
+"img": "a027.jpg",
+"label": "Branch Retinal Vein Occlusion"
+},
+{
+"id": "a028",
+"img": "a028.jpg",
+"label": "Rhegmatogenous retinal detachment"
+},
+{
+"id": "a029",
+"img": "a029.jpg",
+"label": "Tractional Retinal Detachment"
+},
+{
+"id": "a030",
+"img": "a030.jpg",
+"label": "Vitreous Hemorrhage",
+"qs": [
+{
+"q": "Which is the commonest cause of this finding?",
+"opts": [
+"Proliferative diabetic retinopathy",
+"Acute conjunctivitis",
+"Vitamin A deficiency",
+"Corneal ulcer"
+],
+"a": 0,
+"exp": "Vitreous haemorrhage most often comes from proliferative diabetic retinopathy or trauma."
+}
+]
+},
+{
+"id": "a031",
+"img": "a031.jpg",
+"label": "Papillitis",
+"qs": [
+{
+"q": "Papillitis means inflammation of which structure?",
+"opts": [
+"The optic nerve head",
+"The conjunctiva",
+"The uvea",
+"The sclera"
+],
+"a": 0,
+"exp": "Papillitis is inflammation of the optic disc, with disc swelling and visual loss."
+}
+]
+},
+{
+"id": "a032",
+"img": "a032.jpg",
+"label": "Secondary Optic Atrophy"
+},
+{
+"id": "a033",
+"img": "a033.jpg",
+"label": "Papilledema"
+},
+{
+"id": "a034",
+"img": "a034.jpg",
+"label": "Blood Staining of Cornea"
+},
+{
+"id": "a035",
+"img": "a035.jpg",
+"label": "Corneal Rupture"
+},
+{
+"id": "a036",
+"img": "a036.jpg",
+"label": "Scleral Rupture"
+},
+{
+"id": "a037",
+"img": "a037.jpg",
+"label": "Irido-dialysis",
+"qs": [
+{
+"q": "What does this injury do to the iris?",
+"opts": [
+"Tears the iris root from the ciliary body, giving a D-shaped pupil",
+"Damages the lens capsule only",
+"Paralyses the ciliary muscle only",
+"Tears the retina at the ora serrata only"
+],
+"a": 0,
+"exp": "Iridodialysis is a tear at the iris root; it gives a D-shaped pupil and sometimes monocular diplopia."
+}
+]
+},
+{
+"id": "a038",
+"img": "a038.jpg",
+"label": "Vossius ring",
+"qs": [
+{
+"q": "What causes this ring on the lens?",
+"opts": [
+"Imprint of iris pigment after blunt trauma",
+"Copper deposition",
+"Iron deposition",
+"Steroid use"
+],
+"a": 0,
+"exp": "Vossius ring is a pigment imprint of the pupillary margin on the anterior lens capsule after blunt trauma."
+}
+]
+},
+{
+"id": "a039",
+"img": "a039.jpg",
+"label": "Retinal breaks & Detachment"
+},
+{
+"id": "a040",
+"img": "a040.jpg",
+"label": "Corneal Laceration"
+},
+{
+"id": "a041",
+"img": "a041.jpg",
+"label": "Heterochromia iridis"
+},
+{
+"id": "a042",
+"img": "a042.jpg",
+"label": "Sympathetic Ophthalmitis",
+"qs": [
+{
+"q": "What precedes this condition?",
+"opts": [
+"A penetrating injury to the other eye",
+"Long-standing cataract",
+"Chronic conjunctivitis",
+"Vitamin A deficiency"
+],
+"a": 0,
+"exp": "Sympathetic ophthalmitis is a bilateral granulomatous uveitis after penetrating trauma to the fellow eye."
+}
+]
+},
+{
+"id": "a043",
+"img": "a043.jpg",
+"label": "Congenital Esotropia",
+"qs": [
+{
+"q": "What is the usual treatment of this condition?",
+"opts": [
+"Surgery on the extraocular muscles in early childhood",
+"Long-term patching only",
+"Prisms for life",
+"No treatment at all"
+],
+"a": 0,
+"exp": "Congenital esotropia is managed by early squint surgery, with correction of refractive error."
+}
+]
+},
+{
+"id": "a044",
+"img": "a044.jpg",
+"label": "Senile Entropion"
+},
+{
+"id": "a045",
+"img": "a045.jpg",
+"label": "Senile Ectropion",
+"qs": [
+{
+"q": "What is the underlying cause of this condition?",
+"opts": [
+"Horizontal lid laxity with age",
+"A third nerve palsy",
+"A seventh nerve palsy",
+"Thyroid eye disease"
+],
+"a": 0,
+"exp": "Senile ectropion results from horizontal lid laxity; a lateral tarsal strip or similar repair corrects it."
+}
+]
+},
+{
+"id": "a046",
+"img": "a046.jpg",
+"label": "Squamous blepharitis"
+},
+{
+"id": "a047",
+"img": "a047.jpg",
+"label": "Chalazion",
+"qs": [
+{
+"q": "What is the usual treatment of this lesion?",
+"opts": [
+"Incision and curettage if it persists",
+"Warm compresses only for ever",
+"Systemic steroids",
+"Laser iridotomy"
+],
+"a": 0,
+"exp": "A chalazion is a blocked meibomian gland; persistent lesions are treated by incision and curettage."
+}
+]
+},
+{
+"id": "a048",
+"img": "a048.jpg",
+"label": "Chronic Dacryocystitis",
+"qs": [
+{
+"q": "What is the definitive treatment of this condition?",
+"opts": [
+"Dacryocystorhinostomy",
+"Topical antibiotic drops alone",
+"Systemic steroids",
+"Laser iridotomy"
+],
+"a": 0,
+"exp": "Chronic dacryocystitis from nasolacrimal obstruction is treated by DCR."
+}
+]
+},
+{
+"id": "a049",
+"img": "a049.jpg",
+"label": "Acute dacryocystitis",
+"qs": [
+{
+"q": "What is the immediate treatment of this condition?",
+"opts": [
+"Systemic antibiotics with warm compresses and drainage if an abscess forms",
+"Laser iridotomy",
+"Intravitreal antibiotics",
+"Corneal grafting"
+],
+"a": 0,
+"exp": "Acute dacryocystitis is treated with systemic antibiotics; an abscess is drained, then DCR later."
+}
+]
+},
+{
+"id": "a050",
+"img": "a050.jpg",
+"label": "Canaliculitis"
+},
+{
+"id": "a051",
+"img": "a051.jpg",
+"label": "Schirmer’s test"
+},
+{
+"id": "a052",
+"img": "a052.jpg",
+"label": "Mucopurulent conjunctivitis",
+"qs": [
+{
+"q": "Which organism most commonly causes this condition?",
+"opts": [
+"Haemophilus aegypticus (Koch-Weeks bacillus)",
+"Adenovirus",
+"Morax-Axenfeld diplobacillus",
+"Corynebacterium diphtheriae"
+],
+"a": 0,
+"exp": "Acute mucopurulent conjunctivitis is typically due to H. aegypticus, with a summer epidemic pattern."
+}
+]
+},
+{
+"id": "a053",
+"img": "a053.jpg",
+"label": "Pannus with Herbert's pits"
+},
+{
+"id": "a054",
+"img": "a054.jpg",
+"label": "Keratic precipitates",
+"qs": [
+{
+"q": "Keratic precipitates indicate inflammation of which structure?",
+"opts": [
+"The uvea (iritis / anterior uveitis)",
+"The conjunctiva",
+"The sclera",
+"The retina"
+],
+"a": 0,
+"exp": "Keratic precipitates are deposits of inflammatory cells on the corneal endothelium in anterior uveitis."
+}
+]
+},
+{
+"id": "a055",
+"img": "a055.jpg",
+"label": "Diffuse scleritis"
+},
+{
+"id": "a056",
+"img": "a056.jpg",
+"label": "Scleromalacia perforans"
+},
+{
+"id": "a057",
+"img": "a057.jpg",
+"label": "Senile nuclear cataract"
+},
+{
+"id": "a058",
+"img": "a058.jpg",
+"label": "Senile hypermature cataract"
+},
+{
+"id": "a059",
+"img": "a059.jpg",
+"label": "Central retinal vein occlusion"
+},
+{
+"id": "a060",
+"img": "a060.jpg",
+"label": "Fluorescein angiography in CRVO",
+"qs": [
+{
+"q": "What is the classic angiographic appearance in this condition?",
+"opts": [
+"Blood and thunder fundus with delayed venous filling",
+"Cherry-red spot",
+"Leakage from disc neovascularisation only",
+"Normal angiogram"
+],
+"a": 0,
+"exp": "CRVO shows extensive haemorrhage ('blood and thunder') with delayed venous filling."
+}
+]
+},
+{
+"id": "a061",
+"img": "a061.jpg",
+"label": "Rubeosis iridis"
+},
+{
+"id": "a062",
+"img": "a062.jpg",
+"label": "Post-papilloedemic optic atrophy"
+},
+{
+"id": "a063",
+"img": "a063.jpg",
+"label": "Horner's syndrome"
+},
+{
+"id": "a064",
+"img": "a064.jpg",
+"label": "Commotio retinae"
+},
+{
+"id": "a065",
+"img": "a065.jpg",
+"label": "Regurgitation test"
+},
+{
+"id": "a066",
+"img": "a066.jpg",
+"label": "Epicanthus causing pseudo-convergent squint"
+},
+{
+"id": "a067",
+"img": "a067.jpg",
+"label": "Congenital ptosis"
+},
+{
+"id": "a068",
+"img": "a068.jpg",
+"label": "Senile ptosis",
+"qs": [
+{
+"q": "What is the usual cause of this condition?",
+"opts": [
+"Age-related dehiscence of the levator aponeurosis",
+"A third nerve palsy",
+"Myasthenia gravis in all cases",
+"A lid tumour"
+],
+"a": 0,
+"exp": "Senile ptosis is usually aponeurotic; it is repaired surgically by levator advancement."
+}
+]
+},
+{
+"id": "a069",
+"img": "a069.jpg",
+"label": "Mechanical ptosis"
+},
+{
+"id": "a070",
+"img": "a070.jpg",
+"label": "Pseudo ptosis"
+},
+{
+"id": "a071",
+"img": "a071.jpg",
+"label": "Trichiasis"
+},
+{
+"id": "a072",
+"img": "a072.jpg",
+"label": "Cicatricial entropion"
+},
+{
+"id": "a073",
+"img": "a073.jpg",
+"label": "Orbital cellulitis"
+},
+{
+"id": "a074",
+"img": "a074.jpg",
+"label": "Panophthalmitis",
+"qs": [
+{
+"q": "What is the usual management of this condition?",
+"opts": [
+"Systemic antibiotics with evisceration or enucleation",
+"Topical antibiotic drops only",
+"Observation",
+"Laser iridotomy"
+],
+"a": 0,
+"exp": "Panophthalmitis involves all coats of the eye; the eye is usually lost and needs removal."
+}
+]
+},
+{
+"id": "a075",
+"img": "a075.jpg",
+"label": "Left leucocoria",
+"qs": [
+{
+"q": "What must be excluded when this sign is seen in a child?",
+"opts": [
+"Retinoblastoma",
+"Acute conjunctivitis",
+"Corneal ulcer",
+"Chalazion"
+],
+"a": 0,
+"exp": "Leucocoria in a child must be investigated urgently for retinoblastoma."
+}
+]
+},
+{
+"id": "a076",
+"img": "a076.jpg",
+"label": "Left leukocoria with retinoblastoma"
+},
+{
+"id": "a077",
+"img": "a077.jpg",
+"label": "Primary congenital glaucoma",
+"qs": [
+{
+"q": "Which operation is used for this condition?",
+"opts": [
+"Opens the angle (goniotomy or trabeculotomy)",
+"Trabeculectomy with mitomycin",
+"Laser peripheral iridotomy",
+"Corneal grafting"
+],
+"a": 0,
+"exp": "Primary congenital glaucoma is treated by angle surgery (goniotomy or trabeculotomy)."
+}
+]
+}
+]
