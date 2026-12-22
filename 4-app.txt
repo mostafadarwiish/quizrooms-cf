@@ -443,18 +443,20 @@ function aStep() {
       const famOf = (label) => { const it = AITEMS.filter(x => x.label === label)[0]; return it ? (it.fam || it.grp || label) : label; };
       const pool = [];
       const famCount = {}; famCount[cur.it.fam || cur.it.grp] = 1;
-      const take = (labels, limit) => {
+      const take = (labels, limit, curated) => {
         aShuffle(labels).forEach(l => {
           if (pool.length >= limit) return;
           if (!l || l === cur.it.label || pool.indexOf(l) >= 0) return;
           const g = famOf(l);
-          if ((famCount[g] || 0) >= 2) return;
-          if ((famCount[g] || 0) >= 1 && sib.indexOf(l) < 0) return;
+          if (!curated) {
+            if ((famCount[g] || 0) >= 2) return;
+            if ((famCount[g] || 0) >= 1 && sib.indexOf(l) < 0) return;
+          }
           famCount[g] = (famCount[g] || 0) + 1; pool.push(l);
         });
       };
       if (AS.lvl === 'h') {
-        take(near, 3);
+        take(near, 3, true);
         if (pool.length < 2) take(AITEMS.filter(x => x.type === cur.it.type && x.chap === cur.it.chap).map(x => x.label), 3);
         if (pool.length < 2) take(AITEMS.filter(x => x.type === cur.it.type).map(x => x.label), 3);
       } else {

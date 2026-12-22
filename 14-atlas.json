@@ -1,2172 +1,2160 @@
 [
-{
-"id": "a001",
-"img": "a001.jpg",
-"label": "Lid entropion",
-"qs": [
-{
-"q": "What is the definitive management of this condition?",
-"opts": [
-"Surgical correction of the lid margin position",
-"Long-term topical antibiotic drops",
-"Laser peripheral iridotomy",
-"Systemic corticosteroids"
-],
-"a": 0,
-"exp": "Entropion is corrected surgically; drops only protect the cornea until surgery."
-}
-],
-"near": [
-"Chalazion",
-"Congenital Esotropia",
-"Congenital ptosis",
-"Squamous blepharitis"
-],
-"type": "dx",
-"grp": "entropion",
-"multi": false,
-"fam": "entropion",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Trichiasis",
-"Epicanthus causing pseudo-convergent squint",
-"Regurgitation test",
-"Schirmer’s test"
-],
-"sib": []
-},
-{
-"id": "a002",
-"img": "a002.jpg",
-"label": "Symblepharon",
-"near": [
-"Subconjunctival petechial haemorrhage",
-"Heterochromia iridis",
-"Pannus with Herbert's pits",
-"Apical protrusion of Cornea"
-],
-"type": "sign",
-"grp": "symblepharon",
-"multi": false,
-"fam": "symblepharon",
-"chap": "conj",
-"zone": "anterior",
-"nearEasy": [
-"Ophthalmia Neonatorum",
-"Mucopurulent conjunctivitis",
-"Keratomalacia",
-"Corneal Rupture"
-],
-"sib": []
-},
-{
-"id": "a003",
-"img": "a003.jpg",
-"label": "Purulent Conjunctivitis",
-"near": [
-"Giant papillary conjunctivitis",
-"Neuropathic keratopathy",
-"Necrotizing scleritis",
-"Rubeosis iridis with neovascular glaucoma"
-],
-"type": "dx",
-"grp": "conj",
-"multi": false,
-"fam": "conj",
-"chap": "conj",
-"zone": "anterior",
-"nearEasy": [
-"Symblepharon",
-"Subconjunctival petechial haemorrhage",
-"Corneal ulcer with a greyish pit",
-"Pannus with Herbert's pits"
-],
-"sib": [
-"Angular Conjunctivitis",
-"Giant papillary conjunctivitis",
-"Viral Conjunctivitis"
-]
-},
-{
-"id": "a004",
-"img": "a004.jpg",
-"label": "Ophthalmia Neonatorum",
-"qs": [
-{
-"q": "What is the main step in preventing this condition?",
-"opts": [
-"Treating the mother and applying antibiotic eye drops after birth",
-"Giving systemic steroids to the newborn",
-"Patching the eye for 48 hours",
-"Giving vitamin A to the newborn"
-],
-"a": 0,
-"exp": "Prevention is by treating maternal infection and routine neonatal ocular prophylaxis."
-}
-],
-"near": [
-"Angular Conjunctivitis",
-"Rubeosis iridis with neovascular glaucoma",
-"Keratomalacia",
-"Nodular Scleritis"
-],
-"type": "dx",
-"grp": "conj",
-"multi": false,
-"fam": "conj",
-"chap": "conj",
-"zone": "anterior",
-"nearEasy": [
-"Subconjunctival petechial haemorrhage",
-"Symblepharon",
-"Sector Iridectomy",
-"Vossius ring"
-],
-"sib": [
-"Angular Conjunctivitis",
-"Giant papillary conjunctivitis"
-]
-},
-{
-"id": "a005",
-"img": "a005.jpg",
-"label": "Viral Conjunctivitis",
-"qs": [
-{
-"q": "Which finding is most characteristic of this condition?",
-"opts": [
-"Watery discharge with a tender preauricular lymph node",
-"Profuse purulent discharge",
-"Foamy discharge at the canthi",
-"A true membrane that bleeds when peeled"
-],
-"a": 0,
-"exp": "Viral (adenoviral) conjunctivitis gives watery discharge, follicles and a tender preauricular node."
-}
-],
-"near": [
-"Giant papillary conjunctivitis",
-"Diffuse scleritis",
-"Photophthalmia",
-"Exposure keratopathy"
-],
-"type": "dx",
-"grp": "conj",
-"multi": false,
-"fam": "conj",
-"chap": "conj",
-"zone": "anterior",
-"nearEasy": [
-"Symblepharon",
-"Subconjunctival petechial haemorrhage",
-"Shield corneal ulcer",
-"Laser peripheral iridotomy"
-],
-"sib": [
-"Angular Conjunctivitis",
-"Giant papillary conjunctivitis",
-"Mucopurulent conjunctivitis",
-"Purulent Conjunctivitis"
-]
-},
-{
-"id": "a006",
-"img": "a006.jpg",
-"label": "Subconjunctival petechial haemorrhage",
-"near": [
-"Symblepharon",
-"Corneal ulcer with a greyish pit",
-"Irido-dialysis",
-"Pannus with Herbert's pits"
-],
-"type": "sign",
-"grp": "subconjh",
-"multi": false,
-"fam": "subconjh",
-"chap": "conj",
-"zone": "anterior",
-"nearEasy": [
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum",
-"Photophthalmia",
-"Corneal Rupture"
-],
-"sib": []
-},
-{
-"id": "a007",
-"img": "a007.jpg",
-"label": "Angular Conjunctivitis",
-"qs": [
-{
-"q": "Which organism causes this condition?",
-"opts": [
-"Morax-Axenfeld diplobacillus",
-"Adenovirus",
-"Chlamydia trachomatis",
-"Corynebacterium diphtheriae"
-],
-"a": 0,
-"exp": "Angular conjunctivitis is caused by Morax-Axenfeld diplobacillus; zinc drops neutralise its enzyme."
-}
-],
-"near": [
-"Mucopurulent conjunctivitis",
-"Corneal Rupture",
-"Nodular Scleritis",
-"Primary congenital glaucoma"
-],
-"type": "dx",
-"grp": "conj",
-"multi": false,
-"fam": "conj",
-"chap": "conj",
-"zone": "anterior",
-"nearEasy": [
-"Subconjunctival petechial haemorrhage",
-"Symblepharon",
-"Apical protrusion of Cornea",
-"Rubeosis iridis"
-],
-"sib": [
-"Giant papillary conjunctivitis",
-"Mucopurulent conjunctivitis",
-"Ophthalmia Neonatorum",
-"Purulent Conjunctivitis",
-"Viral Conjunctivitis"
-]
-},
-{
-"id": "a008",
-"img": "a008.jpg",
-"label": "Giant papillary conjunctivitis",
-"qs": [
-{
-"q": "What is this condition most associated with?",
-"opts": [
-"Contact lens wear",
-"Vitamin A deficiency",
-"Gonococcal infection",
-"Long-standing glaucoma"
-],
-"a": 0,
-"exp": "Giant papillary conjunctivitis is a hypersensitivity reaction to contact lenses or prostheses."
-}
-],
-"near": [
-"Purulent Conjunctivitis",
-"Photophthalmia",
-"Scleral Rupture",
-"Diffuse scleritis"
-],
-"type": "dx",
-"grp": "conj",
-"multi": false,
-"fam": "conj",
-"chap": "conj",
-"zone": "anterior",
-"nearEasy": [
-"Symblepharon",
-"Subconjunctival petechial haemorrhage",
-"Blood Staining of Cornea",
-"Apical protrusion of Cornea"
-],
-"sib": [
-"Angular Conjunctivitis",
-"Mucopurulent conjunctivitis",
-"Ophthalmia Neonatorum",
-"Purulent Conjunctivitis",
-"Viral Conjunctivitis"
-]
-},
-{
-"id": "a009",
-"img": "a009.jpg",
-"label": "Shield corneal ulcer",
-"near": [
-"Blood Staining of Cornea",
-"Keratic precipitates",
-"Central Corneal Nebula",
-"Apical protrusion of Cornea"
-],
-"type": "sign",
-"grp": "melt",
-"multi": false,
-"fam": "melt",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Photophthalmia",
-"Corneal Rupture",
-"Corneal Laceration",
-"Purulent Conjunctivitis"
-],
-"sib": []
-},
-{
-"id": "a010",
-"img": "a010.jpg",
-"label": "Anterior lens dislocation",
-"qs": [
-{
-"q": "Which systemic condition is classically associated with this finding?",
-"opts": [
-"Marfan syndrome",
-"Wilson's disease",
-"Neurofibromatosis",
-"Myasthenia gravis"
-],
-"a": 0,
-"exp": "Marfan syndrome causes ectopia lentis with superotemporal lens dislocation."
-}
-],
-"near": [
-"Rubeosis iridis",
-"Vossius ring",
-"Irido-dialysis",
-"Heterochromia iridis"
-],
-"type": "sign",
-"grp": "lensdisloc",
-"multi": false,
-"fam": "lensdisloc",
-"chap": "uvea",
-"zone": "anterior",
-"nearEasy": [
-"Primary congenital glaucoma",
-"Senile nuclear cataract",
-"Rubeosis iridis with neovascular glaucoma",
-"Photophthalmia"
-],
-"sib": []
-},
-{
-"id": "a011",
-"img": "a011.jpg",
-"label": "Rubeosis iridis with neovascular glaucoma",
-"near": [
-"Senile nuclear cataract",
-"Viral Conjunctivitis",
-"Scleral Rupture",
-"Angular Conjunctivitis"
-],
-"type": "dx",
-"grp": "glaucoma",
-"multi": false,
-"fam": "glaucoma",
-"chap": "uvea",
-"zone": "anterior",
-"nearEasy": [
-"Irido-dialysis",
-"Anterior lens dislocation",
-"Vossius ring",
-"Heterochromia iridis"
-],
-"sib": []
-},
-{
-"id": "a012",
-"img": "a012.jpg",
-"label": "Laser peripheral iridotomy",
-"near": [
-"Sector Iridectomy",
-"Regurgitation test",
-"Schirmer’s test"
-],
-"type": "proc",
-"grp": "p-laser",
-"multi": false,
-"fam": "p-laser",
-"chap": "proc",
-"zone": "anterior",
-"nearEasy": [
-"Senile nuclear cataract",
-"Dense Corneal Leucoma",
-"Primary congenital glaucoma",
-"Scleromalacia perforans"
-],
-"sib": []
-},
-{
-"id": "a013",
-"img": "a013.jpg",
-"label": "Sector Iridectomy",
-"near": [
-"Laser peripheral iridotomy",
-"Regurgitation test",
-"Schirmer’s test"
-],
-"type": "proc",
-"grp": "p-surg",
-"multi": false,
-"fam": "p-surg",
-"chap": "proc",
-"zone": "anterior",
-"nearEasy": [
-"Irido-dialysis",
-"Photophthalmia",
-"Rubeosis iridis with neovascular glaucoma",
-"Giant papillary conjunctivitis"
-],
-"sib": []
-},
-{
-"id": "a014",
-"img": "a014.jpg",
-"label": "Endophthalmitis",
-"qs": [
-{
-"q": "What is the key treatment for this condition?",
-"opts": [
-"Intravitreal antibiotics",
-"Topical steroid alone",
-"Systemic vitamin A",
-"Laser photocoagulation"
-],
-"a": 0,
-"exp": "Endophthalmitis needs urgent intravitreal antibiotics, sometimes with vitrectomy."
-}
-],
-"near": [
-"Orbital cellulitis",
-"Panophthalmitis"
-],
-"type": "dx",
-"grp": "ophthalmitis",
-"multi": false,
-"fam": "ophthalmitis",
-"chap": "orbit",
-"zone": "orbit",
-"nearEasy": [
-"Orbital cellulitis",
-"Panophthalmitis"
-],
-"sib": [
-"Panophthalmitis"
-]
-},
-{
-"id": "a015",
-"img": "a015.jpg",
-"label": "Panophthalmitis",
-"qs": [
-{
-"q": "What is the usual management of this condition?",
-"opts": [
-"Systemic antibiotics with evisceration or enucleation",
-"Topical antibiotic drops only",
-"Observation",
-"Laser iridotomy"
-],
-"a": 0,
-"exp": "Panophthalmitis involves all coats of the eye; the eye is usually lost and needs removal."
-}
-],
-"near": [
-"Orbital cellulitis",
-"Endophthalmitis"
-],
-"type": "dx",
-"grp": "ophthalmitis",
-"multi": false,
-"fam": "ophthalmitis",
-"chap": "orbit",
-"zone": "orbit",
-"nearEasy": [
-"Orbital cellulitis",
-"Endophthalmitis"
-],
-"sib": [
-"Endophthalmitis"
-]
-},
-{
-"id": "a016",
-"img": "a016.jpg",
-"label": "Corneal ulcer with a greyish pit",
-"near": [
-"Apical protrusion of Cornea",
-"Keratic precipitates",
-"Pannus with Herbert's pits",
-"Blood Staining of Cornea"
-],
-"type": "sign",
-"grp": "melt",
-"multi": false,
-"fam": "melt",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Corneal Laceration",
-"Corneal Rupture",
-"Photophthalmia",
-"Angular Conjunctivitis"
-],
-"sib": []
-},
-{
-"id": "a017",
-"img": "a017.jpg",
-"label": "Dense Corneal Leucoma",
-"near": [
-"Corneal ulcer with a greyish pit",
-"Apical protrusion of Cornea",
-"Shield corneal ulcer",
-"Central Corneal Nebula"
-],
-"type": "sign",
-"grp": "scar",
-"multi": false,
-"fam": "scar",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Keratomalacia",
-"Neuropathic keratopathy",
-"Photophthalmia",
-"Corneal Rupture"
-],
-"sib": [
-"Central Corneal Nebula"
-]
-},
-{
-"id": "a018",
-"img": "a018.jpg",
-"label": "Neuropathic keratopathy",
-"qs": [
-{
-"q": "Which nerve lesion causes this condition?",
-"opts": [
-"Trigeminal (V) nerve damage",
-"Facial (VII) nerve palsy",
-"Oculomotor (III) nerve palsy",
-"Optic nerve damage"
-],
-"a": 0,
-"exp": "Loss of corneal sensation (V nerve) causes neurotrophic keratopathy."
-}
-],
-"near": [
-"Corneal Rupture",
-"Corneal Laceration",
-"Photophthalmia",
-"Giant papillary conjunctivitis"
-],
-"type": "dx",
-"grp": "melt",
-"multi": false,
-"fam": "melt",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Blood Staining of Cornea",
-"Dense Corneal Leucoma",
-"Keratic precipitates",
-"Central Corneal Nebula"
-],
-"sib": []
-},
-{
-"id": "a019",
-"img": "a019.jpg",
-"label": "Exposure keratopathy",
-"near": [
-"Corneal Rupture",
-"Corneal Laceration",
-"Photophthalmia",
-"Ophthalmia Neonatorum"
-],
-"type": "dx",
-"grp": "melt",
-"multi": false,
-"fam": "melt",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Apical protrusion of Cornea",
-"Pannus with Herbert's pits",
-"Central Corneal Nebula",
-"Dense Corneal Leucoma"
-],
-"sib": []
-},
-{
-"id": "a020",
-"img": "a020.jpg",
-"label": "Photophthalmia",
-"qs": [
-{
-"q": "What causes this condition?",
-"opts": [
-"Ultraviolet exposure, typically from arc welding or snow",
-"Bacterial infection",
-"Vitamin A deficiency",
-"Raised intraocular pressure"
-],
-"a": 0,
-"exp": "Photophthalmia is a UV burn of the corneal epithelium."
-}
-],
-"near": [
-"Neuropathic keratopathy",
-"Corneal Rupture",
-"Corneal Laceration",
-"Exposure keratopathy"
-],
-"type": "dx",
-"grp": "photo",
-"multi": false,
-"fam": "photo",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Central Corneal Nebula",
-"Pannus with Herbert's pits",
-"Shield corneal ulcer",
-"Blood Staining of Cornea"
-],
-"sib": []
-},
-{
-"id": "a021",
-"img": "a021.jpg",
-"label": "Keratomalacia",
-"qs": [
-{
-"q": "What is the treatment of this condition?",
-"opts": [
-"Systemic vitamin A plus corneal protection",
-"Topical steroids",
-"Laser iridotomy",
-"Systemic antibiotics alone"
-],
-"a": 0,
-"exp": "Keratomalacia is a medical emergency of vitamin A deficiency; the cornea can melt."
-}
-],
-"near": [
-"Photophthalmia",
-"Corneal Rupture",
-"Corneal Laceration",
-"Angular Conjunctivitis"
-],
-"type": "dx",
-"grp": "melt",
-"multi": false,
-"fam": "melt",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Apical protrusion of Cornea",
-"Pannus with Herbert's pits",
-"Dense Corneal Leucoma",
-"Keratic precipitates"
-],
-"sib": []
-},
-{
-"id": "a022",
-"img": "a022.jpg",
-"label": "Central Corneal Nebula",
-"near": [
-"Pannus with Herbert's pits",
-"Keratic precipitates",
-"Dense Corneal Leucoma",
-"Apical protrusion of Cornea"
-],
-"type": "sign",
-"grp": "scar",
-"multi": false,
-"fam": "scar",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Exposure keratopathy",
-"Corneal Rupture",
-"Neuropathic keratopathy",
-"Corneal Laceration"
-],
-"sib": [
-"Dense Corneal Leucoma"
-]
-},
-{
-"id": "a023",
-"img": "a023.jpg",
-"label": "Apical protrusion of Cornea",
-"near": [
-"Central Corneal Nebula",
-"Pannus with Herbert's pits",
-"Shield corneal ulcer",
-"Dense Corneal Leucoma"
-],
-"type": "sign",
-"grp": "ectasia",
-"multi": false,
-"fam": "ectasia",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Exposure keratopathy",
-"Photophthalmia",
-"Corneal Laceration",
-"Keratomalacia"
-],
-"sib": []
-},
-{
-"id": "a024",
-"img": "a024.jpg",
-"label": "Nodular Scleritis",
-"near": [
-"Diffuse scleritis",
-"Scleromalacia perforans",
-"Scleral Rupture",
-"Necrotizing scleritis"
-],
-"type": "dx",
-"grp": "scleritis",
-"multi": false,
-"fam": "scleritis",
-"chap": "sclera",
-"zone": "anterior",
-"nearEasy": [
-"Shield corneal ulcer",
-"Dense Corneal Leucoma",
-"Vossius ring",
-"Rubeosis iridis"
-],
-"sib": [
-"Diffuse scleritis",
-"Necrotizing scleritis"
-]
-},
-{
-"id": "a025",
-"img": "a025.jpg",
-"label": "Necrotizing scleritis",
-"qs": [
-{
-"q": "Which systemic disease is most associated with this condition?",
-"opts": [
-"Rheumatoid arthritis",
-"Diabetes insipidus",
-"Hyperthyroidism",
-"Sickle cell disease"
-],
-"a": 0,
-"exp": "Necrotising scleritis is strongly linked to rheumatoid arthritis and other collagen diseases."
-}
-],
-"near": [
-"Scleral Rupture",
-"Nodular Scleritis",
-"Scleromalacia perforans",
-"Diffuse scleritis"
-],
-"type": "dx",
-"grp": "scleritis",
-"multi": false,
-"fam": "scleritis",
-"chap": "sclera",
-"zone": "anterior",
-"nearEasy": [
-"Vossius ring",
-"Dense Corneal Leucoma",
-"Anterior lens dislocation",
-"Central Corneal Nebula"
-],
-"sib": [
-"Diffuse scleritis",
-"Nodular Scleritis"
-]
-},
-{
-"id": "a026",
-"img": "a026.jpg",
-"label": "Branch Retinal Vein Occlusion",
-"near": [
-"Commotio retinae",
-"Rhegmatogenous retinal detachment",
-"Central retinal vein occlusion",
-"Retinal breaks & Detachment"
-],
-"type": "dx",
-"grp": "crvo",
-"multi": false,
-"fam": "crvo",
-"chap": "retina",
-"zone": "posterior",
-"nearEasy": [
-"Fluorescein angiography in CRVO",
-"Left leucocoria",
-"Vitreous Hemorrhage",
-"Papilledema"
-],
-"sib": [
-"Central retinal vein occlusion",
-"Fluorescein angiography in CRVO"
-]
-},
-{
-"id": "a027",
-"img": "a027.jpg",
-"label": "Rhegmatogenous retinal detachment",
-"near": [
-"Left leukocoria with retinoblastoma",
-"Central retinal vein occlusion",
-"Branch Retinal Vein Occlusion",
-"Commotio retinae"
-],
-"type": "dx",
-"grp": "rd",
-"multi": false,
-"fam": "rd",
-"chap": "retina",
-"zone": "posterior",
-"nearEasy": [
-"Vitreous Hemorrhage",
-"Fluorescein angiography in CRVO",
-"Left leucocoria",
-"Papilledema"
-],
-"sib": []
-},
-{
-"id": "a028",
-"img": "a028.jpg",
-"label": "Tractional Retinal Detachment",
-"near": [
-"Central retinal vein occlusion",
-"Left leukocoria with retinoblastoma",
-"Commotio retinae",
-"Branch Retinal Vein Occlusion"
-],
-"type": "dx",
-"grp": "rd",
-"multi": false,
-"fam": "rd",
-"chap": "retina",
-"zone": "posterior",
-"nearEasy": [
-"Fluorescein angiography in CRVO",
-"Vitreous Hemorrhage",
-"Left leucocoria",
-"Papilledema"
-],
-"sib": []
-},
-{
-"id": "a029",
-"img": "a029.jpg",
-"label": "Vitreous Hemorrhage",
-"qs": [
-{
-"q": "Which is the commonest cause of this finding?",
-"opts": [
-"Proliferative diabetic retinopathy",
-"Acute conjunctivitis",
-"Vitamin A deficiency",
-"Corneal ulcer"
-],
-"a": 0,
-"exp": "Vitreous haemorrhage most often comes from proliferative diabetic retinopathy or trauma."
-}
-],
-"near": [
-"Left leucocoria",
-"Papilledema",
-"Central retinal vein occlusion",
-"Tractional Retinal Detachment"
-],
-"type": "sign",
-"grp": "vitreous",
-"multi": false,
-"fam": "vitreous",
-"chap": "retina",
-"zone": "posterior",
-"nearEasy": [
-"Tractional Retinal Detachment",
-"Branch Retinal Vein Occlusion",
-"Commotio retinae",
-"Fluorescein angiography in CRVO"
-],
-"sib": []
-},
-{
-"id": "a030",
-"img": "a030.jpg",
-"label": "Papillitis",
-"qs": [
-{
-"q": "Papillitis means inflammation of which structure?",
-"opts": [
-"The optic nerve head",
-"The conjunctiva",
-"The uvea",
-"The sclera"
-],
-"a": 0,
-"exp": "Papillitis is inflammation of the optic disc, with disc swelling and visual loss."
-}
-],
-"near": [
-"Retinal breaks & Detachment",
-"Left leukocoria with retinoblastoma",
-"Commotio retinae",
-"Tractional Retinal Detachment"
-],
-"type": "dx",
-"grp": "disc",
-"multi": false,
-"fam": "disc",
-"chap": "optic",
-"zone": "posterior",
-"nearEasy": [
-"Left leucocoria",
-"Vitreous Hemorrhage",
-"Fluorescein angiography in CRVO",
-"Commotio retinae"
-],
-"sib": []
-},
-{
-"id": "a031",
-"img": "a031.jpg",
-"label": "Secondary Optic Atrophy",
-"near": [
-"Rhegmatogenous retinal detachment",
-"Left leukocoria with retinoblastoma",
-"Tractional Retinal Detachment",
-"Branch Retinal Vein Occlusion"
-],
-"type": "dx",
-"grp": "disc",
-"multi": false,
-"fam": "disc",
-"chap": "optic",
-"zone": "posterior",
-"nearEasy": [
-"Left leucocoria",
-"Fluorescein angiography in CRVO",
-"Vitreous Hemorrhage",
-"Tractional Retinal Detachment"
-],
-"sib": []
-},
-{
-"id": "a032",
-"img": "a032.jpg",
-"label": "Papilledema",
-"near": [
-"Vitreous Hemorrhage",
-"Left leucocoria",
-"Tractional Retinal Detachment",
-"Central retinal vein occlusion"
-],
-"type": "sign",
-"grp": "disc",
-"multi": false,
-"fam": "disc",
-"chap": "optic",
-"zone": "posterior",
-"nearEasy": [
-"Retinal breaks & Detachment",
-"Branch Retinal Vein Occlusion",
-"Central retinal vein occlusion",
-"Rhegmatogenous retinal detachment"
-],
-"sib": []
-},
-{
-"id": "a033",
-"img": "a033.jpg",
-"label": "Blood Staining of Cornea",
-"near": [
-"Pannus with Herbert's pits",
-"Dense Corneal Leucoma",
-"Apical protrusion of Cornea",
-"Shield corneal ulcer"
-],
-"type": "sign",
-"grp": "bloodstain",
-"multi": false,
-"fam": "bloodstain",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Exposure keratopathy",
-"Photophthalmia",
-"Corneal Laceration",
-"Keratomalacia"
-],
-"sib": []
-},
-{
-"id": "a034",
-"img": "a034.jpg",
-"label": "Corneal Rupture",
-"near": [
-"Neuropathic keratopathy",
-"Exposure keratopathy",
-"Photophthalmia",
-"Diffuse scleritis"
-],
-"type": "dx",
-"grp": "rupture",
-"multi": false,
-"fam": "rupture",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Corneal ulcer with a greyish pit",
-"Central Corneal Nebula",
-"Keratic precipitates",
-"Blood Staining of Cornea"
-],
-"sib": [
-"Scleral Rupture"
-]
-},
-{
-"id": "a035",
-"img": "a035.jpg",
-"label": "Scleral Rupture",
-"near": [
-"Necrotizing scleritis",
-"Nodular Scleritis",
-"Scleromalacia perforans",
-"Rubeosis iridis with neovascular glaucoma"
-],
-"type": "dx",
-"grp": "rupture",
-"multi": false,
-"fam": "rupture",
-"chap": "sclera",
-"zone": "anterior",
-"nearEasy": [
-"Keratic precipitates",
-"Heterochromia iridis",
-"Anterior lens dislocation",
-"Blood Staining of Cornea"
-],
-"sib": [
-"Corneal Laceration",
-"Corneal Rupture"
-]
-},
-{
-"id": "a036",
-"img": "a036.jpg",
-"label": "Irido-dialysis",
-"qs": [
-{
-"q": "What does this injury do to the iris?",
-"opts": [
-"Tears the iris root from the ciliary body, giving a D-shaped pupil",
-"Damages the lens capsule only",
-"Paralyses the ciliary muscle only",
-"Tears the retina at the ora serrata only"
-],
-"a": 0,
-"exp": "Iridodialysis is a tear at the iris root; it gives a D-shaped pupil and sometimes monocular diplopia."
-}
-],
-"near": [
-"Anterior lens dislocation",
-"Vossius ring",
-"Rubeosis iridis",
-"Heterochromia iridis"
-],
-"type": "sign",
-"grp": "iristrauma",
-"multi": false,
-"fam": "iristrauma",
-"chap": "uvea",
-"zone": "anterior",
-"nearEasy": [
-"Rubeosis iridis with neovascular glaucoma",
-"Senile nuclear cataract",
-"Primary congenital glaucoma",
-"Angular Conjunctivitis"
-],
-"sib": [
-"Vossius ring"
-]
-},
-{
-"id": "a037",
-"img": "a037.jpg",
-"label": "Vossius ring",
-"qs": [
-{
-"q": "What causes this ring on the lens?",
-"opts": [
-"Imprint of iris pigment after blunt trauma",
-"Copper deposition",
-"Iron deposition",
-"Steroid use"
-],
-"a": 0,
-"exp": "Vossius ring is a pigment imprint of the pupillary margin on the anterior lens capsule after blunt trauma."
-}
-],
-"near": [
-"Irido-dialysis",
-"Anterior lens dislocation",
-"Heterochromia iridis",
-"Rubeosis iridis"
-],
-"type": "sign",
-"grp": "iristrauma",
-"multi": false,
-"fam": "iristrauma",
-"chap": "uvea",
-"zone": "anterior",
-"nearEasy": [
-"Primary congenital glaucoma",
-"Senile nuclear cataract",
-"Rubeosis iridis with neovascular glaucoma",
-"Corneal Rupture"
-],
-"sib": [
-"Irido-dialysis"
-]
-},
-{
-"id": "a038",
-"img": "a038.jpg",
-"label": "Retinal breaks & Detachment",
-"near": [
-"Left leukocoria with retinoblastoma",
-"Commotio retinae",
-"Central retinal vein occlusion",
-"Branch Retinal Vein Occlusion"
-],
-"type": "dx",
-"grp": "rd",
-"multi": false,
-"fam": "rd",
-"chap": "retina",
-"zone": "posterior",
-"nearEasy": [
-"Fluorescein angiography in CRVO",
-"Vitreous Hemorrhage",
-"Left leucocoria",
-"Papilledema"
-],
-"sib": []
-},
-{
-"id": "a039",
-"img": "a039.jpg",
-"label": "Corneal Laceration",
-"near": [
-"Neuropathic keratopathy",
-"Photophthalmia",
-"Keratomalacia",
-"Nodular Scleritis"
-],
-"type": "dx",
-"grp": "rupture",
-"multi": false,
-"fam": "rupture",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Shield corneal ulcer",
-"Pannus with Herbert's pits",
-"Blood Staining of Cornea",
-"Corneal ulcer with a greyish pit"
-],
-"sib": [
-"Scleral Rupture"
-]
-},
-{
-"id": "a040",
-"img": "a040.jpg",
-"label": "Heterochromia iridis",
-"near": [
-"Rubeosis iridis",
-"Irido-dialysis",
-"Vossius ring",
-"Anterior lens dislocation"
-],
-"type": "sign",
-"grp": "hetero",
-"multi": false,
-"fam": "hetero",
-"chap": "uvea",
-"zone": "anterior",
-"nearEasy": [
-"Senile nuclear cataract",
-"Primary congenital glaucoma",
-"Rubeosis iridis with neovascular glaucoma",
-"Scleral Rupture"
-],
-"sib": []
-},
-{
-"id": "a042",
-"img": "a042.jpg",
-"label": "Congenital Esotropia",
-"qs": [
-{
-"q": "What is the usual treatment of this condition?",
-"opts": [
-"Surgery on the extraocular muscles in early childhood",
-"Long-term patching only",
-"Prisms for life",
-"No treatment at all"
-],
-"a": 0,
-"exp": "Congenital esotropia is managed by early squint surgery, with correction of refractive error."
-}
-],
-"near": [
-"Squamous blepharitis",
-"Senile Ectropion",
-"Congenital ptosis",
-"Cicatricial entropion"
-],
-"type": "dx",
-"grp": "squint",
-"multi": false,
-"fam": "squint",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Epicanthus causing pseudo-convergent squint",
-"Trichiasis",
-"Regurgitation test",
-"Schirmer’s test"
-],
-"sib": [
-"Epicanthus causing pseudo-convergent squint"
-]
-},
-{
-"id": "a043",
-"img": "a043.jpg",
-"label": "Senile Entropion",
-"near": [
-"Senile Ectropion",
-"Congenital ptosis",
-"Senile ptosis",
-"Cicatricial entropion"
-],
-"type": "dx",
-"grp": "entropion",
-"multi": false,
-"fam": "entropion",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Epicanthus causing pseudo-convergent squint",
-"Trichiasis",
-"Schirmer’s test",
-"Regurgitation test"
-],
-"sib": [
-"Cicatricial entropion"
-]
-},
-{
-"id": "a044",
-"img": "a044.jpg",
-"label": "Senile Ectropion",
-"qs": [
-{
-"q": "What is the underlying cause of this condition?",
-"opts": [
-"Horizontal lid laxity with age",
-"A third nerve palsy",
-"A seventh nerve palsy",
-"Thyroid eye disease"
-],
-"a": 0,
-"exp": "Senile ectropion results from horizontal lid laxity; a lateral tarsal strip or similar repair corrects it."
-}
-],
-"near": [
-"Senile ptosis",
-"Lid entropion",
-"Congenital Esotropia",
-"Chalazion"
-],
-"type": "dx",
-"grp": "ectropion",
-"multi": false,
-"fam": "ectropion",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Epicanthus causing pseudo-convergent squint",
-"Trichiasis",
-"Schirmer’s test",
-"Regurgitation test"
-],
-"sib": []
-},
-{
-"id": "a045",
-"img": "a045.jpg",
-"label": "Squamous blepharitis",
-"near": [
-"Senile Ectropion",
-"Chalazion",
-"Cicatricial entropion",
-"Mechanical ptosis"
-],
-"type": "dx",
-"grp": "blepharitis",
-"multi": false,
-"fam": "blepharitis",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Trichiasis",
-"Epicanthus causing pseudo-convergent squint",
-"Schirmer’s test",
-"Regurgitation test"
-],
-"sib": []
-},
-{
-"id": "a046",
-"img": "a046.jpg",
-"label": "Chalazion",
-"qs": [
-{
-"q": "What is the usual treatment of this lesion?",
-"opts": [
-"Incision and curettage if it persists",
-"Warm compresses only for ever",
-"Systemic steroids",
-"Laser iridotomy"
-],
-"a": 0,
-"exp": "A chalazion is a blocked meibomian gland; persistent lesions are treated by incision and curettage."
-}
-],
-"near": [
-"Senile Entropion",
-"Squamous blepharitis",
-"Senile ptosis",
-"Senile Ectropion"
-],
-"type": "dx",
-"grp": "chalazion",
-"multi": false,
-"fam": "chalazion",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Trichiasis",
-"Epicanthus causing pseudo-convergent squint",
-"Schirmer’s test",
-"Regurgitation test"
-],
-"sib": []
-},
-{
-"id": "a047",
-"img": "a047.jpg",
-"label": "Chronic Dacryocystitis",
-"qs": [
-{
-"q": "What is the definitive treatment of this condition?",
-"opts": [
-"Dacryocystorhinostomy",
-"Topical antibiotic drops alone",
-"Systemic steroids",
-"Laser iridotomy"
-],
-"a": 0,
-"exp": "Chronic dacryocystitis from nasolacrimal obstruction is treated by DCR."
-}
-],
-"near": [
-"Acute dacryocystitis",
-"Canaliculitis",
-"Cicatricial entropion",
-"Senile Ectropion"
-],
-"type": "dx",
-"grp": "dacryo",
-"multi": false,
-"fam": "dacryo",
-"chap": "lacrimal",
-"zone": "adnexa",
-"nearEasy": [
-"Schirmer’s test",
-"Regurgitation test",
-"Trichiasis",
-"Epicanthus causing pseudo-convergent squint"
-],
-"sib": [
-"Acute dacryocystitis"
-]
-},
-{
-"id": "a048",
-"img": "a048.jpg",
-"label": "Acute dacryocystitis",
-"qs": [
-{
-"q": "What is the immediate treatment of this condition?",
-"opts": [
-"Systemic antibiotics with warm compresses and drainage if an abscess forms",
-"Laser iridotomy",
-"Intravitreal antibiotics",
-"Corneal grafting"
-],
-"a": 0,
-"exp": "Acute dacryocystitis is treated with systemic antibiotics; an abscess is drained, then DCR later."
-}
-],
-"near": [
-"Canaliculitis",
-"Chronic Dacryocystitis",
-"Senile Ectropion",
-"Mechanical ptosis"
-],
-"type": "dx",
-"grp": "dacryo",
-"multi": false,
-"fam": "dacryo",
-"chap": "lacrimal",
-"zone": "adnexa",
-"nearEasy": [
-"Regurgitation test",
-"Schirmer’s test",
-"Trichiasis",
-"Epicanthus causing pseudo-convergent squint"
-],
-"sib": [
-"Chronic Dacryocystitis"
-]
-},
-{
-"id": "a049",
-"img": "a049.jpg",
-"label": "Canaliculitis",
-"near": [
-"Acute dacryocystitis",
-"Chronic Dacryocystitis",
-"Congenital ptosis",
-"Mechanical ptosis"
-],
-"type": "dx",
-"grp": "canaliculitis",
-"multi": false,
-"fam": "canaliculitis",
-"chap": "lacrimal",
-"zone": "adnexa",
-"nearEasy": [
-"Regurgitation test",
-"Schirmer’s test",
-"Trichiasis",
-"Epicanthus causing pseudo-convergent squint"
-],
-"sib": []
-},
-{
-"id": "a050",
-"img": "a050.jpg",
-"label": "Schirmer’s test",
-"near": [
-"Regurgitation test",
-"Fluorescein angiography in CRVO"
-],
-"type": "inv",
-"grp": "schirmer",
-"multi": false,
-"fam": "schirmer",
-"chap": "lacrimal",
-"zone": "adnexa",
-"nearEasy": [
-"Chronic Dacryocystitis",
-"Acute dacryocystitis",
-"Canaliculitis",
-"Squamous blepharitis"
-],
-"sib": []
-},
-{
-"id": "a051",
-"img": "a051.jpg",
-"label": "Mucopurulent conjunctivitis",
-"qs": [
-{
-"q": "Which organism most commonly causes this condition?",
-"opts": [
-"Haemophilus aegypticus (Koch-Weeks bacillus)",
-"Adenovirus",
-"Morax-Axenfeld diplobacillus",
-"Corynebacterium diphtheriae"
-],
-"a": 0,
-"exp": "Acute mucopurulent conjunctivitis is typically due to H. aegypticus, with a summer epidemic pattern."
-}
-],
-"near": [
-"Angular Conjunctivitis",
-"Exposure keratopathy",
-"Scleral Rupture",
-"Rubeosis iridis with neovascular glaucoma"
-],
-"type": "dx",
-"grp": "conj",
-"multi": false,
-"fam": "conj",
-"chap": "conj",
-"zone": "anterior",
-"nearEasy": [
-"Symblepharon",
-"Subconjunctival petechial haemorrhage",
-"Vossius ring",
-"Anterior lens dislocation"
-],
-"sib": [
-"Angular Conjunctivitis",
-"Giant papillary conjunctivitis",
-"Viral Conjunctivitis"
-]
-},
-{
-"id": "a052",
-"img": "a052.jpg",
-"label": "Pannus with Herbert's pits",
-"near": [
-"Blood Staining of Cornea",
-"Apical protrusion of Cornea",
-"Shield corneal ulcer",
-"Corneal ulcer with a greyish pit"
-],
-"type": "sign",
-"grp": "pannus",
-"multi": false,
-"fam": "pannus",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Photophthalmia",
-"Corneal Rupture",
-"Neuropathic keratopathy",
-"Keratomalacia"
-],
-"sib": []
-},
-{
-"id": "a053",
-"img": "a053-1.jpg",
-"label": "Keratic precipitates",
-"qs": [
-{
-"q": "Keratic precipitates indicate inflammation of which structure?",
-"opts": [
-"The uvea (iritis / anterior uveitis)",
-"The conjunctiva",
-"The sclera",
-"The retina"
-],
-"a": 0,
-"exp": "Keratic precipitates are deposits of inflammatory cells on the corneal endothelium in anterior uveitis."
-}
-],
-"near": [
-"Shield corneal ulcer",
-"Pannus with Herbert's pits",
-"Apical protrusion of Cornea",
-"Dense Corneal Leucoma"
-],
-"type": "sign",
-"imgs": [
-"a053-1.jpg",
-"a053-2.jpg"
-],
-"grp": "kp",
-"multi": true,
-"fam": "kp",
-"chap": "cornea",
-"zone": "anterior",
-"nearEasy": [
-"Keratomalacia",
-"Neuropathic keratopathy",
-"Corneal Laceration",
-"Corneal Rupture"
-],
-"sib": []
-},
-{
-"id": "a054",
-"img": "a054.jpg",
-"label": "Diffuse scleritis",
-"near": [
-"Necrotizing scleritis",
-"Scleromalacia perforans",
-"Nodular Scleritis",
-"Scleral Rupture"
-],
-"type": "dx",
-"grp": "scleritis",
-"multi": false,
-"fam": "scleritis",
-"chap": "sclera",
-"zone": "anterior",
-"nearEasy": [
-"Sector Iridectomy",
-"Keratic precipitates",
-"Laser peripheral iridotomy",
-"Irido-dialysis"
-],
-"sib": [
-"Necrotizing scleritis",
-"Nodular Scleritis"
-]
-},
-{
-"id": "a055",
-"img": "a055.jpg",
-"label": "Scleromalacia perforans",
-"near": [
-"Necrotizing scleritis",
-"Scleral Rupture",
-"Nodular Scleritis",
-"Diffuse scleritis"
-],
-"type": "dx",
-"grp": "melt",
-"multi": false,
-"fam": "melt",
-"chap": "sclera",
-"zone": "anterior",
-"nearEasy": [
-"Central Corneal Nebula",
-"Keratic precipitates",
-"Apical protrusion of Cornea",
-"Blood Staining of Cornea"
-],
-"sib": []
-},
-{
-"id": "a056",
-"img": "a056.jpg",
-"label": "Senile nuclear cataract",
-"near": [
-"Primary congenital glaucoma",
-"Rubeosis iridis with neovascular glaucoma",
-"Anterior lens dislocation",
-"Vossius ring"
-],
-"type": "dx",
-"grp": "cataract",
-"multi": false,
-"fam": "cataract",
-"chap": "uvea",
-"zone": "anterior",
-"nearEasy": [
-"Rubeosis iridis",
-"Heterochromia iridis",
-"Vossius ring",
-"Anterior lens dislocation"
-],
-"sib": []
-},
-{
-"id": "a058",
-"img": "a058.jpg",
-"label": "Central retinal vein occlusion",
-"near": [
-"Branch Retinal Vein Occlusion",
-"Rhegmatogenous retinal detachment",
-"Retinal breaks & Detachment",
-"Left leukocoria with retinoblastoma"
-],
-"type": "dx",
-"grp": "crvo",
-"multi": false,
-"fam": "crvo",
-"chap": "retina",
-"zone": "posterior",
-"nearEasy": [
-"Vitreous Hemorrhage",
-"Fluorescein angiography in CRVO",
-"Left leucocoria",
-"Papilledema"
-],
-"sib": [
-"Branch Retinal Vein Occlusion",
-"Fluorescein angiography in CRVO"
-]
-},
-{
-"id": "a059",
-"img": "a059.jpg",
-"label": "Fluorescein angiography in CRVO",
-"qs": [
-{
-"q": "What is the classic angiographic appearance in this condition?",
-"opts": [
-"Blood and thunder fundus with delayed venous filling",
-"Cherry-red spot",
-"Leakage from disc neovascularisation only",
-"Normal angiogram"
-],
-"a": 0,
-"exp": "CRVO shows extensive haemorrhage ('blood and thunder') with delayed venous filling."
-}
-],
-"near": [
-"Vitreous Hemorrhage",
-"Retinal breaks & Detachment",
-"Branch Retinal Vein Occlusion"
-],
-"type": "inv",
-"grp": "crvo",
-"multi": false,
-"fam": "crvo",
-"chap": "retina",
-"zone": "posterior",
-"nearEasy": [
-"Retinal breaks & Detachment",
-"Rhegmatogenous retinal detachment",
-"Left leucocoria",
-"Branch Retinal Vein Occlusion"
-],
-"sib": [
-"Branch Retinal Vein Occlusion",
-"Central retinal vein occlusion"
-]
-},
-{
-"id": "a060",
-"img": "a060.jpg",
-"label": "Rubeosis iridis",
-"near": [
-"Irido-dialysis",
-"Vossius ring",
-"Anterior lens dislocation",
-"Heterochromia iridis"
-],
-"type": "sign",
-"grp": "glaucoma",
-"multi": false,
-"fam": "glaucoma",
-"chap": "uvea",
-"zone": "anterior",
-"nearEasy": [
-"Senile nuclear cataract",
-"Ophthalmia Neonatorum",
-"Scleromalacia perforans",
-"Giant papillary conjunctivitis"
-],
-"sib": []
-},
-{
-"id": "a061",
-"img": "a061.jpg",
-"label": "Post-papilloedemic optic atrophy",
-"near": [
-"Left leukocoria with retinoblastoma",
-"Commotio retinae",
-"Retinal breaks & Detachment",
-"Central retinal vein occlusion"
-],
-"type": "dx",
-"grp": "disc",
-"multi": false,
-"fam": "disc",
-"chap": "optic",
-"zone": "posterior",
-"nearEasy": [
-"Vitreous Hemorrhage",
-"Left leucocoria",
-"Fluorescein angiography in CRVO",
-"Commotio retinae"
-],
-"sib": []
-},
-{
-"id": "a063",
-"img": "a063.jpg",
-"label": "Commotio retinae",
-"near": [
-"Central retinal vein occlusion",
-"Tractional Retinal Detachment",
-"Branch Retinal Vein Occlusion",
-"Left leukocoria with retinoblastoma"
-],
-"type": "dx",
-"grp": "commotio",
-"multi": false,
-"fam": "commotio",
-"chap": "retina",
-"zone": "posterior",
-"nearEasy": [
-"Left leucocoria",
-"Vitreous Hemorrhage",
-"Fluorescein angiography in CRVO",
-"Papilledema"
-],
-"sib": []
-},
-{
-"id": "a064",
-"img": "a064-1.jpg",
-"label": "Regurgitation test",
-"near": [
-"Schirmer’s test",
-"Fluorescein angiography in CRVO"
-],
-"type": "inv",
-"imgs": [
-"a064-1.jpg",
-"a064-2.jpg"
-],
-"grp": "rtest",
-"multi": true,
-"fam": "rtest",
-"chap": "lacrimal",
-"zone": "adnexa",
-"nearEasy": [
-"Canaliculitis",
-"Chronic Dacryocystitis",
-"Acute dacryocystitis",
-"Senile Ectropion"
-],
-"sib": []
-},
-{
-"id": "a065",
-"img": "a065.jpg",
-"label": "Epicanthus causing pseudo-convergent squint",
-"near": [
-"Trichiasis",
-"Congenital ptosis",
-"Congenital Esotropia",
-"Pseudo ptosis"
-],
-"type": "sign",
-"grp": "squint",
-"multi": false,
-"fam": "squint",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Pseudo ptosis",
-"Chalazion",
-"Congenital ptosis",
-"Senile Entropion"
-],
-"sib": [
-"Congenital Esotropia"
-]
-},
-{
-"id": "a066",
-"img": "a066.jpg",
-"label": "Congenital ptosis",
-"near": [
-"Cicatricial entropion",
-"Chalazion",
-"Congenital Esotropia",
-"Senile Entropion"
-],
-"type": "dx",
-"grp": "ptosis",
-"multi": false,
-"fam": "ptosis",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Epicanthus causing pseudo-convergent squint",
-"Trichiasis",
-"Schirmer’s test",
-"Regurgitation test"
-],
-"sib": [
-"Mechanical ptosis",
-"Pseudo ptosis",
-"Senile ptosis"
-]
-},
-{
-"id": "a067",
-"img": "a067.jpg",
-"label": "Senile ptosis",
-"qs": [
-{
-"q": "What is the usual cause of this condition?",
-"opts": [
-"Age-related dehiscence of the levator aponeurosis",
-"A third nerve palsy",
-"Myasthenia gravis in all cases",
-"A lid tumour"
-],
-"a": 0,
-"exp": "Senile ptosis is usually aponeurotic; it is repaired surgically by levator advancement."
-}
-],
-"near": [
-"Congenital ptosis",
-"Squamous blepharitis",
-"Lid entropion",
-"Chalazion"
-],
-"type": "dx",
-"grp": "ptosis",
-"multi": false,
-"fam": "ptosis",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Epicanthus causing pseudo-convergent squint",
-"Trichiasis",
-"Schirmer’s test",
-"Regurgitation test"
-],
-"sib": [
-"Congenital ptosis",
-"Mechanical ptosis",
-"Pseudo ptosis"
-]
-},
-{
-"id": "a068",
-"img": "a068.jpg",
-"label": "Mechanical ptosis",
-"near": [
-"Cicatricial entropion",
-"Senile Entropion",
-"Chalazion",
-"Senile ptosis"
-],
-"type": "dx",
-"grp": "ptosis",
-"multi": false,
-"fam": "ptosis",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Epicanthus causing pseudo-convergent squint",
-"Trichiasis",
-"Regurgitation test",
-"Schirmer’s test"
-],
-"sib": [
-"Congenital ptosis",
-"Pseudo ptosis",
-"Senile ptosis"
-]
-},
-{
-"id": "a069",
-"img": "a069.jpg",
-"label": "Pseudo ptosis",
-"near": [
-"Senile ptosis",
-"Senile Entropion",
-"Chalazion",
-"Squamous blepharitis"
-],
-"type": "dx",
-"grp": "ptosis",
-"multi": false,
-"fam": "ptosis",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Trichiasis",
-"Epicanthus causing pseudo-convergent squint",
-"Schirmer’s test",
-"Regurgitation test"
-],
-"sib": [
-"Congenital ptosis",
-"Mechanical ptosis",
-"Senile ptosis"
-]
-},
-{
-"id": "a070",
-"img": "a070.jpg",
-"label": "Trichiasis",
-"near": [
-"Epicanthus causing pseudo-convergent squint",
-"Squamous blepharitis",
-"Congenital Esotropia",
-"Chalazion"
-],
-"type": "sign",
-"grp": "trichiasis",
-"multi": false,
-"fam": "trichiasis",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Congenital Esotropia",
-"Mechanical ptosis",
-"Cicatricial entropion",
-"Squamous blepharitis"
-],
-"sib": []
-},
-{
-"id": "a071",
-"img": "a071.jpg",
-"label": "Cicatricial entropion",
-"near": [
-"Congenital ptosis",
-"Senile ptosis",
-"Squamous blepharitis",
-"Senile Entropion"
-],
-"type": "dx",
-"grp": "entropion",
-"multi": false,
-"fam": "entropion",
-"chap": "lid",
-"zone": "adnexa",
-"nearEasy": [
-"Trichiasis",
-"Epicanthus causing pseudo-convergent squint",
-"Schirmer’s test",
-"Regurgitation test"
-],
-"sib": [
-"Senile Entropion"
-]
-},
-{
-"id": "a072",
-"img": "a072.jpg",
-"label": "Orbital cellulitis",
-"near": [
-"Panophthalmitis",
-"Endophthalmitis",
-"Mechanical ptosis"
-],
-"type": "dx",
-"grp": "orbitcellulitis",
-"multi": false,
-"fam": "orbitcellulitis",
-"chap": "orbit",
-"zone": "orbit",
-"nearEasy": [
-"Panophthalmitis",
-"Endophthalmitis"
-],
-"sib": []
-},
-{
-"id": "a074",
-"img": "a074.jpg",
-"label": "Left leucocoria",
-"qs": [
-{
-"q": "What must be excluded when this sign is seen in a child?",
-"opts": [
-"Retinoblastoma",
-"Acute conjunctivitis",
-"Corneal ulcer",
-"Chalazion"
-],
-"a": 0,
-"exp": "Leucocoria in a child must be investigated urgently for retinoblastoma."
-}
-],
-"near": [
-"Vitreous Hemorrhage",
-"Papilledema",
-"Central retinal vein occlusion",
-"Rhegmatogenous retinal detachment"
-],
-"type": "sign",
-"grp": "leuko",
-"multi": false,
-"fam": "leuko",
-"chap": "retina",
-"zone": "posterior",
-"nearEasy": [
-"Retinal breaks & Detachment",
-"Rhegmatogenous retinal detachment",
-"Branch Retinal Vein Occlusion",
-"Central retinal vein occlusion"
-],
-"sib": []
-},
-{
-"id": "a075",
-"img": "a075-1.jpg",
-"label": "Left leukocoria with retinoblastoma",
-"near": [
-"Retinal breaks & Detachment",
-"Branch Retinal Vein Occlusion",
-"Rhegmatogenous retinal detachment",
-"Commotio retinae"
-],
-"type": "dx",
-"imgs": [
-"a075-1.jpg",
-"a075-2.jpg"
-],
-"grp": "leuko",
-"multi": true,
-"fam": "leuko",
-"chap": "retina",
-"zone": "posterior",
-"nearEasy": [
-"Vitreous Hemorrhage",
-"Fluorescein angiography in CRVO",
-"Papilledema",
-"Central retinal vein occlusion"
-],
-"sib": []
-},
-{
-"id": "a076",
-"img": "a076-1.jpg",
-"label": "Primary congenital glaucoma",
-"qs": [
-{
-"q": "Which operation is used for this condition?",
-"opts": [
-"Opens the angle (goniotomy or trabeculotomy)",
-"Trabeculectomy with mitomycin",
-"Laser peripheral iridotomy",
-"Corneal grafting"
-],
-"a": 0,
-"exp": "Primary congenital glaucoma is treated by angle surgery (goniotomy or trabeculotomy)."
-}
-],
-"near": [
-"Senile nuclear cataract",
-"Exposure keratopathy",
-"Photophthalmia",
-"Purulent Conjunctivitis"
-],
-"type": "dx",
-"imgs": [
-"a076-1.jpg",
-"a076-2.jpg"
-],
-"grp": "glaucoma",
-"multi": true,
-"fam": "glaucoma",
-"chap": "uvea",
-"zone": "anterior",
-"nearEasy": [
-"Anterior lens dislocation",
-"Heterochromia iridis",
-"Irido-dialysis",
-"Vossius ring"
-],
-"sib": []
-}
+ {
+  "id": "a001",
+  "img": "a001.jpg",
+  "label": "Lid entropion",
+  "qs": [
+   {
+    "q": "What is the definitive management of this condition?",
+    "opts": [
+     "Surgical correction of the lid margin position",
+     "Long-term topical antibiotic drops",
+     "Laser peripheral iridotomy",
+     "Systemic corticosteroids"
+    ],
+    "a": 0,
+    "exp": "Entropion is corrected surgically; drops only protect the cornea until surgery."
+   }
+  ],
+  "near": [
+   "Chalazion",
+   "Congenital Esotropia",
+   "Congenital ptosis",
+   "Squamous blepharitis"
+  ],
+  "type": "dx",
+  "grp": "entropion",
+  "multi": false,
+  "fam": "entropion",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Trichiasis",
+   "Epicanthus causing pseudo-convergent squint",
+   "Regurgitation test",
+   "Schirmer’s test"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a002",
+  "img": "a002.jpg",
+  "label": "Symblepharon",
+  "near": [
+   "Subconjunctival petechial haemorrhage",
+   "Giant papillary conjunctivitis",
+   "Angular Conjunctivitis"
+  ],
+  "type": "sign",
+  "grp": "symblepharon",
+  "multi": false,
+  "fam": "symblepharon",
+  "chap": "conj",
+  "zone": "anterior",
+  "nearEasy": [
+   "Ophthalmia Neonatorum",
+   "Mucopurulent conjunctivitis",
+   "Keratomalacia",
+   "Corneal Rupture"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a003",
+  "img": "a003.jpg",
+  "label": "Purulent Conjunctivitis",
+  "near": [
+   "Giant papillary conjunctivitis",
+   "Viral Conjunctivitis",
+   "Angular Conjunctivitis"
+  ],
+  "type": "dx",
+  "grp": "conj",
+  "multi": false,
+  "fam": "conj",
+  "chap": "conj",
+  "zone": "anterior",
+  "nearEasy": [
+   "Symblepharon",
+   "Subconjunctival petechial haemorrhage",
+   "Corneal ulcer with a greyish pit",
+   "Pannus with Herbert's pits"
+  ],
+  "sib": [
+   "Angular Conjunctivitis",
+   "Giant papillary conjunctivitis",
+   "Viral Conjunctivitis"
+  ]
+ },
+ {
+  "id": "a004",
+  "img": "a004.jpg",
+  "label": "Ophthalmia Neonatorum",
+  "qs": [
+   {
+    "q": "What is the main step in preventing this condition?",
+    "opts": [
+     "Treating the mother and applying antibiotic eye drops after birth",
+     "Giving systemic steroids to the newborn",
+     "Patching the eye for 48 hours",
+     "Giving vitamin A to the newborn"
+    ],
+    "a": 0,
+    "exp": "Prevention is by treating maternal infection and routine neonatal ocular prophylaxis."
+   }
+  ],
+  "near": [
+   "Angular Conjunctivitis",
+   "Viral Conjunctivitis",
+   "Subconjunctival petechial haemorrhage"
+  ],
+  "type": "dx",
+  "grp": "conj",
+  "multi": false,
+  "fam": "conj",
+  "chap": "conj",
+  "zone": "anterior",
+  "nearEasy": [
+   "Subconjunctival petechial haemorrhage",
+   "Symblepharon",
+   "Sector Iridectomy",
+   "Vossius ring"
+  ],
+  "sib": [
+   "Angular Conjunctivitis",
+   "Giant papillary conjunctivitis"
+  ]
+ },
+ {
+  "id": "a005",
+  "img": "a005.jpg",
+  "label": "Viral Conjunctivitis",
+  "qs": [
+   {
+    "q": "Which finding is most characteristic of this condition?",
+    "opts": [
+     "Watery discharge with a tender preauricular lymph node",
+     "Profuse purulent discharge",
+     "Foamy discharge at the canthi",
+     "A true membrane that bleeds when peeled"
+    ],
+    "a": 0,
+    "exp": "Viral (adenoviral) conjunctivitis gives watery discharge, follicles and a tender preauricular node."
+   }
+  ],
+  "near": [
+   "Giant papillary conjunctivitis",
+   "Purulent Conjunctivitis",
+   "Angular Conjunctivitis"
+  ],
+  "type": "dx",
+  "grp": "conj",
+  "multi": false,
+  "fam": "conj",
+  "chap": "conj",
+  "zone": "anterior",
+  "nearEasy": [
+   "Symblepharon",
+   "Subconjunctival petechial haemorrhage",
+   "Shield corneal ulcer",
+   "Laser peripheral iridotomy"
+  ],
+  "sib": [
+   "Angular Conjunctivitis",
+   "Giant papillary conjunctivitis",
+   "Mucopurulent conjunctivitis",
+   "Purulent Conjunctivitis"
+  ]
+ },
+ {
+  "id": "a006",
+  "img": "a006.jpg",
+  "label": "Subconjunctival petechial haemorrhage",
+  "near": [
+   "Symblepharon",
+   "Mucopurulent conjunctivitis",
+   "Angular Conjunctivitis"
+  ],
+  "type": "sign",
+  "grp": "subconjh",
+  "multi": false,
+  "fam": "subconjh",
+  "chap": "conj",
+  "zone": "anterior",
+  "nearEasy": [
+   "Purulent Conjunctivitis",
+   "Ophthalmia Neonatorum",
+   "Photophthalmia",
+   "Corneal Rupture"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a007",
+  "img": "a007.jpg",
+  "label": "Angular Conjunctivitis",
+  "qs": [
+   {
+    "q": "Which organism causes this condition?",
+    "opts": [
+     "Morax-Axenfeld diplobacillus",
+     "Adenovirus",
+     "Chlamydia trachomatis",
+     "Corynebacterium diphtheriae"
+    ],
+    "a": 0,
+    "exp": "Angular conjunctivitis is caused by Morax-Axenfeld diplobacillus; zinc drops neutralise its enzyme."
+   }
+  ],
+  "near": [
+   "Mucopurulent conjunctivitis",
+   "Viral Conjunctivitis",
+   "Giant papillary conjunctivitis"
+  ],
+  "type": "dx",
+  "grp": "conj",
+  "multi": false,
+  "fam": "conj",
+  "chap": "conj",
+  "zone": "anterior",
+  "nearEasy": [
+   "Subconjunctival petechial haemorrhage",
+   "Symblepharon",
+   "Apical protrusion of Cornea",
+   "Rubeosis iridis"
+  ],
+  "sib": [
+   "Giant papillary conjunctivitis",
+   "Mucopurulent conjunctivitis",
+   "Ophthalmia Neonatorum",
+   "Purulent Conjunctivitis",
+   "Viral Conjunctivitis"
+  ]
+ },
+ {
+  "id": "a008",
+  "img": "a008.jpg",
+  "label": "Giant papillary conjunctivitis",
+  "qs": [
+   {
+    "q": "What is this condition most associated with?",
+    "opts": [
+     "Contact lens wear",
+     "Vitamin A deficiency",
+     "Gonococcal infection",
+     "Long-standing glaucoma"
+    ],
+    "a": 0,
+    "exp": "Giant papillary conjunctivitis is a hypersensitivity reaction to contact lenses or prostheses."
+   }
+  ],
+  "near": [
+   "Purulent Conjunctivitis",
+   "Viral Conjunctivitis",
+   "Angular Conjunctivitis"
+  ],
+  "type": "dx",
+  "grp": "conj",
+  "multi": false,
+  "fam": "conj",
+  "chap": "conj",
+  "zone": "anterior",
+  "nearEasy": [
+   "Symblepharon",
+   "Subconjunctival petechial haemorrhage",
+   "Blood Staining of Cornea",
+   "Apical protrusion of Cornea"
+  ],
+  "sib": [
+   "Angular Conjunctivitis",
+   "Mucopurulent conjunctivitis",
+   "Ophthalmia Neonatorum",
+   "Purulent Conjunctivitis",
+   "Viral Conjunctivitis"
+  ]
+ },
+ {
+  "id": "a009",
+  "img": "a009.jpg",
+  "label": "Shield corneal ulcer",
+  "near": [
+   "Blood Staining of Cornea",
+   "Keratic precipitates",
+   "Central Corneal Nebula",
+   "Apical protrusion of Cornea"
+  ],
+  "type": "sign",
+  "grp": "melt",
+  "multi": false,
+  "fam": "melt",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Photophthalmia",
+   "Corneal Rupture",
+   "Corneal Laceration",
+   "Purulent Conjunctivitis"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a010",
+  "img": "a010.jpg",
+  "label": "Anterior lens dislocation",
+  "qs": [
+   {
+    "q": "Which systemic condition is classically associated with this finding?",
+    "opts": [
+     "Marfan syndrome",
+     "Wilson's disease",
+     "Neurofibromatosis",
+     "Myasthenia gravis"
+    ],
+    "a": 0,
+    "exp": "Marfan syndrome causes ectopia lentis with superotemporal lens dislocation."
+   }
+  ],
+  "near": [
+   "Rubeosis iridis",
+   "Vossius ring",
+   "Irido-dialysis",
+   "Heterochromia iridis"
+  ],
+  "type": "sign",
+  "grp": "lensdisloc",
+  "multi": false,
+  "fam": "lensdisloc",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Primary congenital glaucoma",
+   "Senile nuclear cataract",
+   "Rubeosis iridis with neovascular glaucoma",
+   "Photophthalmia"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a011",
+  "img": "a011.jpg",
+  "label": "Rubeosis iridis with neovascular glaucoma",
+  "near": [
+   "Senile nuclear cataract",
+   "Primary congenital glaucoma",
+   "Anterior lens dislocation"
+  ],
+  "type": "dx",
+  "grp": "glaucoma",
+  "multi": false,
+  "fam": "glaucoma",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Irido-dialysis",
+   "Anterior lens dislocation",
+   "Vossius ring",
+   "Heterochromia iridis"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a012",
+  "img": "a012.jpg",
+  "label": "Laser peripheral iridotomy",
+  "near": [
+   "Sector Iridectomy",
+   "Argon laser trabeculoplasty",
+   "Trabeculectomy"
+  ],
+  "type": "proc",
+  "grp": "p-laser",
+  "multi": false,
+  "fam": "p-laser",
+  "chap": "proc",
+  "zone": "anterior",
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Dense Corneal Leucoma",
+   "Primary congenital glaucoma",
+   "Scleromalacia perforans"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a013",
+  "img": "a013.jpg",
+  "label": "Sector Iridectomy",
+  "near": [
+   "Laser peripheral iridotomy",
+   "Argon laser trabeculoplasty",
+   "Trabeculectomy"
+  ],
+  "type": "proc",
+  "grp": "p-surg",
+  "multi": false,
+  "fam": "p-surg",
+  "chap": "proc",
+  "zone": "anterior",
+  "nearEasy": [
+   "Irido-dialysis",
+   "Photophthalmia",
+   "Rubeosis iridis with neovascular glaucoma",
+   "Giant papillary conjunctivitis"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a014",
+  "img": "a014.jpg",
+  "label": "Endophthalmitis",
+  "qs": [
+   {
+    "q": "What is the key treatment for this condition?",
+    "opts": [
+     "Intravitreal antibiotics",
+     "Topical steroid alone",
+     "Systemic vitamin A",
+     "Laser photocoagulation"
+    ],
+    "a": 0,
+    "exp": "Endophthalmitis needs urgent intravitreal antibiotics, sometimes with vitrectomy."
+   }
+  ],
+  "near": [
+   "Orbital cellulitis",
+   "Panophthalmitis"
+  ],
+  "type": "dx",
+  "grp": "ophthalmitis",
+  "multi": false,
+  "fam": "ophthalmitis",
+  "chap": "orbit",
+  "zone": "orbit",
+  "nearEasy": [
+   "Orbital cellulitis",
+   "Panophthalmitis"
+  ],
+  "sib": [
+   "Panophthalmitis"
+  ]
+ },
+ {
+  "id": "a015",
+  "img": "a015.jpg",
+  "label": "Panophthalmitis",
+  "qs": [
+   {
+    "q": "What is the usual management of this condition?",
+    "opts": [
+     "Systemic antibiotics with evisceration or enucleation",
+     "Topical antibiotic drops only",
+     "Observation",
+     "Laser iridotomy"
+    ],
+    "a": 0,
+    "exp": "Panophthalmitis involves all coats of the eye; the eye is usually lost and needs removal."
+   }
+  ],
+  "near": [
+   "Orbital cellulitis",
+   "Endophthalmitis"
+  ],
+  "type": "dx",
+  "grp": "ophthalmitis",
+  "multi": false,
+  "fam": "ophthalmitis",
+  "chap": "orbit",
+  "zone": "orbit",
+  "nearEasy": [
+   "Orbital cellulitis",
+   "Endophthalmitis"
+  ],
+  "sib": [
+   "Endophthalmitis"
+  ]
+ },
+ {
+  "id": "a016",
+  "img": "a016.jpg",
+  "label": "Corneal ulcer with a greyish pit",
+  "near": [
+   "Apical protrusion of Cornea",
+   "Keratic precipitates",
+   "Pannus with Herbert's pits",
+   "Blood Staining of Cornea"
+  ],
+  "type": "sign",
+  "grp": "melt",
+  "multi": false,
+  "fam": "melt",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Corneal Laceration",
+   "Corneal Rupture",
+   "Photophthalmia",
+   "Angular Conjunctivitis"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a017",
+  "img": "a017.jpg",
+  "label": "Dense Corneal Leucoma",
+  "near": [
+   "Corneal ulcer with a greyish pit",
+   "Apical protrusion of Cornea",
+   "Shield corneal ulcer",
+   "Central Corneal Nebula"
+  ],
+  "type": "sign",
+  "grp": "scar",
+  "multi": false,
+  "fam": "scar",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Keratomalacia",
+   "Neuropathic keratopathy",
+   "Photophthalmia",
+   "Corneal Rupture"
+  ],
+  "sib": [
+   "Central Corneal Nebula"
+  ]
+ },
+ {
+  "id": "a018",
+  "img": "a018.jpg",
+  "label": "Neuropathic keratopathy",
+  "qs": [
+   {
+    "q": "Which nerve lesion causes this condition?",
+    "opts": [
+     "Trigeminal (V) nerve damage",
+     "Facial (VII) nerve palsy",
+     "Oculomotor (III) nerve palsy",
+     "Optic nerve damage"
+    ],
+    "a": 0,
+    "exp": "Loss of corneal sensation (V nerve) causes neurotrophic keratopathy."
+   }
+  ],
+  "near": [
+   "Corneal Rupture",
+   "Photophthalmia",
+   "Shield corneal ulcer"
+  ],
+  "type": "dx",
+  "grp": "melt",
+  "multi": false,
+  "fam": "melt",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Blood Staining of Cornea",
+   "Dense Corneal Leucoma",
+   "Keratic precipitates",
+   "Central Corneal Nebula"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a019",
+  "img": "a019.jpg",
+  "label": "Exposure keratopathy",
+  "near": [
+   "Corneal Rupture",
+   "Photophthalmia",
+   "Shield corneal ulcer"
+  ],
+  "type": "dx",
+  "grp": "melt",
+  "multi": false,
+  "fam": "melt",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Apical protrusion of Cornea",
+   "Pannus with Herbert's pits",
+   "Central Corneal Nebula",
+   "Dense Corneal Leucoma"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a020",
+  "img": "a020.jpg",
+  "label": "Photophthalmia",
+  "qs": [
+   {
+    "q": "What causes this condition?",
+    "opts": [
+     "Ultraviolet exposure, typically from arc welding or snow",
+     "Bacterial infection",
+     "Vitamin A deficiency",
+     "Raised intraocular pressure"
+    ],
+    "a": 0,
+    "exp": "Photophthalmia is a UV burn of the corneal epithelium."
+   }
+  ],
+  "near": [
+   "Neuropathic keratopathy",
+   "Exposure keratopathy",
+   "Corneal Laceration"
+  ],
+  "type": "dx",
+  "grp": "photo",
+  "multi": false,
+  "fam": "photo",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Central Corneal Nebula",
+   "Pannus with Herbert's pits",
+   "Shield corneal ulcer",
+   "Blood Staining of Cornea"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a021",
+  "img": "a021.jpg",
+  "label": "Keratomalacia",
+  "qs": [
+   {
+    "q": "What is the treatment of this condition?",
+    "opts": [
+     "Systemic vitamin A plus corneal protection",
+     "Topical steroids",
+     "Laser iridotomy",
+     "Systemic antibiotics alone"
+    ],
+    "a": 0,
+    "exp": "Keratomalacia is a medical emergency of vitamin A deficiency; the cornea can melt."
+   }
+  ],
+  "near": [
+   "Photophthalmia",
+   "Shield corneal ulcer",
+   "Neuropathic keratopathy"
+  ],
+  "type": "dx",
+  "grp": "melt",
+  "multi": false,
+  "fam": "melt",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Apical protrusion of Cornea",
+   "Pannus with Herbert's pits",
+   "Dense Corneal Leucoma",
+   "Keratic precipitates"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a022",
+  "img": "a022.jpg",
+  "label": "Central Corneal Nebula",
+  "near": [
+   "Pannus with Herbert's pits",
+   "Keratic precipitates",
+   "Dense Corneal Leucoma",
+   "Apical protrusion of Cornea"
+  ],
+  "type": "sign",
+  "grp": "scar",
+  "multi": false,
+  "fam": "scar",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Exposure keratopathy",
+   "Corneal Rupture",
+   "Neuropathic keratopathy",
+   "Corneal Laceration"
+  ],
+  "sib": [
+   "Dense Corneal Leucoma"
+  ]
+ },
+ {
+  "id": "a023",
+  "img": "a023.jpg",
+  "label": "Apical protrusion of Cornea",
+  "near": [
+   "Central Corneal Nebula",
+   "Pannus with Herbert's pits",
+   "Shield corneal ulcer",
+   "Dense Corneal Leucoma"
+  ],
+  "type": "sign",
+  "grp": "ectasia",
+  "multi": false,
+  "fam": "ectasia",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Exposure keratopathy",
+   "Photophthalmia",
+   "Corneal Laceration",
+   "Keratomalacia"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a024",
+  "img": "a024.jpg",
+  "label": "Nodular Scleritis",
+  "near": [
+   "Diffuse scleritis",
+   "Scleromalacia perforans",
+   "Scleral Rupture",
+   "Necrotizing scleritis"
+  ],
+  "type": "dx",
+  "grp": "scleritis",
+  "multi": false,
+  "fam": "scleritis",
+  "chap": "sclera",
+  "zone": "anterior",
+  "nearEasy": [
+   "Shield corneal ulcer",
+   "Dense Corneal Leucoma",
+   "Vossius ring",
+   "Rubeosis iridis"
+  ],
+  "sib": [
+   "Diffuse scleritis",
+   "Necrotizing scleritis"
+  ]
+ },
+ {
+  "id": "a025",
+  "img": "a025.jpg",
+  "label": "Necrotizing scleritis",
+  "qs": [
+   {
+    "q": "Which systemic disease is most associated with this condition?",
+    "opts": [
+     "Rheumatoid arthritis",
+     "Diabetes insipidus",
+     "Hyperthyroidism",
+     "Sickle cell disease"
+    ],
+    "a": 0,
+    "exp": "Necrotising scleritis is strongly linked to rheumatoid arthritis and other collagen diseases."
+   }
+  ],
+  "near": [
+   "Scleral Rupture",
+   "Nodular Scleritis",
+   "Scleromalacia perforans",
+   "Diffuse scleritis"
+  ],
+  "type": "dx",
+  "grp": "scleritis",
+  "multi": false,
+  "fam": "scleritis",
+  "chap": "sclera",
+  "zone": "anterior",
+  "nearEasy": [
+   "Vossius ring",
+   "Dense Corneal Leucoma",
+   "Anterior lens dislocation",
+   "Central Corneal Nebula"
+  ],
+  "sib": [
+   "Diffuse scleritis",
+   "Nodular Scleritis"
+  ]
+ },
+ {
+  "id": "a026",
+  "img": "a026.jpg",
+  "label": "Branch Retinal Vein Occlusion",
+  "near": [
+   "Commotio retinae",
+   "Rhegmatogenous retinal detachment",
+   "Central retinal vein occlusion"
+  ],
+  "type": "dx",
+  "grp": "crvo",
+  "multi": false,
+  "fam": "crvo",
+  "chap": "retina",
+  "zone": "posterior",
+  "nearEasy": [
+   "Fluorescein angiography in CRVO",
+   "Left leucocoria",
+   "Vitreous Hemorrhage",
+   "Papilledema"
+  ],
+  "sib": [
+   "Central retinal vein occlusion",
+   "Fluorescein angiography in CRVO"
+  ]
+ },
+ {
+  "id": "a027",
+  "img": "a027.jpg",
+  "label": "Rhegmatogenous retinal detachment",
+  "near": [
+   "Left leukocoria with retinoblastoma",
+   "Central retinal vein occlusion",
+   "Branch Retinal Vein Occlusion",
+   "Commotio retinae"
+  ],
+  "type": "dx",
+  "grp": "rd",
+  "multi": false,
+  "fam": "rd",
+  "chap": "retina",
+  "zone": "posterior",
+  "nearEasy": [
+   "Vitreous Hemorrhage",
+   "Fluorescein angiography in CRVO",
+   "Left leucocoria",
+   "Papilledema"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a028",
+  "img": "a028.jpg",
+  "label": "Tractional Retinal Detachment",
+  "near": [
+   "Central retinal vein occlusion",
+   "Left leukocoria with retinoblastoma",
+   "Commotio retinae",
+   "Branch Retinal Vein Occlusion"
+  ],
+  "type": "dx",
+  "grp": "rd",
+  "multi": false,
+  "fam": "rd",
+  "chap": "retina",
+  "zone": "posterior",
+  "nearEasy": [
+   "Fluorescein angiography in CRVO",
+   "Vitreous Hemorrhage",
+   "Left leucocoria",
+   "Papilledema"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a029",
+  "img": "a029.jpg",
+  "label": "Vitreous Hemorrhage",
+  "qs": [
+   {
+    "q": "Which is the commonest cause of this finding?",
+    "opts": [
+     "Proliferative diabetic retinopathy",
+     "Acute conjunctivitis",
+     "Vitamin A deficiency",
+     "Corneal ulcer"
+    ],
+    "a": 0,
+    "exp": "Vitreous haemorrhage most often comes from proliferative diabetic retinopathy or trauma."
+   }
+  ],
+  "near": [
+   "Central retinal vein occlusion",
+   "Tractional Retinal Detachment",
+   "Branch Retinal Vein Occlusion"
+  ],
+  "type": "sign",
+  "grp": "vitreous",
+  "multi": false,
+  "fam": "vitreous",
+  "chap": "retina",
+  "zone": "posterior",
+  "nearEasy": [
+   "Tractional Retinal Detachment",
+   "Branch Retinal Vein Occlusion",
+   "Commotio retinae",
+   "Fluorescein angiography in CRVO"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a030",
+  "img": "a030.jpg",
+  "label": "Papillitis",
+  "qs": [
+   {
+    "q": "Papillitis means inflammation of which structure?",
+    "opts": [
+     "The optic nerve head",
+     "The conjunctiva",
+     "The uvea",
+     "The sclera"
+    ],
+    "a": 0,
+    "exp": "Papillitis is inflammation of the optic disc, with disc swelling and visual loss."
+   }
+  ],
+  "near": [
+   "Secondary Optic Atrophy",
+   "Post-papilloedemic optic atrophy",
+   "Central retinal vein occlusion"
+  ],
+  "type": "dx",
+  "grp": "disc",
+  "multi": false,
+  "fam": "disc",
+  "chap": "optic",
+  "zone": "posterior",
+  "nearEasy": [
+   "Left leucocoria",
+   "Vitreous Hemorrhage",
+   "Fluorescein angiography in CRVO",
+   "Commotio retinae"
+  ],
+  "sib": [
+   "Secondary Optic Atrophy",
+   "Post-papilloedemic optic atrophy"
+  ]
+ },
+ {
+  "id": "a031",
+  "img": "a031.jpg",
+  "label": "Secondary Optic Atrophy",
+  "near": [
+   "Papillitis",
+   "Commotio retinae",
+   "Central retinal vein occlusion"
+  ],
+  "type": "dx",
+  "grp": "disc",
+  "multi": false,
+  "fam": "disc",
+  "chap": "optic",
+  "zone": "posterior",
+  "nearEasy": [
+   "Left leucocoria",
+   "Fluorescein angiography in CRVO",
+   "Vitreous Hemorrhage",
+   "Tractional Retinal Detachment"
+  ],
+  "sib": [
+   "Papillitis",
+   "Papilledema"
+  ]
+ },
+ {
+  "id": "a032",
+  "img": "a032.jpg",
+  "label": "Papilledema",
+  "near": [
+   "Secondary Optic Atrophy",
+   "Post-papilloedemic optic atrophy",
+   "Central retinal vein occlusion"
+  ],
+  "type": "sign",
+  "grp": "disc",
+  "multi": false,
+  "fam": "disc",
+  "chap": "optic",
+  "zone": "posterior",
+  "nearEasy": [
+   "Retinal breaks & Detachment",
+   "Branch Retinal Vein Occlusion",
+   "Central retinal vein occlusion",
+   "Rhegmatogenous retinal detachment"
+  ],
+  "sib": [
+   "Secondary Optic Atrophy",
+   "Post-papilloedemic optic atrophy"
+  ]
+ },
+ {
+  "id": "a033",
+  "img": "a033.jpg",
+  "label": "Blood Staining of Cornea",
+  "near": [
+   "Pannus with Herbert's pits",
+   "Dense Corneal Leucoma",
+   "Apical protrusion of Cornea",
+   "Shield corneal ulcer"
+  ],
+  "type": "sign",
+  "grp": "bloodstain",
+  "multi": false,
+  "fam": "bloodstain",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Exposure keratopathy",
+   "Photophthalmia",
+   "Corneal Laceration",
+   "Keratomalacia"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a034",
+  "img": "a034.jpg",
+  "label": "Corneal Rupture",
+  "near": [
+   "Neuropathic keratopathy",
+   "Exposure keratopathy",
+   "Photophthalmia",
+   "Keratomalacia"
+  ],
+  "type": "dx",
+  "grp": "rupture",
+  "multi": false,
+  "fam": "rupture",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Corneal ulcer with a greyish pit",
+   "Central Corneal Nebula",
+   "Keratic precipitates",
+   "Blood Staining of Cornea"
+  ],
+  "sib": [
+   "Scleral Rupture"
+  ]
+ },
+ {
+  "id": "a035",
+  "img": "a035.jpg",
+  "label": "Scleral Rupture",
+  "near": [
+   "Necrotizing scleritis",
+   "Nodular Scleritis",
+   "Scleromalacia perforans"
+  ],
+  "type": "dx",
+  "grp": "rupture",
+  "multi": false,
+  "fam": "rupture",
+  "chap": "sclera",
+  "zone": "anterior",
+  "nearEasy": [
+   "Keratic precipitates",
+   "Heterochromia iridis",
+   "Anterior lens dislocation",
+   "Blood Staining of Cornea"
+  ],
+  "sib": [
+   "Corneal Laceration",
+   "Corneal Rupture"
+  ]
+ },
+ {
+  "id": "a036",
+  "img": "a036.jpg",
+  "label": "Irido-dialysis",
+  "qs": [
+   {
+    "q": "What does this injury do to the iris?",
+    "opts": [
+     "Tears the iris root from the ciliary body, giving a D-shaped pupil",
+     "Damages the lens capsule only",
+     "Paralyses the ciliary muscle only",
+     "Tears the retina at the ora serrata only"
+    ],
+    "a": 0,
+    "exp": "Iridodialysis is a tear at the iris root; it gives a D-shaped pupil and sometimes monocular diplopia."
+   }
+  ],
+  "near": [
+   "Anterior lens dislocation",
+   "Vossius ring",
+   "Rubeosis iridis",
+   "Heterochromia iridis"
+  ],
+  "type": "sign",
+  "grp": "iristrauma",
+  "multi": false,
+  "fam": "iristrauma",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Rubeosis iridis with neovascular glaucoma",
+   "Senile nuclear cataract",
+   "Primary congenital glaucoma",
+   "Angular Conjunctivitis"
+  ],
+  "sib": [
+   "Vossius ring"
+  ]
+ },
+ {
+  "id": "a037",
+  "img": "a037.jpg",
+  "label": "Vossius ring",
+  "qs": [
+   {
+    "q": "What causes this ring on the lens?",
+    "opts": [
+     "Imprint of iris pigment after blunt trauma",
+     "Copper deposition",
+     "Iron deposition",
+     "Steroid use"
+    ],
+    "a": 0,
+    "exp": "Vossius ring is a pigment imprint of the pupillary margin on the anterior lens capsule after blunt trauma."
+   }
+  ],
+  "near": [
+   "Irido-dialysis",
+   "Anterior lens dislocation",
+   "Heterochromia iridis",
+   "Rubeosis iridis"
+  ],
+  "type": "sign",
+  "grp": "iristrauma",
+  "multi": false,
+  "fam": "iristrauma",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Primary congenital glaucoma",
+   "Senile nuclear cataract",
+   "Rubeosis iridis with neovascular glaucoma",
+   "Corneal Rupture"
+  ],
+  "sib": [
+   "Irido-dialysis"
+  ]
+ },
+ {
+  "id": "a038",
+  "img": "a038.jpg",
+  "label": "Retinal breaks & Detachment",
+  "near": [
+   "Left leukocoria with retinoblastoma",
+   "Commotio retinae",
+   "Central retinal vein occlusion",
+   "Branch Retinal Vein Occlusion"
+  ],
+  "type": "dx",
+  "grp": "rd",
+  "multi": false,
+  "fam": "rd",
+  "chap": "retina",
+  "zone": "posterior",
+  "nearEasy": [
+   "Fluorescein angiography in CRVO",
+   "Vitreous Hemorrhage",
+   "Left leucocoria",
+   "Papilledema"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a039",
+  "img": "a039.jpg",
+  "label": "Corneal Laceration",
+  "near": [
+   "Neuropathic keratopathy",
+   "Photophthalmia",
+   "Keratomalacia"
+  ],
+  "type": "dx",
+  "grp": "rupture",
+  "multi": false,
+  "fam": "rupture",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Shield corneal ulcer",
+   "Pannus with Herbert's pits",
+   "Blood Staining of Cornea",
+   "Corneal ulcer with a greyish pit"
+  ],
+  "sib": [
+   "Scleral Rupture"
+  ]
+ },
+ {
+  "id": "a040",
+  "img": "a040.jpg",
+  "label": "Heterochromia iridis",
+  "near": [
+   "Rubeosis iridis",
+   "Irido-dialysis",
+   "Vossius ring",
+   "Anterior lens dislocation"
+  ],
+  "type": "sign",
+  "grp": "hetero",
+  "multi": false,
+  "fam": "hetero",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Primary congenital glaucoma",
+   "Rubeosis iridis with neovascular glaucoma",
+   "Scleral Rupture"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a042",
+  "img": "a042.jpg",
+  "label": "Congenital Esotropia",
+  "qs": [
+   {
+    "q": "What is the usual treatment of this condition?",
+    "opts": [
+     "Surgery on the extraocular muscles in early childhood",
+     "Long-term patching only",
+     "Prisms for life",
+     "No treatment at all"
+    ],
+    "a": 0,
+    "exp": "Congenital esotropia is managed by early squint surgery, with correction of refractive error."
+   }
+  ],
+  "near": [
+   "Squamous blepharitis",
+   "Senile Ectropion",
+   "Congenital ptosis",
+   "Cicatricial entropion"
+  ],
+  "type": "dx",
+  "grp": "squint",
+  "multi": false,
+  "fam": "squint",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Epicanthus causing pseudo-convergent squint",
+   "Trichiasis",
+   "Regurgitation test",
+   "Schirmer’s test"
+  ],
+  "sib": [
+   "Epicanthus causing pseudo-convergent squint"
+  ]
+ },
+ {
+  "id": "a043",
+  "img": "a043.jpg",
+  "label": "Senile Entropion",
+  "near": [
+   "Senile Ectropion",
+   "Congenital ptosis",
+   "Senile ptosis",
+   "Cicatricial entropion"
+  ],
+  "type": "dx",
+  "grp": "entropion",
+  "multi": false,
+  "fam": "entropion",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Epicanthus causing pseudo-convergent squint",
+   "Trichiasis",
+   "Schirmer’s test",
+   "Regurgitation test"
+  ],
+  "sib": [
+   "Cicatricial entropion"
+  ]
+ },
+ {
+  "id": "a044",
+  "img": "a044.jpg",
+  "label": "Senile Ectropion",
+  "qs": [
+   {
+    "q": "What is the underlying cause of this condition?",
+    "opts": [
+     "Horizontal lid laxity with age",
+     "A third nerve palsy",
+     "A seventh nerve palsy",
+     "Thyroid eye disease"
+    ],
+    "a": 0,
+    "exp": "Senile ectropion results from horizontal lid laxity; a lateral tarsal strip or similar repair corrects it."
+   }
+  ],
+  "near": [
+   "Senile ptosis",
+   "Lid entropion",
+   "Congenital Esotropia",
+   "Chalazion"
+  ],
+  "type": "dx",
+  "grp": "ectropion",
+  "multi": false,
+  "fam": "ectropion",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Epicanthus causing pseudo-convergent squint",
+   "Trichiasis",
+   "Schirmer’s test",
+   "Regurgitation test"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a045",
+  "img": "a045.jpg",
+  "label": "Squamous blepharitis",
+  "near": [
+   "Senile Ectropion",
+   "Chalazion",
+   "Cicatricial entropion",
+   "Mechanical ptosis"
+  ],
+  "type": "dx",
+  "grp": "blepharitis",
+  "multi": false,
+  "fam": "blepharitis",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Trichiasis",
+   "Epicanthus causing pseudo-convergent squint",
+   "Schirmer’s test",
+   "Regurgitation test"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a046",
+  "img": "a046.jpg",
+  "label": "Chalazion",
+  "qs": [
+   {
+    "q": "What is the usual treatment of this lesion?",
+    "opts": [
+     "Incision and curettage if it persists",
+     "Warm compresses only for ever",
+     "Systemic steroids",
+     "Laser iridotomy"
+    ],
+    "a": 0,
+    "exp": "A chalazion is a blocked meibomian gland; persistent lesions are treated by incision and curettage."
+   }
+  ],
+  "near": [
+   "Senile Entropion",
+   "Squamous blepharitis",
+   "Senile ptosis",
+   "Senile Ectropion"
+  ],
+  "type": "dx",
+  "grp": "chalazion",
+  "multi": false,
+  "fam": "chalazion",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Trichiasis",
+   "Epicanthus causing pseudo-convergent squint",
+   "Schirmer’s test",
+   "Regurgitation test"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a047",
+  "img": "a047.jpg",
+  "label": "Chronic Dacryocystitis",
+  "qs": [
+   {
+    "q": "What is the definitive treatment of this condition?",
+    "opts": [
+     "Dacryocystorhinostomy",
+     "Topical antibiotic drops alone",
+     "Systemic steroids",
+     "Laser iridotomy"
+    ],
+    "a": 0,
+    "exp": "Chronic dacryocystitis from nasolacrimal obstruction is treated by DCR."
+   }
+  ],
+  "near": [
+   "Acute dacryocystitis",
+   "Canaliculitis"
+  ],
+  "type": "dx",
+  "grp": "dacryo",
+  "multi": false,
+  "fam": "dacryo",
+  "chap": "lacrimal",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Schirmer’s test",
+   "Regurgitation test",
+   "Trichiasis",
+   "Epicanthus causing pseudo-convergent squint"
+  ],
+  "sib": [
+   "Acute dacryocystitis"
+  ]
+ },
+ {
+  "id": "a048",
+  "img": "a048.jpg",
+  "label": "Acute dacryocystitis",
+  "qs": [
+   {
+    "q": "What is the immediate treatment of this condition?",
+    "opts": [
+     "Systemic antibiotics with warm compresses and drainage if an abscess forms",
+     "Laser iridotomy",
+     "Intravitreal antibiotics",
+     "Corneal grafting"
+    ],
+    "a": 0,
+    "exp": "Acute dacryocystitis is treated with systemic antibiotics; an abscess is drained, then DCR later."
+   }
+  ],
+  "near": [
+   "Canaliculitis",
+   "Chronic Dacryocystitis"
+  ],
+  "type": "dx",
+  "grp": "dacryo",
+  "multi": false,
+  "fam": "dacryo",
+  "chap": "lacrimal",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Regurgitation test",
+   "Schirmer’s test",
+   "Trichiasis",
+   "Epicanthus causing pseudo-convergent squint"
+  ],
+  "sib": [
+   "Chronic Dacryocystitis"
+  ]
+ },
+ {
+  "id": "a049",
+  "img": "a049.jpg",
+  "label": "Canaliculitis",
+  "near": [
+   "Acute dacryocystitis",
+   "Chronic Dacryocystitis"
+  ],
+  "type": "dx",
+  "grp": "canaliculitis",
+  "multi": false,
+  "fam": "canaliculitis",
+  "chap": "lacrimal",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Regurgitation test",
+   "Schirmer’s test",
+   "Trichiasis",
+   "Epicanthus causing pseudo-convergent squint"
+  ],
+  "sib": [
+   "Acute dacryocystitis",
+   "Chronic Dacryocystitis"
+  ]
+ },
+ {
+  "id": "a050",
+  "img": "a050.jpg",
+  "label": "Schirmer’s test",
+  "near": [
+   "Regurgitation test",
+   "Syringing test",
+   "Dacryocystography"
+  ],
+  "type": "inv",
+  "grp": "schirmer",
+  "multi": false,
+  "fam": "schirmer",
+  "chap": "lacrimal",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Chronic Dacryocystitis",
+   "Acute dacryocystitis",
+   "Canaliculitis",
+   "Squamous blepharitis"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a051",
+  "img": "a051.jpg",
+  "label": "Mucopurulent conjunctivitis",
+  "qs": [
+   {
+    "q": "Which organism most commonly causes this condition?",
+    "opts": [
+     "Haemophilus aegypticus (Koch-Weeks bacillus)",
+     "Adenovirus",
+     "Morax-Axenfeld diplobacillus",
+     "Corynebacterium diphtheriae"
+    ],
+    "a": 0,
+    "exp": "Acute mucopurulent conjunctivitis is typically due to H. aegypticus, with a summer epidemic pattern."
+   }
+  ],
+  "near": [
+   "Angular Conjunctivitis",
+   "Viral Conjunctivitis",
+   "Giant papillary conjunctivitis"
+  ],
+  "type": "dx",
+  "grp": "conj",
+  "multi": false,
+  "fam": "conj",
+  "chap": "conj",
+  "zone": "anterior",
+  "nearEasy": [
+   "Symblepharon",
+   "Subconjunctival petechial haemorrhage",
+   "Vossius ring",
+   "Anterior lens dislocation"
+  ],
+  "sib": [
+   "Angular Conjunctivitis",
+   "Giant papillary conjunctivitis",
+   "Viral Conjunctivitis"
+  ]
+ },
+ {
+  "id": "a052",
+  "img": "a052.jpg",
+  "label": "Pannus with Herbert's pits",
+  "near": [
+   "Blood Staining of Cornea",
+   "Apical protrusion of Cornea",
+   "Shield corneal ulcer",
+   "Corneal ulcer with a greyish pit"
+  ],
+  "type": "sign",
+  "grp": "pannus",
+  "multi": false,
+  "fam": "pannus",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Photophthalmia",
+   "Corneal Rupture",
+   "Neuropathic keratopathy",
+   "Keratomalacia"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a053",
+  "img": "a053-1.jpg",
+  "label": "Keratic precipitates",
+  "qs": [
+   {
+    "q": "Keratic precipitates indicate inflammation of which structure?",
+    "opts": [
+     "The uvea (iritis / anterior uveitis)",
+     "The conjunctiva",
+     "The sclera",
+     "The retina"
+    ],
+    "a": 0,
+    "exp": "Keratic precipitates are deposits of inflammatory cells on the corneal endothelium in anterior uveitis."
+   }
+  ],
+  "near": [
+   "Shield corneal ulcer",
+   "Pannus with Herbert's pits",
+   "Apical protrusion of Cornea",
+   "Dense Corneal Leucoma"
+  ],
+  "type": "sign",
+  "imgs": [
+   "a053-1.jpg",
+   "a053-2.jpg"
+  ],
+  "grp": "kp",
+  "multi": true,
+  "fam": "kp",
+  "chap": "cornea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Keratomalacia",
+   "Neuropathic keratopathy",
+   "Corneal Laceration",
+   "Corneal Rupture"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a054",
+  "img": "a054.jpg",
+  "label": "Diffuse scleritis",
+  "near": [
+   "Necrotizing scleritis",
+   "Scleromalacia perforans",
+   "Nodular Scleritis",
+   "Scleral Rupture"
+  ],
+  "type": "dx",
+  "grp": "scleritis",
+  "multi": false,
+  "fam": "scleritis",
+  "chap": "sclera",
+  "zone": "anterior",
+  "nearEasy": [
+   "Sector Iridectomy",
+   "Keratic precipitates",
+   "Laser peripheral iridotomy",
+   "Irido-dialysis"
+  ],
+  "sib": [
+   "Necrotizing scleritis",
+   "Nodular Scleritis"
+  ]
+ },
+ {
+  "id": "a055",
+  "img": "a055.jpg",
+  "label": "Scleromalacia perforans",
+  "near": [
+   "Necrotizing scleritis",
+   "Scleral Rupture",
+   "Nodular Scleritis",
+   "Diffuse scleritis"
+  ],
+  "type": "dx",
+  "grp": "melt",
+  "multi": false,
+  "fam": "melt",
+  "chap": "sclera",
+  "zone": "anterior",
+  "nearEasy": [
+   "Central Corneal Nebula",
+   "Keratic precipitates",
+   "Apical protrusion of Cornea",
+   "Blood Staining of Cornea"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a056",
+  "img": "a056.jpg",
+  "label": "Senile nuclear cataract",
+  "near": [
+   "Primary congenital glaucoma",
+   "Rubeosis iridis with neovascular glaucoma",
+   "Anterior lens dislocation",
+   "Vossius ring"
+  ],
+  "type": "dx",
+  "grp": "cataract",
+  "multi": false,
+  "fam": "cataract",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Rubeosis iridis",
+   "Heterochromia iridis",
+   "Vossius ring",
+   "Anterior lens dislocation"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a058",
+  "img": "a058.jpg",
+  "label": "Central retinal vein occlusion",
+  "near": [
+   "Branch Retinal Vein Occlusion",
+   "Rhegmatogenous retinal detachment",
+   "Left leukocoria with retinoblastoma"
+  ],
+  "type": "dx",
+  "grp": "crvo",
+  "multi": false,
+  "fam": "crvo",
+  "chap": "retina",
+  "zone": "posterior",
+  "nearEasy": [
+   "Vitreous Hemorrhage",
+   "Fluorescein angiography in CRVO",
+   "Left leucocoria",
+   "Papilledema"
+  ],
+  "sib": [
+   "Branch Retinal Vein Occlusion",
+   "Fluorescein angiography in CRVO"
+  ]
+ },
+ {
+  "id": "a059",
+  "img": "a059.jpg",
+  "label": "Fluorescein angiography in CRVO",
+  "qs": [
+   {
+    "q": "What is the classic angiographic appearance in this condition?",
+    "opts": [
+     "Blood and thunder fundus with delayed venous filling",
+     "Cherry-red spot",
+     "Leakage from disc neovascularisation only",
+     "Normal angiogram"
+    ],
+    "a": 0,
+    "exp": "CRVO shows extensive haemorrhage ('blood and thunder') with delayed venous filling."
+   }
+  ],
+  "near": [
+   "Vitreous Hemorrhage",
+   "Retinal breaks & Detachment",
+   "Branch Retinal Vein Occlusion"
+  ],
+  "type": "inv",
+  "grp": "crvo",
+  "multi": false,
+  "fam": "crvo",
+  "chap": "retina",
+  "zone": "posterior",
+  "nearEasy": [
+   "Retinal breaks & Detachment",
+   "Rhegmatogenous retinal detachment",
+   "Left leucocoria",
+   "Branch Retinal Vein Occlusion"
+  ],
+  "sib": [
+   "Branch Retinal Vein Occlusion",
+   "Central retinal vein occlusion"
+  ]
+ },
+ {
+  "id": "a060",
+  "img": "a060.jpg",
+  "label": "Rubeosis iridis",
+  "near": [
+   "Irido-dialysis",
+   "Vossius ring",
+   "Anterior lens dislocation",
+   "Heterochromia iridis"
+  ],
+  "type": "sign",
+  "grp": "glaucoma",
+  "multi": false,
+  "fam": "glaucoma",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Ophthalmia Neonatorum",
+   "Scleromalacia perforans",
+   "Giant papillary conjunctivitis"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a061",
+  "img": "a061.jpg",
+  "label": "Post-papilloedemic optic atrophy",
+  "near": [
+   "Papillitis",
+   "Commotio retinae",
+   "Central retinal vein occlusion"
+  ],
+  "type": "dx",
+  "grp": "disc",
+  "multi": false,
+  "fam": "disc",
+  "chap": "optic",
+  "zone": "posterior",
+  "nearEasy": [
+   "Vitreous Hemorrhage",
+   "Left leucocoria",
+   "Fluorescein angiography in CRVO",
+   "Commotio retinae"
+  ],
+  "sib": [
+   "Papillitis",
+   "Papilledema"
+  ]
+ },
+ {
+  "id": "a063",
+  "img": "a063.jpg",
+  "label": "Commotio retinae",
+  "near": [
+   "Central retinal vein occlusion",
+   "Tractional Retinal Detachment",
+   "Branch Retinal Vein Occlusion",
+   "Left leukocoria with retinoblastoma"
+  ],
+  "type": "dx",
+  "grp": "commotio",
+  "multi": false,
+  "fam": "commotio",
+  "chap": "retina",
+  "zone": "posterior",
+  "nearEasy": [
+   "Left leucocoria",
+   "Vitreous Hemorrhage",
+   "Fluorescein angiography in CRVO",
+   "Papilledema"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a064",
+  "img": "a064-1.jpg",
+  "label": "Regurgitation test",
+  "near": [
+   "Schirmer’s test",
+   "Syringing test",
+   "Dacryocystography"
+  ],
+  "type": "inv",
+  "imgs": [
+   "a064-1.jpg",
+   "a064-2.jpg"
+  ],
+  "grp": "rtest",
+  "multi": true,
+  "fam": "rtest",
+  "chap": "lacrimal",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Canaliculitis",
+   "Chronic Dacryocystitis",
+   "Acute dacryocystitis",
+   "Senile Ectropion"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a065",
+  "img": "a065.jpg",
+  "label": "Epicanthus causing pseudo-convergent squint",
+  "near": [
+   "Trichiasis",
+   "Congenital ptosis",
+   "Congenital Esotropia",
+   "Pseudo ptosis"
+  ],
+  "type": "sign",
+  "grp": "squint",
+  "multi": false,
+  "fam": "squint",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Pseudo ptosis",
+   "Chalazion",
+   "Congenital ptosis",
+   "Senile Entropion"
+  ],
+  "sib": [
+   "Congenital Esotropia"
+  ]
+ },
+ {
+  "id": "a066",
+  "img": "a066.jpg",
+  "label": "Congenital ptosis",
+  "near": [
+   "Cicatricial entropion",
+   "Chalazion",
+   "Congenital Esotropia",
+   "Senile Entropion"
+  ],
+  "type": "dx",
+  "grp": "ptosis",
+  "multi": false,
+  "fam": "ptosis",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Epicanthus causing pseudo-convergent squint",
+   "Trichiasis",
+   "Schirmer’s test",
+   "Regurgitation test"
+  ],
+  "sib": [
+   "Mechanical ptosis",
+   "Pseudo ptosis",
+   "Senile ptosis"
+  ]
+ },
+ {
+  "id": "a067",
+  "img": "a067.jpg",
+  "label": "Senile ptosis",
+  "qs": [
+   {
+    "q": "What is the usual cause of this condition?",
+    "opts": [
+     "Age-related dehiscence of the levator aponeurosis",
+     "A third nerve palsy",
+     "Myasthenia gravis in all cases",
+     "A lid tumour"
+    ],
+    "a": 0,
+    "exp": "Senile ptosis is usually aponeurotic; it is repaired surgically by levator advancement."
+   }
+  ],
+  "near": [
+   "Congenital ptosis",
+   "Squamous blepharitis",
+   "Lid entropion",
+   "Chalazion"
+  ],
+  "type": "dx",
+  "grp": "ptosis",
+  "multi": false,
+  "fam": "ptosis",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Epicanthus causing pseudo-convergent squint",
+   "Trichiasis",
+   "Schirmer’s test",
+   "Regurgitation test"
+  ],
+  "sib": [
+   "Congenital ptosis",
+   "Mechanical ptosis",
+   "Pseudo ptosis"
+  ]
+ },
+ {
+  "id": "a068",
+  "img": "a068.jpg",
+  "label": "Mechanical ptosis",
+  "near": [
+   "Cicatricial entropion",
+   "Senile Entropion",
+   "Chalazion",
+   "Senile ptosis"
+  ],
+  "type": "dx",
+  "grp": "ptosis",
+  "multi": false,
+  "fam": "ptosis",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Epicanthus causing pseudo-convergent squint",
+   "Trichiasis",
+   "Regurgitation test",
+   "Schirmer’s test"
+  ],
+  "sib": [
+   "Congenital ptosis",
+   "Pseudo ptosis",
+   "Senile ptosis"
+  ]
+ },
+ {
+  "id": "a069",
+  "img": "a069.jpg",
+  "label": "Pseudo ptosis",
+  "near": [
+   "Senile ptosis",
+   "Senile Entropion",
+   "Chalazion",
+   "Squamous blepharitis"
+  ],
+  "type": "dx",
+  "grp": "ptosis",
+  "multi": false,
+  "fam": "ptosis",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Trichiasis",
+   "Epicanthus causing pseudo-convergent squint",
+   "Schirmer’s test",
+   "Regurgitation test"
+  ],
+  "sib": [
+   "Congenital ptosis",
+   "Mechanical ptosis",
+   "Senile ptosis"
+  ]
+ },
+ {
+  "id": "a070",
+  "img": "a070.jpg",
+  "label": "Trichiasis",
+  "near": [
+   "Epicanthus causing pseudo-convergent squint",
+   "Squamous blepharitis",
+   "Congenital Esotropia",
+   "Chalazion"
+  ],
+  "type": "sign",
+  "grp": "trichiasis",
+  "multi": false,
+  "fam": "trichiasis",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Congenital Esotropia",
+   "Mechanical ptosis",
+   "Cicatricial entropion",
+   "Squamous blepharitis"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a071",
+  "img": "a071.jpg",
+  "label": "Cicatricial entropion",
+  "near": [
+   "Congenital ptosis",
+   "Senile ptosis",
+   "Squamous blepharitis",
+   "Senile Entropion"
+  ],
+  "type": "dx",
+  "grp": "entropion",
+  "multi": false,
+  "fam": "entropion",
+  "chap": "lid",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Trichiasis",
+   "Epicanthus causing pseudo-convergent squint",
+   "Schirmer’s test",
+   "Regurgitation test"
+  ],
+  "sib": [
+   "Senile Entropion"
+  ]
+ },
+ {
+  "id": "a072",
+  "img": "a072.jpg",
+  "label": "Orbital cellulitis",
+  "near": [
+   "Panophthalmitis",
+   "Endophthalmitis"
+  ],
+  "type": "dx",
+  "grp": "orbitcellulitis",
+  "multi": false,
+  "fam": "orbitcellulitis",
+  "chap": "orbit",
+  "zone": "orbit",
+  "nearEasy": [
+   "Panophthalmitis",
+   "Endophthalmitis"
+  ],
+  "sib": [
+   "Panophthalmitis",
+   "Endophthalmitis"
+  ]
+ },
+ {
+  "id": "a074",
+  "img": "a074.jpg",
+  "label": "Left leucocoria",
+  "qs": [
+   {
+    "q": "What must be excluded when this sign is seen in a child?",
+    "opts": [
+     "Retinoblastoma",
+     "Acute conjunctivitis",
+     "Corneal ulcer",
+     "Chalazion"
+    ],
+    "a": 0,
+    "exp": "Leucocoria in a child must be investigated urgently for retinoblastoma."
+   }
+  ],
+  "near": [
+   "Vitreous Hemorrhage",
+   "Central retinal vein occlusion",
+   "Commotio retinae"
+  ],
+  "type": "sign",
+  "grp": "leuko",
+  "multi": false,
+  "fam": "leuko",
+  "chap": "retina",
+  "zone": "posterior",
+  "nearEasy": [
+   "Retinal breaks & Detachment",
+   "Rhegmatogenous retinal detachment",
+   "Branch Retinal Vein Occlusion",
+   "Central retinal vein occlusion"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a075",
+  "img": "a075-1.jpg",
+  "label": "Left leukocoria with retinoblastoma",
+  "near": [
+   "Branch Retinal Vein Occlusion",
+   "Rhegmatogenous retinal detachment",
+   "Commotio retinae"
+  ],
+  "type": "dx",
+  "imgs": [
+   "a075-1.jpg",
+   "a075-2.jpg"
+  ],
+  "grp": "leuko",
+  "multi": true,
+  "fam": "leuko",
+  "chap": "retina",
+  "zone": "posterior",
+  "nearEasy": [
+   "Vitreous Hemorrhage",
+   "Fluorescein angiography in CRVO",
+   "Papilledema",
+   "Central retinal vein occlusion"
+  ],
+  "sib": []
+ },
+ {
+  "id": "a076",
+  "img": "a076-1.jpg",
+  "label": "Primary congenital glaucoma",
+  "qs": [
+   {
+    "q": "Which operation is used for this condition?",
+    "opts": [
+     "Opens the angle (goniotomy or trabeculotomy)",
+     "Trabeculectomy with mitomycin",
+     "Laser peripheral iridotomy",
+     "Corneal grafting"
+    ],
+    "a": 0,
+    "exp": "Primary congenital glaucoma is treated by angle surgery (goniotomy or trabeculotomy)."
+   }
+  ],
+  "near": [
+   "Senile nuclear cataract",
+   "Rubeosis iridis",
+   "Anterior lens dislocation"
+  ],
+  "type": "dx",
+  "imgs": [
+   "a076-1.jpg",
+   "a076-2.jpg"
+  ],
+  "grp": "glaucoma",
+  "multi": true,
+  "fam": "glaucoma",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Anterior lens dislocation",
+   "Heterochromia iridis",
+   "Irido-dialysis",
+   "Vossius ring"
+  ],
+  "sib": []
+ }
 ]
