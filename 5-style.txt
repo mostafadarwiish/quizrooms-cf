@@ -114,9 +114,9 @@ details summary{font-weight:800;cursor:pointer}
 .dxitem:active{background:#e2d8ff}
 
 /* ================= ATLAS ================= */
-.ahdr{display:flex;align-items:center;gap:12px;margin:0 0 12px}
-.ahdr h2{flex:1;margin:0;font-size:20px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ahdr .btn{flex:0 0 auto;width:auto;order:-1}
+.ahdr{display:block;margin:0 0 12px}
+.ahdr h2{margin:0 0 8px;font-size:20px;text-align:right}
+.ahdr .btn{display:inline-block;width:auto;padding:6px 16px;font-size:13px}
 .acard{background:#fff;border:1px solid #eceef2;border-radius:16px;padding:12px;margin-bottom:14px}
 .acard .lbl{margin-top:16px;line-height:1.6}
 .acard .lbl:first-child{margin-top:0}
@@ -135,7 +135,8 @@ details summary{font-weight:800;cursor:pointer}
 .aopt[disabled]{opacity:1}
 .aform{display:flex;gap:8px;margin-bottom:10px;align-items:stretch}
 .aform input{flex:1 1 auto;min-width:0;width:auto;padding:11px 12px;border:1px solid #e2e5ea;border-radius:12px;font-size:15px}
-.aform .btn{flex:0 0 auto;width:auto;padding:11px 18px}
+.aform .btn{flex:0 0 auto;width:auto;padding:0 20px;font-size:15px;height:48px;line-height:1}
+.aform input{height:48px}
 .arev{background:#f7f8fa;border:1px solid #eceef2;border-radius:14px;padding:12px;margin-bottom:10px}
 .aans{font-weight:800;font-size:16px;margin:2px 0 4px;word-break:break-word}
 .aexp{font-size:13.5px;color:#4b5563;line-height:1.45}
