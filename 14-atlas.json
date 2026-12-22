@@ -111,9 +111,8 @@
 "label": "Subconjunctival petechial haemorrhage",
 "near": [
 "Blood Staining of Cornea",
-"Hyphema",
 "Vitreous Hemorrhage",
-"Hypopyon"
+"Symblepharon"
 ],
 "type": "sign",
 "grp": "Subconjunctival petechial haemorrhage",
@@ -180,8 +179,7 @@
 "near": [
 "Corneal ulcer with a greyish pit",
 "Dense Corneal Leucoma",
-"Central Corneal Nebula",
-"Band keratopathy"
+"Central Corneal Nebula"
 ],
 "type": "sign",
 "grp": "ulcer",
@@ -233,10 +231,7 @@
 "img": "a012.jpg",
 "label": "Laser peripheral iridotomy",
 "near": [
-"Trabeculectomy",
-"Dacryocystorhinostomy",
-"Enucleation",
-"Pterygium excision"
+"Sector Iridectomy"
 ],
 "type": "proc",
 "grp": "proc",
@@ -247,10 +242,7 @@
 "img": "a013.jpg",
 "label": "Sector Iridectomy",
 "near": [
-"Trabeculectomy",
-"Dacryocystorhinostomy",
-"Corneal transplantation",
-"Strabismus surgery"
+"Laser peripheral iridotomy"
 ],
 "type": "proc",
 "grp": "proc",
@@ -315,8 +307,7 @@
 "near": [
 "Shield corneal ulcer",
 "Dense Corneal Leucoma",
-"Central Corneal Nebula",
-"Band keratopathy"
+"Central Corneal Nebula"
 ],
 "type": "sign",
 "grp": "ulcer",
@@ -329,7 +320,6 @@
 "near": [
 "Central Corneal Nebula",
 "Blood Staining of Cornea",
-"Band keratopathy",
 "Pannus with Herbert's pits"
 ],
 "type": "sign",
@@ -435,7 +425,6 @@
 "label": "Central Corneal Nebula",
 "near": [
 "Dense Corneal Leucoma",
-"Band keratopathy",
 "Pannus with Herbert's pits",
 "Blood Staining of Cornea"
 ],
@@ -557,8 +546,7 @@
 "near": [
 "Left leucocoria",
 "Papilledema",
-"Blood Staining of Cornea",
-"Hyphema"
+"Blood Staining of Cornea"
 ],
 "type": "sign",
 "grp": "Vitreous Hemorrhage",
@@ -610,8 +598,7 @@
 "near": [
 "Vitreous Hemorrhage",
 "Left leucocoria",
-"Keratic precipitates",
-"Hypopyon"
+"Keratic precipitates"
 ],
 "type": "sign",
 "grp": "atrophy",
@@ -624,8 +611,7 @@
 "near": [
 "Subconjunctival petechial haemorrhage",
 "Dense Corneal Leucoma",
-"Central Corneal Nebula",
-"Hyphema"
+"Central Corneal Nebula"
 ],
 "type": "sign",
 "grp": "Blood Staining of Cornea",
@@ -960,9 +946,7 @@
 "label": "Schirmer’s test",
 "near": [
 "Regurgitation test",
-"B-scan ultrasonography",
-"Optical coherence tomography",
-"Gonioscopy"
+"Fluorescein angiography in CRVO"
 ],
 "type": "inv",
 "grp": "Schirmer’s test",
@@ -1001,8 +985,7 @@
 "near": [
 "Central Corneal Nebula",
 "Dense Corneal Leucoma",
-"Symblepharon",
-"Band keratopathy"
+"Symblepharon"
 ],
 "type": "sign",
 "grp": "scar",
@@ -1028,7 +1011,6 @@
 "near": [
 "Rubeosis iridis",
 "Heterochromia iridis",
-"Hypopyon",
 "Blood Staining of Cornea"
 ],
 "type": "sign",
@@ -1070,7 +1052,6 @@
 "img": "a056.jpg",
 "label": "Senile nuclear cataract",
 "near": [
-"Senile hypermature cataract",
 "Anterior lens dislocation",
 "Apical protrusion of Cornea",
 "Vossius ring"
@@ -1111,10 +1092,8 @@
 }
 ],
 "near": [
-"B-scan ultrasonography",
-"Optical coherence tomography",
-"Gonioscopy",
-"Visual field testing"
+"Schirmer’s test",
+"Regurgitation test"
 ],
 "type": "inv",
 "grp": "vein",
@@ -1180,9 +1159,7 @@
 "label": "Regurgitation test",
 "near": [
 "Schirmer’s test",
-"B-scan ultrasonography",
-"Gonioscopy",
-"Visual field testing"
+"Fluorescein angiography in CRVO"
 ],
 "type": "inv",
 "imgs": [
@@ -1358,8 +1335,7 @@
 "near": [
 "Vitreous Hemorrhage",
 "Papilledema",
-"Dense Corneal Leucoma",
-"Hypopyon"
+"Dense Corneal Leucoma"
 ],
 "type": "sign",
 "grp": "leuk",
@@ -1371,8 +1347,8 @@
 "label": "Left leukocoria with retinoblastoma",
 "near": [
 "Vitreous Hemorrhage",
-"Senile hypermature cataract",
-"Retinal breaks & Detachment"
+"Retinal breaks & Detachment",
+"Lid entropion"
 ],
 "type": "dx",
 "imgs": [
