@@ -3616,5 +3616,27 @@
   ],
   "sib": [],
   "h": "f0e0b0b0e9ccccc4"
+ },
+ {
+  "id": "a158",
+  "img": "a158.jpg",
+  "label": "Hutchinson's pupil",
+  "type": "dx",
+  "fam": "pupil",
+  "chap": "optic",
+  "zone": "optic",
+  "grp": "pupil",
+  "near": [
+   "Argyll Robertson pupil",
+   "Horner's syndrome",
+   "Funnel-shaped pupil"
+  ],
+  "nearEasy": [
+   "Argyll Robertson pupil",
+   "Horner's syndrome",
+   "Funnel-shaped pupil"
+  ],
+  "sib": [],
+  "h": "e2a4e2f17363ea86"
  }
 ]
