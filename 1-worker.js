@@ -433,6 +433,7 @@ export default {
     }
     const p = url.pathname;
     if (p === '/health') return new Response('ok');
+    if (env.ASSETS && /\.(jpg|jpeg|png|webp)$/i.test(p)) return env.ASSETS.fetch(new URL('/' + p.replace(/^\/+/, ''), url));
     if (p === '/api/atlas') {
       return Response.json({ items: ATLAS, count: ATLAS.length }, { headers: { 'cache-control': 'public, max-age=300' } });
     }
