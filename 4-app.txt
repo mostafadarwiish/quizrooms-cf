@@ -340,7 +340,7 @@ AE('btn-atlas').onclick = () => {
     show('atlas-setup');
   }).catch(() => toast('مش قادر أحمّل الأطلس'));
 };
-AS = { n: 10, fmt: 'm', tmr: 0, secs: 45, list: [], i: 0, score: 0, total: 0, wrong: [], answered: false };
+AS = { n: 10, fmt: 'm', lvl: 'e', tmr: 0, secs: 45, list: [], i: 0, score: 0, total: 0, wrong: [], answered: false };
 function aSeg(id, key, cast) {
   const el = AE(id);
   el.onclick = e => {
@@ -348,9 +348,11 @@ function aSeg(id, key, cast) {
     [...el.querySelectorAll('button')].forEach(x => x.classList.toggle('on', x === b));
     AS[key] = cast ? cast(b.dataset.v) : b.dataset.v;
     if (key === 'tmr') AE('a-tbox').classList.toggle('hidden', !AS.tmr);
+    if (key === 'fmt') AE('a-dbox').classList.toggle('hidden', AS.fmt !== 'm');
   };
 }
-aSeg('a-nseg', 'n', Number); aSeg('a-fseg', 'fmt'); aSeg('a-tseg', 'tmr', Number); aSeg('a-segsec', 'secs', Number);
+aSeg('a-nseg', 'n', Number); aSeg('a-fseg', 'fmt'); aSeg('a-dseg', 'lvl'); aSeg('a-tseg', 'tmr', Number); aSeg('a-segsec', 'secs', Number);
+AE('a-dbox').classList.toggle('hidden', AS.fmt !== 'm');
 AE('a-back').onclick = () => show('home');
 AE('a-home').onclick = () => show('home');
 AE('a-again').onclick = () => { aBegin(); };
@@ -402,7 +404,20 @@ function aStep() {
   if (st.kind === 'dx') {
     AE('a-q').textContent = AS.fmt === 'm' ? 'What is the diagnosis?' : 'Write the diagnosis shown in the image.';
     if (AS.fmt === 'm') {
-      const others = aShuffle(AITEMS.filter(x => x.label !== cur.it.label)).slice(0, 3).map(x => x.label);
+      const near = (cur.it.near || []);
+      let pool;
+      if (AS.lvl === 'h') {
+        pool = AITEMS.filter(x => x.label !== cur.it.label && near.indexOf(x.label) >= 0).map(x => x.label);
+        pool = aShuffle(pool).slice(0, 3);
+        if (pool.length < 3) {
+          const more = aShuffle(AITEMS.filter(x => x.label !== cur.it.label && near.indexOf(x.label) < 0 && pool.indexOf(x.label) < 0)).slice(0, 3 - pool.length).map(x => x.label);
+          pool = pool.concat(more);
+        }
+      } else {
+        pool = aShuffle(AITEMS.filter(x => x.label !== cur.it.label && near.indexOf(x.label) < 0)).slice(0, 3).map(x => x.label);
+        if (pool.length < 3) pool = aShuffle(AITEMS.filter(x => x.label !== cur.it.label)).slice(0, 3).map(x => x.label);
+      }
+      const others = pool;
       const opts = aShuffle([cur.it.label].concat(others));
       st.opts = opts; st.a = opts.indexOf(cur.it.label);
       AE('a-opts').innerHTML = opts.map((o, k) => '<button class="aopt" data-k="' + k + '" dir="ltr">' + aEsc(o) + '</button>').join('');
