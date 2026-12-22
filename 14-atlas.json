@@ -4312,5 +4312,77 @@
   ],
   "sib": [],
   "h": "0d46c3e1d1d14143"
+ },
+ {
+  "id": "a206",
+  "img": "a206.jpg",
+  "label": "Massage of lacrimal sac",
+  "qs": [
+   {
+    "q": "A mother is shown pressing firmly over the inner corner of her child's eye several times a day. What is this treatment?",
+    "opts": [
+     "Massage of the lacrimal sac for congenital nasolacrimal duct obstruction",
+     "Syringing of the lacrimal sac with saline",
+     "Probing of the nasolacrimal duct",
+     "Dacryocystorhinostomy"
+    ],
+    "a": 0,
+    "exp": "Firm massage over the lacrimal sac raises pressure and opens the imperforate valve of Hasner in congenital nasolacrimal duct obstruction."
+   }
+  ],
+  "near": [
+   "Chronic Dacryocystitis",
+   "Regurgitation test",
+   "Fluorescein dye test"
+  ],
+  "type": "proc",
+  "grp": "lacmassage",
+  "multi": false,
+  "fam": "lacmassage",
+  "chap": "lacrimal",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Chronic Dacryocystitis",
+   "Acute dacryocystitis",
+   "Regurgitation test"
+  ],
+  "sib": [],
+  "h": "3260ccdee81570b2"
+ },
+ {
+  "id": "a207",
+  "img": "a207.jpg",
+  "label": "Ocular motility test",
+  "qs": [
+   {
+    "q": "The child's eyes are photographed in nine positions of gaze. What is being assessed?",
+    "opts": [
+     "Ocular motility (versions in all directions of gaze)",
+     "Stereopsis",
+     "Manifest deviation by cover-uncover",
+     "Confrontation of the visual fields"
+    ],
+    "a": 0,
+    "exp": "Recording the eyes in nine positions of gaze tests the action of each extraocular muscle and shows any under- or over-action."
+   }
+  ],
+  "near": [
+   "Right sixth nerve palsy",
+   "Left oculomotor nerve palsy",
+   "Congenital Esotropia"
+  ],
+  "type": "proc",
+  "grp": "motility",
+  "multi": false,
+  "fam": "motility",
+  "chap": "squint",
+  "zone": "adnexa",
+  "nearEasy": [
+   "Right sixth nerve palsy",
+   "Left oculomotor nerve palsy",
+   "Congenital Esotropia"
+  ],
+  "sib": [],
+  "h": "494949494b494996"
  }
 ]
