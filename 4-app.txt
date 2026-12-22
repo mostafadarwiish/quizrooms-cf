@@ -387,11 +387,20 @@ function aItem() {
     el.src = '/' + src;
     if (el.complete && el.naturalWidth) el.classList.remove('a-pending');
   };
+  const wrap = AE('a-wrap');
+  wrap.classList.add('loading');
+  let pending = list.length > 1 ? 2 : 1;
+  const done = () => { pending--; if (pending <= 0) wrap.classList.remove('loading'); };
   const img = AE('a-img');
   put(img, list[0]);
+  img.addEventListener('load', done, { once: true });
+  img.addEventListener('error', done, { once: true });
   const img2 = AE('a-img2');
-  if (list[1]) { img2.classList.remove('hidden'); put(img2, list[1]); }
-  else { img2.classList.add('hidden'); img2.removeAttribute('src'); img2.dataset.qid = ''; }
+  if (list[1]) {
+    img2.classList.remove('hidden'); put(img2, list[1]);
+    img2.addEventListener('load', done, { once: true });
+    img2.addEventListener('error', done, { once: true });
+  } else { img2.classList.add('hidden'); img2.removeAttribute('src'); img2.dataset.qid = ''; }
   const nx = AS.list[AS.i + 1];
   if (nx) { const pre = new Image(); pre.src = '/' + nx.it.img; }
   aStep();
@@ -418,25 +427,31 @@ function aStep() {
   ASTEP = st;
   if (st.kind === 'dx') {
     const QT = { dx: ['What is the diagnosis?', 'Write the diagnosis shown in the image.'], sign: ['What sign is shown in the image?', 'Write the sign shown in the image.'], inv: ['What investigation is shown?', 'Write the investigation shown in the image.'], proc: ['What procedure is shown?', 'Write the procedure shown in the image.'] };
-    const qt = QT[cur.it.type] || QT.dx;
+    const QTM = { dx: ['What do these images show?', 'Write the diagnosis shown in these images.'], sign: ['What signs are shown in these images?', 'Write the signs shown in these images.'], inv: ['What investigations are shown?', 'Write the investigations shown in these images.'], proc: ['What procedures are shown?', 'Write the procedures shown in these images.'] };
+    const qt = (cur.it.multi ? (QTM[cur.it.type] || QTM.dx) : (QT[cur.it.type] || QT.dx));
     AE('a-q').textContent = AS.fmt === 'm' ? qt[0] : qt[1];
     if (AS.fmt === 'm') {
       const near = (cur.it.near || []);
-      let pool;
+      const grpOf = (label) => { const it = AITEMS.filter(x => x.label === label)[0]; return it ? it.grp : label; };
+      const pool = [];
+      const used = {}; used[cur.it.grp] = 1;
+      const take = (labels) => {
+        aShuffle(labels).forEach(l => {
+          if (pool.length >= 3) return;
+          if (!l || l === cur.it.label || pool.indexOf(l) >= 0) return;
+          const g = grpOf(l);
+          if (used[g]) return;
+          used[g] = 1; pool.push(l);
+        });
+      };
       if (AS.lvl === 'h') {
-        pool = aShuffle(near.filter(x => x !== cur.it.label)).slice(0, 3);
-        if (pool.length < 3) {
-          const sameType = aShuffle(AITEMS.filter(x => x.label !== cur.it.label && x.type === cur.it.type && pool.indexOf(x.label) < 0)).slice(0, 3 - pool.length).map(x => x.label);
-          pool = pool.concat(sameType);
-        }
+        take(near);
+        if (pool.length < 3) take(AITEMS.filter(x => x.type === cur.it.type).map(x => x.label));
       } else {
-        const cands = AITEMS.filter(x => x.label !== cur.it.label && near.indexOf(x.label) < 0);
-        const diff = cands.filter(x => x.type !== cur.it.type);
-        const src = diff.length >= 3 ? diff : cands;
-        pool = aShuffle(src).slice(0, 3).map(x => x.label);
-        if (pool.length < 3) pool = aShuffle(AITEMS.filter(x => x.label !== cur.it.label)).slice(0, 3).map(x => x.label);
+        take(AITEMS.filter(x => x.type !== cur.it.type).map(x => x.label));
+        if (pool.length < 3) take(AITEMS.map(x => x.label));
       }
-      const others = pool.filter((v, i, arr) => arr.indexOf(v) === i);
+      const others = pool;
       const opts = aShuffle([cur.it.label].concat(others));
       st.opts = opts; st.a = opts.indexOf(cur.it.label);
       AE('a-opts').innerHTML = opts.map((o, k) => '<button class="aopt" data-k="' + k + '" dir="ltr">' + aEsc(o) + '</button>').join('');

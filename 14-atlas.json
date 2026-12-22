@@ -21,7 +21,9 @@
 "Trichiasis",
 "Neuropathic keratopathy"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "entrop",
+"multi": false
 },
 {
 "id": "a002",
@@ -33,7 +35,9 @@
 "Corneal ulcer with a greyish pit",
 "Dense Corneal Leucoma"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "Symblepharon",
+"multi": false
 },
 {
 "id": "a003",
@@ -44,7 +48,9 @@
 "Viral Conjunctivitis",
 "Neuropathic keratopathy"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "conj",
+"multi": false
 },
 {
 "id": "a004",
@@ -68,7 +74,9 @@
 "Angular Conjunctivitis",
 "Neuropathic keratopathy"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "conj",
+"multi": false
 },
 {
 "id": "a005",
@@ -93,7 +101,9 @@
 "Giant papillary conjunctivitis",
 "Mucopurulent conjunctivitis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "conj",
+"multi": false
 },
 {
 "id": "a006",
@@ -105,7 +115,9 @@
 "Vitreous Hemorrhage",
 "Hypopyon"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "Subconjunctival petechial haemorrhage",
+"multi": false
 },
 {
 "id": "a007",
@@ -130,7 +142,9 @@
 "Mucopurulent conjunctivitis",
 "Squamous blepharitis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "conj",
+"multi": false
 },
 {
 "id": "a008",
@@ -155,7 +169,9 @@
 "Mucopurulent conjunctivitis",
 "Angular Conjunctivitis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "conj",
+"multi": false
 },
 {
 "id": "a009",
@@ -167,7 +183,9 @@
 "Central Corneal Nebula",
 "Band keratopathy"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "ulcer",
+"multi": false
 },
 {
 "id": "a010",
@@ -192,7 +210,9 @@
 "Heterochromia iridis",
 "Irido-dialysis"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "Anterior lens dislocation",
+"multi": false
 },
 {
 "id": "a011",
@@ -204,7 +224,9 @@
 "Heterochromia iridis",
 "Sympathetic Ophthalmitis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "glaucoma",
+"multi": false
 },
 {
 "id": "a012",
@@ -216,7 +238,9 @@
 "Enucleation",
 "Pterygium excision"
 ],
-"type": "proc"
+"type": "proc",
+"grp": "proc",
+"multi": false
 },
 {
 "id": "a013",
@@ -228,7 +252,9 @@
 "Corneal transplantation",
 "Strabismus surgery"
 ],
-"type": "proc"
+"type": "proc",
+"grp": "proc",
+"multi": false
 },
 {
 "id": "a014",
@@ -252,7 +278,9 @@
 "Sympathetic Ophthalmitis",
 "Orbital cellulitis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "endo",
+"multi": false
 },
 {
 "id": "a015",
@@ -276,7 +304,9 @@
 "Sympathetic Ophthalmitis",
 "Neuropathic keratopathy"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "endo",
+"multi": false
 },
 {
 "id": "a016",
@@ -288,7 +318,9 @@
 "Central Corneal Nebula",
 "Band keratopathy"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "ulcer",
+"multi": false
 },
 {
 "id": "a017",
@@ -300,7 +332,9 @@
 "Band keratopathy",
 "Pannus with Herbert's pits"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "scar",
+"multi": false
 },
 {
 "id": "a018",
@@ -324,7 +358,9 @@
 "Shield corneal ulcer",
 "Corneal ulcer with a greyish pit"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "kerato",
+"multi": false
 },
 {
 "id": "a019",
@@ -335,7 +371,9 @@
 "Trichiasis",
 "Symblepharon"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "kerato",
+"multi": false
 },
 {
 "id": "a020",
@@ -360,7 +398,9 @@
 "Keratomalacia",
 "Pannus with Herbert's pits"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "kerato",
+"multi": false
 },
 {
 "id": "a021",
@@ -385,7 +425,9 @@
 "Dense Corneal Leucoma",
 "Corneal ulcer with a greyish pit"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "kerato",
+"multi": false
 },
 {
 "id": "a022",
@@ -397,7 +439,9 @@
 "Pannus with Herbert's pits",
 "Blood Staining of Cornea"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "scar",
+"multi": false
 },
 {
 "id": "a023",
@@ -409,7 +453,9 @@
 "Irido-dialysis",
 "Heterochromia iridis"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "Apical protrusion of Cornea",
+"multi": false
 },
 {
 "id": "a024",
@@ -420,7 +466,9 @@
 "Scleromalacia perforans",
 "Sympathetic Ophthalmitis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "scler",
+"multi": false
 },
 {
 "id": "a025",
@@ -444,7 +492,9 @@
 "Diffuse scleritis",
 "Orbital cellulitis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "scler",
+"multi": false
 },
 {
 "id": "a026",
@@ -456,7 +506,9 @@
 "Retinal breaks & Detachment",
 "Tractional Retinal Detachment"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "vein",
+"multi": false
 },
 {
 "id": "a027",
@@ -467,7 +519,9 @@
 "Vitreous Hemorrhage",
 "Commotio retinae"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "rd",
+"multi": false
 },
 {
 "id": "a028",
@@ -479,7 +533,9 @@
 "Vitreous Hemorrhage",
 "Central retinal vein occlusion"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "rd",
+"multi": false
 },
 {
 "id": "a029",
@@ -504,7 +560,9 @@
 "Blood Staining of Cornea",
 "Hyphema"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "Vitreous Hemorrhage",
+"multi": false
 },
 {
 "id": "a030",
@@ -528,7 +586,9 @@
 "Post-papilloedemic optic atrophy",
 "Central retinal vein occlusion"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "atrophy",
+"multi": false
 },
 {
 "id": "a031",
@@ -539,7 +599,9 @@
 "Papillitis",
 "Primary congenital glaucoma"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "atrophy",
+"multi": false
 },
 {
 "id": "a032",
@@ -551,7 +613,9 @@
 "Keratic precipitates",
 "Hypopyon"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "atrophy",
+"multi": false
 },
 {
 "id": "a033",
@@ -563,7 +627,9 @@
 "Central Corneal Nebula",
 "Hyphema"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "Blood Staining of Cornea",
+"multi": false
 },
 {
 "id": "a034",
@@ -574,7 +640,9 @@
 "Apical protrusion of Cornea",
 "Neuropathic keratopathy"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "trauma",
+"multi": false
 },
 {
 "id": "a035",
@@ -585,7 +653,9 @@
 "Irido-dialysis",
 "Neuropathic keratopathy"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "trauma",
+"multi": false
 },
 {
 "id": "a036",
@@ -610,7 +680,9 @@
 "Rubeosis iridis",
 "Keratic precipitates"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "trauma",
+"multi": false
 },
 {
 "id": "a037",
@@ -635,7 +707,9 @@
 "Heterochromia iridis",
 "Rubeosis iridis"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "trauma",
+"multi": false
 },
 {
 "id": "a038",
@@ -646,7 +720,9 @@
 "Vitreous Hemorrhage",
 "Commotio retinae"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "rd",
+"multi": false
 },
 {
 "id": "a039",
@@ -657,7 +733,9 @@
 "Symblepharon",
 "Neuropathic keratopathy"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "trauma",
+"multi": false
 },
 {
 "id": "a040",
@@ -669,7 +747,9 @@
 "Rubeosis iridis",
 "Keratic precipitates"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "Heterochromia iridis",
+"multi": false
 },
 {
 "id": "a041",
@@ -694,7 +774,9 @@
 "Keratic precipitates",
 "Nodular Scleritis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "endo",
+"multi": false
 },
 {
 "id": "a042",
@@ -719,7 +801,9 @@
 "Pseudo ptosis",
 "Mechanical ptosis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "Congenital Esotropia",
+"multi": false
 },
 {
 "id": "a043",
@@ -730,7 +814,9 @@
 "Senile Ectropion",
 "Trichiasis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "entrop",
+"multi": false
 },
 {
 "id": "a044",
@@ -755,7 +841,9 @@
 "Lid entropion",
 "Exposure keratopathy"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "entrop",
+"multi": false
 },
 {
 "id": "a045",
@@ -767,7 +855,9 @@
 "Trichiasis",
 "Lid entropion"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "Squamous blepharitis",
+"multi": false
 },
 {
 "id": "a046",
@@ -792,7 +882,9 @@
 "Orbital cellulitis",
 "Canaliculitis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "Chalazion",
+"multi": false
 },
 {
 "id": "a047",
@@ -817,7 +909,9 @@
 "Regurgitation test",
 "Chalazion"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "dacryo",
+"multi": false
 },
 {
 "id": "a048",
@@ -842,7 +936,9 @@
 "Orbital cellulitis",
 "Chalazion"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "dacryo",
+"multi": false
 },
 {
 "id": "a049",
@@ -854,7 +950,9 @@
 "Regurgitation test",
 "Chalazion"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "dacryo",
+"multi": false
 },
 {
 "id": "a050",
@@ -866,7 +964,9 @@
 "Optical coherence tomography",
 "Gonioscopy"
 ],
-"type": "inv"
+"type": "inv",
+"grp": "Schirmer’s test",
+"multi": false
 },
 {
 "id": "a051",
@@ -890,7 +990,9 @@
 "Angular Conjunctivitis",
 "Neuropathic keratopathy"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "conj",
+"multi": false
 },
 {
 "id": "a052",
@@ -902,7 +1004,9 @@
 "Symblepharon",
 "Band keratopathy"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "scar",
+"multi": false
 },
 {
 "id": "a053",
@@ -931,7 +1035,9 @@
 "imgs": [
 "a053-1.jpg",
 "a053-2.jpg"
-]
+],
+"grp": "Keratic precipitates",
+"multi": true
 },
 {
 "id": "a054",
@@ -942,7 +1048,9 @@
 "Scleromalacia perforans",
 "Orbital cellulitis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "scler",
+"multi": false
 },
 {
 "id": "a055",
@@ -953,7 +1061,9 @@
 "Diffuse scleritis",
 "Corneal ulcer with a greyish pit"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "scler",
+"multi": false
 },
 {
 "id": "a056",
@@ -965,11 +1075,13 @@
 "Apical protrusion of Cornea",
 "Vossius ring"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "cataract",
+"multi": false
 },
 {
 "id": "a057",
-"img": "a057.jpg",
+"img": "a057-1.jpg",
 "label": "Senile hypermature cataract",
 "near": [
 "Senile nuclear cataract",
@@ -977,7 +1089,13 @@
 "Left leucocoria",
 "Left leukocoria with retinoblastoma"
 ],
-"type": "dx"
+"type": "dx",
+"imgs": [
+"a057-1.jpg",
+"a057-2.jpg"
+],
+"grp": "cataract",
+"multi": true
 },
 {
 "id": "a058",
@@ -989,7 +1107,9 @@
 "Papilledema",
 "Vitreous Hemorrhage"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "vein",
+"multi": false
 },
 {
 "id": "a059",
@@ -1014,7 +1134,9 @@
 "Gonioscopy",
 "Visual field testing"
 ],
-"type": "inv"
+"type": "inv",
+"grp": "vein",
+"multi": false
 },
 {
 "id": "a060",
@@ -1026,7 +1148,9 @@
 "Irido-dialysis",
 "Vossius ring"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "glaucoma",
+"multi": false
 },
 {
 "id": "a061",
@@ -1037,7 +1161,9 @@
 "Papillitis",
 "Primary congenital glaucoma"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "atrophy",
+"multi": false
 },
 {
 "id": "a062",
@@ -1048,7 +1174,9 @@
 "Congenital Esotropia",
 "Rhegmatogenous retinal detachment"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "ptosis",
+"multi": false
 },
 {
 "id": "a063",
@@ -1060,7 +1188,9 @@
 "Tractional Retinal Detachment",
 "Rhegmatogenous retinal detachment"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "Commotio retinae",
+"multi": false
 },
 {
 "id": "a064",
@@ -1076,7 +1206,9 @@
 "imgs": [
 "a064-1.jpg",
 "a064-2.jpg"
-]
+],
+"grp": "dacryo",
+"multi": true
 },
 {
 "id": "a065",
@@ -1088,7 +1220,9 @@
 "Pannus with Herbert's pits",
 "Heterochromia iridis"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "Epicanthus causing pseudo-convergent squint",
+"multi": false
 },
 {
 "id": "a066",
@@ -1099,7 +1233,9 @@
 "Mechanical ptosis",
 "Pseudo ptosis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "ptosis",
+"multi": false
 },
 {
 "id": "a067",
@@ -1123,7 +1259,9 @@
 "Mechanical ptosis",
 "Pseudo ptosis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "ptosis",
+"multi": false
 },
 {
 "id": "a068",
@@ -1135,7 +1273,9 @@
 "Pseudo ptosis",
 "Orbital cellulitis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "ptosis",
+"multi": false
 },
 {
 "id": "a069",
@@ -1146,7 +1286,9 @@
 "Senile ptosis",
 "Mechanical ptosis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "ptosis",
+"multi": false
 },
 {
 "id": "a070",
@@ -1158,7 +1300,9 @@
 "Epicanthus causing pseudo-convergent squint",
 "Shield corneal ulcer"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "entrop",
+"multi": false
 },
 {
 "id": "a071",
@@ -1169,7 +1313,9 @@
 "Senile Entropion",
 "Symblepharon"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "entrop",
+"multi": false
 },
 {
 "id": "a072",
@@ -1180,7 +1326,9 @@
 "Acute dacryocystitis",
 "Mechanical ptosis"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "endo",
+"multi": false
 },
 {
 "id": "a073",
@@ -1204,7 +1352,9 @@
 "Sympathetic Ophthalmitis",
 "Neuropathic keratopathy"
 ],
-"type": "dx"
+"type": "dx",
+"grp": "endo",
+"multi": false
 },
 {
 "id": "a074",
@@ -1229,7 +1379,9 @@
 "Dense Corneal Leucoma",
 "Hypopyon"
 ],
-"type": "sign"
+"type": "sign",
+"grp": "leuk",
+"multi": false
 },
 {
 "id": "a075",
@@ -1244,7 +1396,9 @@
 "imgs": [
 "a075-1.jpg",
 "a075-2.jpg"
-]
+],
+"grp": "leuk",
+"multi": true
 },
 {
 "id": "a076",
@@ -1273,6 +1427,8 @@
 "imgs": [
 "a076-1.jpg",
 "a076-2.jpg"
-]
+],
+"grp": "glaucoma",
+"multi": true
 }
 ]
