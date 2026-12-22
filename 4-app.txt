@@ -402,7 +402,9 @@ function aStep() {
   AE('a-form').classList.add('hidden');
   ASTEP = st;
   if (st.kind === 'dx') {
-    AE('a-q').textContent = AS.fmt === 'm' ? 'What is the diagnosis?' : 'Write the diagnosis shown in the image.';
+    const QT = { dx: ['What is the diagnosis?', 'Write the diagnosis shown in the image.'], sign: ['What sign is shown in the image?', 'Write the sign shown in the image.'], inv: ['What investigation is shown?', 'Write the investigation shown in the image.'], proc: ['What procedure is shown?', 'Write the procedure shown in the image.'] };
+    const qt = QT[cur.it.type] || QT.dx;
+    AE('a-q').textContent = AS.fmt === 'm' ? qt[0] : qt[1];
     if (AS.fmt === 'm') {
       const near = (cur.it.near || []);
       let pool;
