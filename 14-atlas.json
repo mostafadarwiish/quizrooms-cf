@@ -3858,5 +3858,269 @@
   ],
   "sib": [],
   "h": "72d86d67e6f6f5d8"
+ },
+ {
+  "id": "a170",
+  "img": "a170.jpg",
+  "label": "CRAO with sparing of cilio-retinal artery",
+  "type": "dx",
+  "fam": "crao",
+  "chap": "retina",
+  "zone": "retina",
+  "grp": "crao",
+  "near": [
+   "Central retinal artery occlusion",
+   "Branch retinal artery occlusion",
+   "Branch retinal vein occlusion"
+  ],
+  "nearEasy": [
+   "Central retinal artery occlusion",
+   "Branch retinal artery occlusion",
+   "Branch retinal vein occlusion"
+  ],
+  "sib": [],
+  "h": "70fceeced6f0f878"
+ },
+ {
+  "id": "a171",
+  "img": "a171.jpg",
+  "label": "Fluorescein dye test",
+  "type": "inv",
+  "fam": "lac-test",
+  "chap": "lacrimal",
+  "zone": "lacrimal",
+  "grp": "lac-test",
+  "near": [
+   "Regurgitation test",
+   "Dacryocystography",
+   "Schirmer's test"
+  ],
+  "nearEasy": [
+   "Regurgitation test",
+   "Dacryocystography",
+   "Schirmer's test"
+  ],
+  "sib": [],
+  "h": "9747671f7b79f0f6"
+ },
+ {
+  "id": "a172",
+  "img": "a172.jpg",
+  "label": "Post-trachomatous degeneration (PTDs)",
+  "type": "sign",
+  "fam": "trachoma",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "trachoma",
+  "near": [
+   "Trachomatous corneal pannus",
+   "Conjunctival xerosis",
+   "Symblepharon"
+  ],
+  "nearEasy": [
+   "Trachomatous corneal pannus",
+   "Conjunctival xerosis",
+   "Symblepharon"
+  ],
+  "sib": [],
+  "h": "91f8f8f8f9f97838"
+ },
+ {
+  "id": "a173",
+  "img": "a173.jpg",
+  "label": "Trachomatous corneal pannus",
+  "type": "sign",
+  "fam": "pannus",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "pannus",
+  "near": [
+   "Pannus with Herbert's pits",
+   "Band-shaped keratopathy",
+   "Conjunctival xerosis"
+  ],
+  "nearEasy": [
+   "Pannus with Herbert's pits",
+   "Band-shaped keratopathy",
+   "Conjunctival xerosis"
+  ],
+  "sib": [],
+  "h": "ca8e8a0e4d0d8ab6"
+ },
+ {
+  "id": "a174",
+  "img": "a174.jpg",
+  "label": "Conjunctiva papillae (cobblestone appearance)",
+  "type": "sign",
+  "fam": "pap",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "pap",
+  "near": [
+   "Limbal gelatinous masses (Tranta's spots)",
+   "Conjunctival follicles",
+   "Conjunctival xerosis"
+  ],
+  "nearEasy": [
+   "Limbal gelatinous masses (Tranta's spots)",
+   "Conjunctival follicles",
+   "Conjunctival xerosis"
+  ],
+  "sib": [],
+  "h": "f872faf2f0f4f4f1"
+ },
+ {
+  "id": "a175",
+  "img": "a175.jpg",
+  "label": "Limbal gelatinous masses (Tranta's spots)",
+  "type": "sign",
+  "fam": "pap",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "pap",
+  "near": [
+   "Conjunctiva papillae (cobblestone appearance)",
+   "Conjunctival xerosis",
+   "Corneal phlycten"
+  ],
+  "nearEasy": [
+   "Conjunctiva papillae (cobblestone appearance)",
+   "Conjunctival xerosis",
+   "Corneal phlycten"
+  ],
+  "sib": [],
+  "h": "f0f0f8ecceeeecbc"
+ },
+ {
+  "id": "a176",
+  "img": "a176.jpg",
+  "label": "Ring synechiae & complicated cataract",
+  "type": "sign",
+  "fam": "synechiae",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "synechiae",
+  "near": [
+   "Funnel-shaped pupil",
+   "Festooned shaped pupil",
+   "Mature senile cataract"
+  ],
+  "nearEasy": [
+   "Funnel-shaped pupil",
+   "Festooned shaped pupil",
+   "Mature senile cataract"
+  ],
+  "sib": [],
+  "h": "61d19191dc452181"
+ },
+ {
+  "id": "a177",
+  "img": "a177.jpg",
+  "label": "Neovascular glaucoma (rubeosis iridis)",
+  "type": "dx",
+  "fam": "nvg",
+  "chap": "glaucoma",
+  "zone": "glaucoma",
+  "grp": "nvg",
+  "near": [
+   "Acute closed-angle glaucoma",
+   "Absolute glaucoma",
+   "Primary open-angle glaucoma"
+  ],
+  "nearEasy": [
+   "Acute closed-angle glaucoma",
+   "Absolute glaucoma",
+   "Primary open-angle glaucoma"
+  ],
+  "sib": [],
+  "h": "1e16e3e3b79e4626"
+ },
+ {
+  "id": "a178",
+  "img": "a178.jpg",
+  "label": "Sympathetic ophthalmitis",
+  "type": "dx",
+  "fam": "uveitis",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "uveitis",
+  "near": [
+   "Endophthalmitis",
+   "Panophthalmitis",
+   "Acute iridocyclitis"
+  ],
+  "nearEasy": [
+   "Endophthalmitis",
+   "Panophthalmitis",
+   "Acute iridocyclitis"
+  ],
+  "sib": [],
+  "h": "26e1808081c1e3e6"
+ },
+ {
+  "id": "a179",
+  "img": "a179.jpg",
+  "label": "Carotid-cavernous fistula with dilated tortuous episcleral vessels",
+  "type": "dx",
+  "fam": "ccf",
+  "chap": "orbit",
+  "zone": "orbit",
+  "grp": "ccf",
+  "near": [
+   "Traumatic retrobulbar haemorrhage",
+   "Orbital cellulitis",
+   "Cavernous sinus thrombosis"
+  ],
+  "nearEasy": [
+   "Traumatic retrobulbar haemorrhage",
+   "Orbital cellulitis",
+   "Cavernous sinus thrombosis"
+  ],
+  "sib": [],
+  "h": "fcfef66e6ee0e898"
+ },
+ {
+  "id": "a180",
+  "img": "a180.jpg",
+  "label": "Inactive thyroid eye disease (fibrotic stage)",
+  "type": "dx",
+  "fam": "ted",
+  "chap": "orbit",
+  "zone": "orbit",
+  "grp": "ted",
+  "near": [
+   "Active thyroid eye disease",
+   "Orbital cellulitis",
+   "Orbital myositis"
+  ],
+  "nearEasy": [
+   "Active thyroid eye disease",
+   "Orbital cellulitis",
+   "Orbital myositis"
+  ],
+  "sib": [],
+  "h": "f0f2f2f0e8ccd6d6"
+ },
+ {
+  "id": "a181",
+  "img": "a181.jpg",
+  "label": "Rose Bengal staining of conjunctiva",
+  "type": "inv",
+  "fam": "stain",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "stain",
+  "near": [
+   "Fluorescein staining of cornea",
+   "Schirmer's test",
+   "Tear film break-up time"
+  ],
+  "nearEasy": [
+   "Fluorescein staining of cornea",
+   "Schirmer's test",
+   "Tear film break-up time"
+  ],
+  "sib": [],
+  "h": "60e4ccceb4bcf8ec"
  }
 ]
