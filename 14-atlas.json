@@ -3440,5 +3440,115 @@
   ],
   "sib": [],
   "h": "cb9391a1c1c96064"
+ },
+ {
+  "id": "a150",
+  "img": "a150.jpg",
+  "label": "Corneal ulcer with a greyish pit",
+  "type": "sign",
+  "fam": "ulcer",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "ulcer",
+  "near": [
+   "Shield corneal ulcer",
+   "Dense Corneal Leucoma",
+   "Corneal foreign body"
+  ],
+  "nearEasy": [
+   "Shield corneal ulcer",
+   "Dense Corneal Leucoma",
+   "Corneal foreign body"
+  ],
+  "sib": [],
+  "h": "1c6cf6f2f560b0d0"
+ },
+ {
+  "id": "a151",
+  "img": "a151.jpg",
+  "label": "Corneal ulcer stained with fluorescein",
+  "type": "inv",
+  "fam": "ulcer",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "ulcer",
+  "near": [
+   "Schirmer’s test",
+   "Regurgitation test",
+   "Dacryocystography"
+  ],
+  "nearEasy": [
+   "Schirmer’s test",
+   "Regurgitation test",
+   "Dacryocystography"
+  ],
+  "sib": [],
+  "h": "d3f3f3f3f3f3fe70"
+ },
+ {
+  "id": "a152",
+  "img": "a152.jpg",
+  "label": "Bacterial (hypopyon) corneal ulcer",
+  "type": "dx",
+  "fam": "ulcer",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "ulcer",
+  "near": [
+   "Neuropathic keratopathy",
+   "Exposure keratopathy",
+   "Keratomalacia"
+  ],
+  "nearEasy": [
+   "Neuropathic keratopathy",
+   "Exposure keratopathy",
+   "Keratomalacia"
+  ],
+  "sib": [],
+  "h": "53c2f23232120cf9"
+ },
+ {
+  "id": "a153",
+  "img": "a153.jpg",
+  "label": "Dendritic corneal ulcer",
+  "type": "dx",
+  "fam": "hsv",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "hsv",
+  "near": [
+   "Geographic corneal ulcer",
+   "Neuropathic keratopathy",
+   "Exposure keratopathy"
+  ],
+  "nearEasy": [
+   "Geographic corneal ulcer",
+   "Neuropathic keratopathy",
+   "Exposure keratopathy"
+  ],
+  "sib": [],
+  "h": "3c1a9ba19184341c"
+ },
+ {
+  "id": "a154",
+  "img": "a154.jpg",
+  "label": "Geographic corneal ulcer",
+  "type": "dx",
+  "fam": "hsv",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "hsv",
+  "near": [
+   "Dendritic corneal ulcer",
+   "Neuropathic keratopathy",
+   "Keratomalacia"
+  ],
+  "nearEasy": [
+   "Dendritic corneal ulcer",
+   "Neuropathic keratopathy",
+   "Keratomalacia"
+  ],
+  "sib": [],
+  "h": "79ecd67ad9d898ed"
  }
 ]
