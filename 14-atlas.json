@@ -2,7 +2,7 @@
 {
 "id": "a001",
 "img": "a001.jpg",
-"label": "Lid entropion.",
+"label": "Lid entropion",
 "qs": [
 {
 "q": "What is the definitive management of this condition?",
@@ -20,7 +20,7 @@
 {
 "id": "a002",
 "img": "a002.jpg",
-"label": "Symblepharon."
+"label": "Symblepharon"
 },
 {
 "id": "a003",
@@ -130,26 +130,21 @@
 {
 "id": "a011",
 "img": "a011.jpg",
-"label": "Rubeosis Iridis with N"
+"label": "Rubeosis iridis with neovascular glaucoma"
 },
 {
 "id": "a012",
 "img": "a012.jpg",
-"label": "vascular Glaucoma"
+"label": "Laser peripheral iridotomy"
 },
 {
 "id": "a013",
 "img": "a013.jpg",
-"label": "Laser Peripheral lridotomy"
+"label": "Sector Iridectomy"
 },
 {
 "id": "a014",
 "img": "a014.jpg",
-"label": "Sector Iridectomy"
-},
-{
-"id": "a015",
-"img": "a015.jpg",
 "label": "Endophthalmitis",
 "qs": [
 {
@@ -166,8 +161,8 @@
 ]
 },
 {
-"id": "a016",
-"img": "a016.jpg",
+"id": "a015",
+"img": "a015.jpg",
 "label": "Panophthalmitis",
 "qs": [
 {
@@ -184,18 +179,18 @@
 ]
 },
 {
+"id": "a016",
+"img": "a016.jpg",
+"label": "Corneal ulcer with a greyish pit"
+},
+{
 "id": "a017",
 "img": "a017.jpg",
-"label": "Corneal Ulcer: A: Grayish pit in the Cornea"
+"label": "Dense Corneal Leucoma"
 },
 {
 "id": "a018",
 "img": "a018.jpg",
-"label": "Dense Corneal Leucoma"
-},
-{
-"id": "a019",
-"img": "a019.jpg",
 "label": "Neuropathic keratopathy",
 "qs": [
 {
@@ -212,13 +207,13 @@
 ]
 },
 {
-"id": "a020",
-"img": "a020.jpg",
+"id": "a019",
+"img": "a019.jpg",
 "label": "Exposure keratopathy"
 },
 {
-"id": "a021",
-"img": "a021.jpg",
+"id": "a020",
+"img": "a020.jpg",
 "label": "Photophthalmia",
 "qs": [
 {
@@ -235,8 +230,8 @@
 ]
 },
 {
-"id": "a022",
-"img": "a022.jpg",
+"id": "a021",
+"img": "a021.jpg",
 "label": "Keratomalacia",
 "qs": [
 {
@@ -253,24 +248,24 @@
 ]
 },
 {
+"id": "a022",
+"img": "a022.jpg",
+"label": "Central Corneal Nebula"
+},
+{
 "id": "a023",
 "img": "a023.jpg",
-"label": "Central Corneal Nebula"
+"label": "Apical protrusion of Cornea"
 },
 {
 "id": "a024",
 "img": "a024.jpg",
-"label": "Apical protrusion of Cornea"
+"label": "Nodular Scleritis"
 },
 {
 "id": "a025",
 "img": "a025.jpg",
-"label": "Nodular Scleritis"
-},
-{
-"id": "a026",
-"img": "a026.jpg",
-"label": ". Necrotizing Scleritis",
+"label": "Necrotizing scleritis",
 "qs": [
 {
 "q": "Which systemic disease is most associated with this condition?",
@@ -286,23 +281,23 @@
 ]
 },
 {
+"id": "a026",
+"img": "a026.jpg",
+"label": "Branch Retinal Vein Occlusion"
+},
+{
 "id": "a027",
 "img": "a027.jpg",
-"label": "Branch Retinal Vein Occlusion"
+"label": "Rhegmatogenous retinal detachment"
 },
 {
 "id": "a028",
 "img": "a028.jpg",
-"label": "Rhegmatogenous retinal detachment"
+"label": "Tractional Retinal Detachment"
 },
 {
 "id": "a029",
 "img": "a029.jpg",
-"label": "Tractional Retinal Detachment"
-},
-{
-"id": "a030",
-"img": "a030.jpg",
 "label": "Vitreous Hemorrhage",
 "qs": [
 {
@@ -319,8 +314,8 @@
 ]
 },
 {
-"id": "a031",
-"img": "a031.jpg",
+"id": "a030",
+"img": "a030.jpg",
 "label": "Papillitis",
 "qs": [
 {
@@ -337,33 +332,33 @@
 ]
 },
 {
+"id": "a031",
+"img": "a031.jpg",
+"label": "Secondary Optic Atrophy"
+},
+{
 "id": "a032",
 "img": "a032.jpg",
-"label": "Secondary Optic Atrophy"
+"label": "Papilledema"
 },
 {
 "id": "a033",
 "img": "a033.jpg",
-"label": "Papilledema"
+"label": "Blood Staining of Cornea"
 },
 {
 "id": "a034",
 "img": "a034.jpg",
-"label": "Blood Staining of Cornea"
+"label": "Corneal Rupture"
 },
 {
 "id": "a035",
 "img": "a035.jpg",
-"label": "Corneal Rupture"
+"label": "Scleral Rupture"
 },
 {
 "id": "a036",
 "img": "a036.jpg",
-"label": "Scleral Rupture"
-},
-{
-"id": "a037",
-"img": "a037.jpg",
 "label": "Irido-dialysis",
 "qs": [
 {
@@ -380,8 +375,8 @@
 ]
 },
 {
-"id": "a038",
-"img": "a038.jpg",
+"id": "a037",
+"img": "a037.jpg",
 "label": "Vossius ring",
 "qs": [
 {
@@ -398,23 +393,23 @@
 ]
 },
 {
+"id": "a038",
+"img": "a038.jpg",
+"label": "Retinal breaks & Detachment"
+},
+{
 "id": "a039",
 "img": "a039.jpg",
-"label": "Retinal breaks & Detachment"
+"label": "Corneal Laceration"
 },
 {
 "id": "a040",
 "img": "a040.jpg",
-"label": "Corneal Laceration"
+"label": "Heterochromia iridis"
 },
 {
 "id": "a041",
 "img": "a041.jpg",
-"label": "Heterochromia iridis"
-},
-{
-"id": "a042",
-"img": "a042.jpg",
 "label": "Sympathetic Ophthalmitis",
 "qs": [
 {
@@ -431,8 +426,8 @@
 ]
 },
 {
-"id": "a043",
-"img": "a043.jpg",
+"id": "a042",
+"img": "a042.jpg",
 "label": "Congenital Esotropia",
 "qs": [
 {
@@ -449,13 +444,13 @@
 ]
 },
 {
-"id": "a044",
-"img": "a044.jpg",
+"id": "a043",
+"img": "a043.jpg",
 "label": "Senile Entropion"
 },
 {
-"id": "a045",
-"img": "a045.jpg",
+"id": "a044",
+"img": "a044.jpg",
 "label": "Senile Ectropion",
 "qs": [
 {
@@ -472,13 +467,13 @@
 ]
 },
 {
-"id": "a046",
-"img": "a046.jpg",
+"id": "a045",
+"img": "a045.jpg",
 "label": "Squamous blepharitis"
 },
 {
-"id": "a047",
-"img": "a047.jpg",
+"id": "a046",
+"img": "a046.jpg",
 "label": "Chalazion",
 "qs": [
 {
@@ -495,8 +490,8 @@
 ]
 },
 {
-"id": "a048",
-"img": "a048.jpg",
+"id": "a047",
+"img": "a047.jpg",
 "label": "Chronic Dacryocystitis",
 "qs": [
 {
@@ -513,8 +508,8 @@
 ]
 },
 {
-"id": "a049",
-"img": "a049.jpg",
+"id": "a048",
+"img": "a048.jpg",
 "label": "Acute dacryocystitis",
 "qs": [
 {
@@ -531,18 +526,18 @@
 ]
 },
 {
+"id": "a049",
+"img": "a049.jpg",
+"label": "Canaliculitis"
+},
+{
 "id": "a050",
 "img": "a050.jpg",
-"label": "Canaliculitis"
+"label": "Schirmer’s test"
 },
 {
 "id": "a051",
 "img": "a051.jpg",
-"label": "Schirmer’s test"
-},
-{
-"id": "a052",
-"img": "a052.jpg",
 "label": "Mucopurulent conjunctivitis",
 "qs": [
 {
@@ -559,13 +554,13 @@
 ]
 },
 {
-"id": "a053",
-"img": "a053.jpg",
+"id": "a052",
+"img": "a052.jpg",
 "label": "Pannus with Herbert's pits"
 },
 {
-"id": "a054",
-"img": "a054.jpg",
+"id": "a053",
+"img": "a053.jpg",
 "label": "Keratic precipitates",
 "qs": [
 {
@@ -582,33 +577,33 @@
 ]
 },
 {
+"id": "a054",
+"img": "a054.jpg",
+"label": "Diffuse scleritis"
+},
+{
 "id": "a055",
 "img": "a055.jpg",
-"label": "Diffuse scleritis"
+"label": "Scleromalacia perforans"
 },
 {
 "id": "a056",
 "img": "a056.jpg",
-"label": "Scleromalacia perforans"
+"label": "Senile nuclear cataract"
 },
 {
 "id": "a057",
 "img": "a057.jpg",
-"label": "Senile nuclear cataract"
+"label": "Senile hypermature cataract"
 },
 {
 "id": "a058",
 "img": "a058.jpg",
-"label": "Senile hypermature cataract"
+"label": "Central retinal vein occlusion"
 },
 {
 "id": "a059",
 "img": "a059.jpg",
-"label": "Central retinal vein occlusion"
-},
-{
-"id": "a060",
-"img": "a060.jpg",
 "label": "Fluorescein angiography in CRVO",
 "qs": [
 {
@@ -625,43 +620,43 @@
 ]
 },
 {
+"id": "a060",
+"img": "a060.jpg",
+"label": "Rubeosis iridis"
+},
+{
 "id": "a061",
 "img": "a061.jpg",
-"label": "Rubeosis iridis"
+"label": "Post-papilloedemic optic atrophy"
 },
 {
 "id": "a062",
 "img": "a062.jpg",
-"label": "Post-papilloedemic optic atrophy"
+"label": "Horner's syndrome"
 },
 {
 "id": "a063",
 "img": "a063.jpg",
-"label": "Horner's syndrome"
+"label": "Commotio retinae"
 },
 {
 "id": "a064",
 "img": "a064.jpg",
-"label": "Commotio retinae"
+"label": "Regurgitation test"
 },
 {
 "id": "a065",
 "img": "a065.jpg",
-"label": "Regurgitation test"
+"label": "Epicanthus causing pseudo-convergent squint"
 },
 {
 "id": "a066",
 "img": "a066.jpg",
-"label": "Epicanthus causing pseudo-convergent squint"
+"label": "Congenital ptosis"
 },
 {
 "id": "a067",
 "img": "a067.jpg",
-"label": "Congenital ptosis"
-},
-{
-"id": "a068",
-"img": "a068.jpg",
 "label": "Senile ptosis",
 "qs": [
 {
@@ -678,33 +673,33 @@
 ]
 },
 {
+"id": "a068",
+"img": "a068.jpg",
+"label": "Mechanical ptosis"
+},
+{
 "id": "a069",
 "img": "a069.jpg",
-"label": "Mechanical ptosis"
+"label": "Pseudo ptosis"
 },
 {
 "id": "a070",
 "img": "a070.jpg",
-"label": "Pseudo ptosis"
+"label": "Trichiasis"
 },
 {
 "id": "a071",
 "img": "a071.jpg",
-"label": "Trichiasis"
+"label": "Cicatricial entropion"
 },
 {
 "id": "a072",
 "img": "a072.jpg",
-"label": "Cicatricial entropion"
+"label": "Orbital cellulitis"
 },
 {
 "id": "a073",
 "img": "a073.jpg",
-"label": "Orbital cellulitis"
-},
-{
-"id": "a074",
-"img": "a074.jpg",
 "label": "Panophthalmitis",
 "qs": [
 {
@@ -721,8 +716,8 @@
 ]
 },
 {
-"id": "a075",
-"img": "a075.jpg",
+"id": "a074",
+"img": "a074.jpg",
 "label": "Left leucocoria",
 "qs": [
 {
@@ -739,13 +734,13 @@
 ]
 },
 {
-"id": "a076",
-"img": "a076.jpg",
+"id": "a075",
+"img": "a075.jpg",
 "label": "Left leukocoria with retinoblastoma"
 },
 {
-"id": "a077",
-"img": "a077.jpg",
+"id": "a076",
+"img": "a076.jpg",
 "label": "Primary congenital glaucoma",
 "qs": [
 {
