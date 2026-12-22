@@ -34,7 +34,7 @@
 "Epicanthus causing pseudo-convergent squint",
 "Regurgitation test",
 "Schirmer’s test",
-"Central Corneal Nebula"
+"Mechanical ptosis"
 ]
 },
 {
@@ -284,9 +284,9 @@
 "nearEasy": [
 "Photophthalmia",
 "Purulent Conjunctivitis",
+"Necrotizing scleritis",
 "Rubeosis iridis with neovascular glaucoma",
-"Sector Iridectomy",
-"Laser peripheral iridotomy"
+"Sector Iridectomy"
 ]
 },
 {
@@ -421,10 +421,10 @@
 ],
 "near": [
 "Orbital cellulitis",
-"Scleral Rupture",
-"Retinal breaks & Detachment",
-"Cicatricial entropion",
-"Squamous blepharitis"
+"Papillitis",
+"Squamous blepharitis",
+"Ophthalmia Neonatorum",
+"Necrotizing scleritis"
 ],
 "type": "dx",
 "grp": "ophthalmitis",
@@ -433,11 +433,11 @@
 "chap": "orbit",
 "zone": "orbit",
 "nearEasy": [
+"Orbital cellulitis",
 "Dense Corneal Leucoma",
 "Vossius ring",
 "Laser peripheral iridotomy",
-"Sector Iridectomy",
-"Left leucocoria"
+"Sector Iridectomy"
 ]
 },
 {
@@ -459,10 +459,10 @@
 ],
 "near": [
 "Orbital cellulitis",
-"Central retinal vein occlusion",
+"Neuropathic keratopathy",
+"Squamous blepharitis",
 "Lid entropion",
-"Scleral Rupture",
-"Acute dacryocystitis"
+"Diffuse scleritis"
 ],
 "type": "dx",
 "grp": "ophthalmitis",
@@ -471,11 +471,11 @@
 "chap": "orbit",
 "zone": "orbit",
 "nearEasy": [
-"Vossius ring",
+"Orbital cellulitis",
 "Anterior lens dislocation",
-"Left leucocoria",
-"Regurgitation test",
-"Dense Corneal Leucoma"
+"Dense Corneal Leucoma",
+"Vossius ring",
+"Fluorescein angiography in CRVO"
 ]
 },
 {
@@ -498,9 +498,9 @@
 "nearEasy": [
 "Photophthalmia",
 "Angular Conjunctivitis",
+"Diffuse scleritis",
 "Senile nuclear cataract",
-"Rubeosis iridis with neovascular glaucoma",
-"Sector Iridectomy"
+"Rubeosis iridis with neovascular glaucoma"
 ]
 },
 {
@@ -548,9 +548,9 @@
 "near": [
 "Photophthalmia",
 "Giant papillary conjunctivitis",
+"Necrotizing scleritis",
 "Primary congenital glaucoma",
-"Senile nuclear cataract",
-"Tractional Retinal Detachment"
+"Senile nuclear cataract"
 ],
 "type": "dx",
 "grp": "melt",
@@ -573,9 +573,9 @@
 "near": [
 "Photophthalmia",
 "Ophthalmia Neonatorum",
+"Diffuse scleritis",
 "Rubeosis iridis with neovascular glaucoma",
-"Senile nuclear cataract",
-"Senile Ectropion"
+"Senile nuclear cataract"
 ],
 "type": "dx",
 "grp": "melt",
@@ -649,9 +649,9 @@
 "near": [
 "Photophthalmia",
 "Angular Conjunctivitis",
+"Diffuse scleritis",
 "Senile nuclear cataract",
-"Primary congenital glaucoma",
-"Central retinal vein occlusion"
+"Primary congenital glaucoma"
 ],
 "type": "dx",
 "grp": "melt",
@@ -722,11 +722,11 @@
 "img": "a024.jpg",
 "label": "Nodular Scleritis",
 "near": [
+"Scleromalacia perforans",
 "Scleral Rupture",
 "Mucopurulent conjunctivitis",
 "Rubeosis iridis with neovascular glaucoma",
-"Senile nuclear cataract",
-"Photophthalmia"
+"Senile nuclear cataract"
 ],
 "type": "dx",
 "grp": "scleritis",
@@ -735,11 +735,11 @@
 "chap": "sclera",
 "zone": "anterior",
 "nearEasy": [
+"Shield corneal ulcer",
 "Dense Corneal Leucoma",
 "Vossius ring",
 "Rubeosis iridis",
-"Anterior lens dislocation",
-"Heterochromia iridis"
+"Anterior lens dislocation"
 ]
 },
 {
@@ -761,10 +761,10 @@
 ],
 "near": [
 "Scleral Rupture",
+"Scleromalacia perforans",
 "Senile nuclear cataract",
 "Angular Conjunctivitis",
-"Primary congenital glaucoma",
-"Photophthalmia"
+"Primary congenital glaucoma"
 ],
 "type": "dx",
 "grp": "scleritis",
@@ -777,7 +777,7 @@
 "Dense Corneal Leucoma",
 "Anterior lens dislocation",
 "Heterochromia iridis",
-"Apical protrusion of Cornea"
+"Shield corneal ulcer"
 ]
 },
 {
@@ -789,7 +789,7 @@
 "Rhegmatogenous retinal detachment",
 "Left leukocoria with retinoblastoma",
 "Secondary Optic Atrophy",
-"Senile ptosis"
+"Vitreous Hemorrhage"
 ],
 "type": "dx",
 "grp": "crvo",
@@ -801,8 +801,8 @@
 "Left leucocoria",
 "Vitreous Hemorrhage",
 "Papilledema",
-"Corneal ulcer with a greyish pit",
-"Heterochromia iridis"
+"Retinal breaks & Detachment",
+"Commotio retinae"
 ]
 },
 {
@@ -814,7 +814,7 @@
 "Central retinal vein occlusion",
 "Commotio retinae",
 "Papillitis",
-"Photophthalmia"
+"Vitreous Hemorrhage"
 ],
 "type": "dx",
 "grp": "rd",
@@ -827,7 +827,7 @@
 "Fluorescein angiography in CRVO",
 "Left leucocoria",
 "Papilledema",
-"Blood Staining of Cornea"
+"Commotio retinae"
 ]
 },
 {
@@ -839,7 +839,7 @@
 "Left leukocoria with retinoblastoma",
 "Commotio retinae",
 "Post-papilloedemic optic atrophy",
-"Cicatricial entropion"
+"Vitreous Hemorrhage"
 ],
 "type": "dx",
 "grp": "rd",
@@ -852,7 +852,7 @@
 "Vitreous Hemorrhage",
 "Left leucocoria",
 "Papilledema",
-"Shield corneal ulcer"
+"Commotio retinae"
 ]
 },
 {
@@ -875,9 +875,9 @@
 "near": [
 "Left leucocoria",
 "Papilledema",
-"Anterior lens dislocation",
-"Keratic precipitates",
-"Subconjunctival petechial haemorrhage"
+"Central retinal vein occlusion",
+"Tractional Retinal Detachment",
+"Commotio retinae"
 ],
 "type": "sign",
 "grp": "vitreous",
@@ -915,7 +915,7 @@
 "Left leukocoria with retinoblastoma",
 "Commotio retinae",
 "Central retinal vein occlusion",
-"Lid entropion"
+"Vitreous Hemorrhage"
 ],
 "type": "dx",
 "grp": "disc",
@@ -927,8 +927,8 @@
 "Left leucocoria",
 "Vitreous Hemorrhage",
 "Fluorescein angiography in CRVO",
-"Heterochromia iridis",
-"Dense Corneal Leucoma"
+"Commotio retinae",
+"Retinal breaks & Detachment"
 ]
 },
 {
@@ -940,7 +940,7 @@
 "Left leukocoria with retinoblastoma",
 "Branch Retinal Vein Occlusion",
 "Commotio retinae",
-"Senile Entropion"
+"Vitreous Hemorrhage"
 ],
 "type": "dx",
 "grp": "disc",
@@ -952,8 +952,8 @@
 "Left leucocoria",
 "Fluorescein angiography in CRVO",
 "Vitreous Hemorrhage",
-"Sector Iridectomy",
-"Irido-dialysis"
+"Tractional Retinal Detachment",
+"Commotio retinae"
 ]
 },
 {
@@ -963,9 +963,9 @@
 "near": [
 "Vitreous Hemorrhage",
 "Left leucocoria",
-"Apical protrusion of Cornea",
-"Pannus with Herbert's pits",
-"Rubeosis iridis"
+"Tractional Retinal Detachment",
+"Central retinal vein occlusion",
+"Commotio retinae"
 ],
 "type": "sign",
 "grp": "disc",
@@ -978,7 +978,7 @@
 "Branch Retinal Vein Occlusion",
 "Commotio retinae",
 "Left leukocoria with retinoblastoma",
-"Endophthalmitis"
+"Vitreous Hemorrhage"
 ]
 },
 {
@@ -1141,7 +1141,7 @@
 "Commotio retinae",
 "Central retinal vein occlusion",
 "Secondary Optic Atrophy",
-"Pseudo ptosis"
+"Vitreous Hemorrhage"
 ],
 "type": "dx",
 "grp": "rd",
@@ -1154,7 +1154,7 @@
 "Vitreous Hemorrhage",
 "Left leucocoria",
 "Papilledema",
-"Rubeosis iridis"
+"Commotio retinae"
 ]
 },
 {
@@ -1241,8 +1241,8 @@
 "Trichiasis",
 "Regurgitation test",
 "Schirmer’s test",
-"Dense Corneal Leucoma",
-"Laser peripheral iridotomy"
+"Senile Entropion",
+"Senile Ectropion"
 ]
 },
 {
@@ -1267,7 +1267,7 @@
 "Trichiasis",
 "Schirmer’s test",
 "Regurgitation test",
-"Sector Iridectomy"
+"Congenital ptosis"
 ]
 },
 {
@@ -1305,7 +1305,7 @@
 "Trichiasis",
 "Schirmer’s test",
 "Regurgitation test",
-"Anterior lens dislocation"
+"Mechanical ptosis"
 ]
 },
 {
@@ -1330,7 +1330,7 @@
 "Epicanthus causing pseudo-convergent squint",
 "Schirmer’s test",
 "Regurgitation test",
-"Papilledema"
+"Congenital ptosis"
 ]
 },
 {
@@ -1368,7 +1368,7 @@
 "Epicanthus causing pseudo-convergent squint",
 "Schirmer’s test",
 "Regurgitation test",
-"Vossius ring"
+"Squamous blepharitis"
 ]
 },
 {
@@ -1406,7 +1406,7 @@
 "Regurgitation test",
 "Trichiasis",
 "Epicanthus causing pseudo-convergent squint",
-"Vitreous Hemorrhage"
+"Canaliculitis"
 ]
 },
 {
@@ -1444,7 +1444,7 @@
 "Schirmer’s test",
 "Trichiasis",
 "Epicanthus causing pseudo-convergent squint",
-"Central Corneal Nebula"
+"Canaliculitis"
 ]
 },
 {
@@ -1469,7 +1469,7 @@
 "Schirmer’s test",
 "Trichiasis",
 "Epicanthus causing pseudo-convergent squint",
-"Vossius ring"
+"Chronic Dacryocystitis"
 ]
 },
 {
@@ -1478,10 +1478,10 @@
 "label": "Schirmer’s test",
 "near": [
 "Regurgitation test",
-"Fluorescein angiography in CRVO",
-"Lid entropion",
-"Epicanthus causing pseudo-convergent squint",
-"Canaliculitis"
+"Acute dacryocystitis",
+"Canaliculitis",
+"Chalazion",
+"Lid entropion"
 ],
 "type": "inv",
 "grp": "schirmer",
@@ -1608,10 +1608,10 @@
 "label": "Diffuse scleritis",
 "near": [
 "Scleral Rupture",
+"Scleromalacia perforans",
 "Primary congenital glaucoma",
 "Photophthalmia",
-"Giant papillary conjunctivitis",
-"Senile nuclear cataract"
+"Giant papillary conjunctivitis"
 ],
 "type": "dx",
 "grp": "scleritis",
@@ -1632,11 +1632,11 @@
 "img": "a055.jpg",
 "label": "Scleromalacia perforans",
 "near": [
+"Necrotizing scleritis",
 "Giant papillary conjunctivitis",
 "Rubeosis iridis with neovascular glaucoma",
 "Senile nuclear cataract",
-"Photophthalmia",
-"Lid entropion"
+"Photophthalmia"
 ],
 "type": "dx",
 "grp": "melt",
@@ -1686,7 +1686,7 @@
 "Left leukocoria with retinoblastoma",
 "Commotio retinae",
 "Papillitis",
-"Exposure keratopathy"
+"Vitreous Hemorrhage"
 ],
 "type": "dx",
 "grp": "crvo",
@@ -1698,8 +1698,8 @@
 "Vitreous Hemorrhage",
 "Left leucocoria",
 "Papilledema",
-"Rubeosis iridis",
-"Corneal ulcer with a greyish pit"
+"Rhegmatogenous retinal detachment",
+"Commotio retinae"
 ]
 },
 {
@@ -1720,11 +1720,11 @@
 }
 ],
 "near": [
-"Schirmer’s test",
-"Regurgitation test",
-"Post-papilloedemic optic atrophy",
+"Vitreous Hemorrhage",
 "Retinal breaks & Detachment",
-"Left leukocoria with retinoblastoma"
+"Left leukocoria with retinoblastoma",
+"Commotio retinae",
+"Post-papilloedemic optic atrophy"
 ],
 "type": "inv",
 "grp": "crvo",
@@ -1774,7 +1774,7 @@
 "Commotio retinae",
 "Retinal breaks & Detachment",
 "Central retinal vein occlusion",
-"Orbital cellulitis"
+"Vitreous Hemorrhage"
 ],
 "type": "dx",
 "grp": "disc",
@@ -1786,8 +1786,8 @@
 "Vitreous Hemorrhage",
 "Left leucocoria",
 "Fluorescein angiography in CRVO",
-"Apical protrusion of Cornea",
-"Keratic precipitates"
+"Commotio retinae",
+"Rhegmatogenous retinal detachment"
 ]
 },
 {
@@ -1799,7 +1799,7 @@
 "Tractional Retinal Detachment",
 "Left leukocoria with retinoblastoma",
 "Post-papilloedemic optic atrophy",
-"Photophthalmia"
+"Vitreous Hemorrhage"
 ],
 "type": "dx",
 "grp": "commotio",
@@ -1812,7 +1812,7 @@
 "Vitreous Hemorrhage",
 "Fluorescein angiography in CRVO",
 "Papilledema",
-"Anterior lens dislocation"
+"Tractional Retinal Detachment"
 ]
 },
 {
@@ -1821,10 +1821,10 @@
 "label": "Regurgitation test",
 "near": [
 "Schirmer’s test",
-"Fluorescein angiography in CRVO",
-"Mechanical ptosis",
-"Squamous blepharitis",
-"Congenital Esotropia"
+"Acute dacryocystitis",
+"Canaliculitis",
+"Senile Entropion",
+"Squamous blepharitis"
 ],
 "type": "inv",
 "imgs": [
@@ -1850,10 +1850,10 @@
 "label": "Epicanthus causing pseudo-convergent squint",
 "near": [
 "Trichiasis",
-"Subconjunctival petechial haemorrhage",
-"Corneal ulcer with a greyish pit",
-"Vitreous Hemorrhage",
-"Left leucocoria"
+"Congenital ptosis",
+"Lid entropion",
+"Squamous blepharitis",
+"Chalazion"
 ],
 "type": "sign",
 "grp": "squint",
@@ -1891,7 +1891,7 @@
 "Trichiasis",
 "Schirmer’s test",
 "Regurgitation test",
-"Papilledema"
+"Cicatricial entropion"
 ]
 },
 {
@@ -1929,7 +1929,7 @@
 "Trichiasis",
 "Schirmer’s test",
 "Regurgitation test",
-"Symblepharon"
+"Senile Ectropion"
 ]
 },
 {
@@ -1954,7 +1954,7 @@
 "Trichiasis",
 "Regurgitation test",
 "Schirmer’s test",
-"Rubeosis iridis"
+"Chalazion"
 ]
 },
 {
@@ -1979,7 +1979,7 @@
 "Epicanthus causing pseudo-convergent squint",
 "Schirmer’s test",
 "Regurgitation test",
-"Apical protrusion of Cornea"
+"Lid entropion"
 ]
 },
 {
@@ -1988,10 +1988,10 @@
 "label": "Trichiasis",
 "near": [
 "Epicanthus causing pseudo-convergent squint",
-"Central Corneal Nebula",
-"Shield corneal ulcer",
-"Vitreous Hemorrhage",
-"Irido-dialysis"
+"Squamous blepharitis",
+"Chalazion",
+"Senile Ectropion",
+"Congenital ptosis"
 ],
 "type": "sign",
 "grp": "trichiasis",
@@ -2029,7 +2029,7 @@
 "Epicanthus causing pseudo-convergent squint",
 "Schirmer’s test",
 "Regurgitation test",
-"Heterochromia iridis"
+"Senile Ectropion"
 ]
 },
 {
@@ -2038,10 +2038,10 @@
 "label": "Orbital cellulitis",
 "near": [
 "Panophthalmitis",
-"Purulent Conjunctivitis",
+"Viral Conjunctivitis",
 "Rhegmatogenous retinal detachment",
-"Diffuse scleritis",
-"Branch Retinal Vein Occlusion"
+"Neuropathic keratopathy",
+"Mechanical ptosis"
 ],
 "type": "dx",
 "grp": "orbitcellulitis",
@@ -2050,11 +2050,11 @@
 "chap": "orbit",
 "zone": "orbit",
 "nearEasy": [
+"Panophthalmitis",
+"Pannus with Herbert's pits",
 "Blood Staining of Cornea",
-"Dense Corneal Leucoma",
 "Shield corneal ulcer",
-"Vitreous Hemorrhage",
-"Papilledema"
+"Dense Corneal Leucoma"
 ]
 },
 {
@@ -2077,9 +2077,9 @@
 "near": [
 "Vitreous Hemorrhage",
 "Papilledema",
-"Central Corneal Nebula",
-"Heterochromia iridis",
-"Shield corneal ulcer"
+"Central retinal vein occlusion",
+"Rhegmatogenous retinal detachment",
+"Commotio retinae"
 ],
 "type": "sign",
 "grp": "leuko",
@@ -2092,7 +2092,7 @@
 "Branch Retinal Vein Occlusion",
 "Commotio retinae",
 "Secondary Optic Atrophy",
-"Cicatricial entropion"
+"Vitreous Hemorrhage"
 ]
 },
 {
@@ -2104,7 +2104,7 @@
 "Branch Retinal Vein Occlusion",
 "Commotio retinae",
 "Post-papilloedemic optic atrophy",
-"Neuropathic keratopathy"
+"Vitreous Hemorrhage"
 ],
 "type": "dx",
 "imgs": [
@@ -2120,8 +2120,8 @@
 "Vitreous Hemorrhage",
 "Fluorescein angiography in CRVO",
 "Papilledema",
-"Sector Iridectomy",
-"Pannus with Herbert's pits"
+"Retinal breaks & Detachment",
+"Commotio retinae"
 ]
 },
 {
