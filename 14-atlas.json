@@ -2254,28 +2254,6 @@
   "h": "c0c181879e8ec0c1"
  },
  {
-  "id": "a088",
-  "img": "a088.jpg",
-  "label": "Granulomatous uveitis",
-  "type": "dx",
-  "fam": "uveitis",
-  "chap": "uvea",
-  "zone": "uvea",
-  "grp": "uveitis",
-  "near": [
-   "Rubeosis iridis with neovascular glaucoma",
-   "Senile nuclear cataract",
-   "Intumescent cataract with phacomorphic glaucoma"
-  ],
-  "nearEasy": [
-   "Rubeosis iridis with neovascular glaucoma",
-   "Senile nuclear cataract",
-   "Intumescent cataract with phacomorphic glaucoma"
-  ],
-  "sib": [],
-  "h": "cacd928f0d4d4d0d"
- },
- {
   "id": "a090",
   "img": "a090.jpg",
   "label": "Intumescent cataract with phacomorphic glaucoma",
@@ -2870,28 +2848,6 @@
   "h": "71730e4d4d457170"
  },
  {
-  "id": "a121",
-  "img": "a121.jpg",
-  "label": "Accommodative esotropia corrected by glasses",
-  "type": "dx",
-  "fam": "squint",
-  "chap": "squint",
-  "zone": "squint",
-  "grp": "squint",
-  "near": [
-   "Right sixth nerve palsy",
-   "Left oculomotor nerve palsy",
-   "Congenital Esotropia"
-  ],
-  "nearEasy": [
-   "Right sixth nerve palsy",
-   "Left oculomotor nerve palsy",
-   "Congenital Esotropia"
-  ],
-  "sib": [],
-  "h": "f0f0f0b2b2d2dcdc"
- },
- {
   "id": "a122",
   "img": "a122.jpg",
   "label": "Right sixth nerve palsy",
@@ -3176,28 +3132,6 @@
   ],
   "sib": [],
   "h": "f4f8d8f9f0ebeaca"
- },
- {
-  "id": "a135",
-  "img": "a135.jpg",
-  "label": "Carotid-cavernous fistula",
-  "type": "dx",
-  "fam": "orbitvasc",
-  "chap": "orbit",
-  "zone": "orbit",
-  "grp": "orbitvasc",
-  "near": [
-   "Cavernous sinus thrombosis",
-   "Orbital cellulitis",
-   "Blow-out fracture with ecchymosis"
-  ],
-  "nearEasy": [
-   "Cavernous sinus thrombosis",
-   "Orbital cellulitis",
-   "Blow-out fracture with ecchymosis"
-  ],
-  "sib": [],
-  "h": "fcfef6ae6ef2e088"
  },
  {
   "id": "a136",
@@ -3618,28 +3552,6 @@
   "h": "f0e0b0b0e9ccccc4"
  },
  {
-  "id": "a158",
-  "img": "a158.jpg",
-  "label": "Hutchinson's pupil",
-  "type": "dx",
-  "fam": "pupil",
-  "chap": "optic",
-  "zone": "optic",
-  "grp": "pupil",
-  "near": [
-   "Argyll Robertson pupil",
-   "Horner's syndrome",
-   "Funnel-shaped pupil"
-  ],
-  "nearEasy": [
-   "Argyll Robertson pupil",
-   "Horner's syndrome",
-   "Funnel-shaped pupil"
-  ],
-  "sib": [],
-  "h": "e2a4e2f17363ea86"
- },
- {
   "id": "a159",
   "img": "a159.jpg",
   "label": "Central scotoma on perimetry",
@@ -3750,28 +3662,6 @@
   "h": "cc8aabddddebb6cc"
  },
  {
-  "id": "a164",
-  "img": "a164.jpg",
-  "label": "Soft & rigid contact lens",
-  "type": "obj",
-  "fam": "device",
-  "chap": "cornea",
-  "zone": "cornea",
-  "grp": "device",
-  "near": [
-   "Intracorneal rings",
-   "Phakic intraocular lens",
-   "Bandage contact lens"
-  ],
-  "nearEasy": [
-   "Intracorneal rings",
-   "Phakic intraocular lens",
-   "Bandage contact lens"
-  ],
-  "sib": [],
-  "h": "88c8e0a080808001"
- },
- {
   "id": "a165",
   "img": "a165.jpg",
   "label": "Peripheral iridectomy",
@@ -3796,7 +3686,7 @@
  {
   "id": "a166",
   "img": "a166.jpg",
-  "label": "Reticulated nebula",
+  "label": "Descemetocele",
   "type": "sign",
   "fam": "scar",
   "chap": "cornea",
@@ -3804,13 +3694,13 @@
   "grp": "scar",
   "near": [
    "Dense corneal leucoma",
-   "Band-shaped keratopathy",
-   "Corneal laceration"
+   "Corneal laceration",
+   "Central Corneal Nebula"
   ],
   "nearEasy": [
    "Dense corneal leucoma",
-   "Band-shaped keratopathy",
-   "Corneal laceration"
+   "Corneal laceration",
+   "Central Corneal Nebula"
   ],
   "sib": [],
   "h": "8e3b5b3379693b9e"
@@ -3924,28 +3814,6 @@
   ],
   "sib": [],
   "h": "91f8f8f8f9f97838"
- },
- {
-  "id": "a173",
-  "img": "a173.jpg",
-  "label": "Trachomatous corneal pannus",
-  "type": "sign",
-  "fam": "pannus",
-  "chap": "cornea",
-  "zone": "cornea",
-  "grp": "pannus",
-  "near": [
-   "Pannus with Herbert's pits",
-   "Band-shaped keratopathy",
-   "Conjunctival xerosis"
-  ],
-  "nearEasy": [
-   "Pannus with Herbert's pits",
-   "Band-shaped keratopathy",
-   "Conjunctival xerosis"
-  ],
-  "sib": [],
-  "h": "ca8e8a0e4d0d8ab6"
  },
  {
   "id": "a174",
