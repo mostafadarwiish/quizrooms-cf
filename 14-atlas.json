@@ -18,9 +18,8 @@
 ],
 "near": [
 "Senile Ectropion",
-"Squamous blepharitis",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum"
+"Trichiasis",
+"Neuropathic keratopathy"
 ],
 "type": "dx"
 },
@@ -43,8 +42,7 @@
 "near": [
 "Angular Conjunctivitis",
 "Viral Conjunctivitis",
-"Giant papillary conjunctivitis",
-"Lid entropion"
+"Neuropathic keratopathy"
 ],
 "type": "dx"
 },
@@ -68,8 +66,7 @@
 "near": [
 "Viral Conjunctivitis",
 "Angular Conjunctivitis",
-"Giant papillary conjunctivitis",
-"Lid entropion"
+"Neuropathic keratopathy"
 ],
 "type": "dx"
 },
@@ -153,10 +150,10 @@
 }
 ],
 "near": [
+"Pannus with Herbert's pits",
 "Viral Conjunctivitis",
 "Mucopurulent conjunctivitis",
-"Angular Conjunctivitis",
-"Lid entropion"
+"Angular Conjunctivitis"
 ],
 "type": "dx"
 },
@@ -203,9 +200,9 @@
 "label": "Rubeosis iridis with neovascular glaucoma",
 "near": [
 "Primary congenital glaucoma",
-"Sympathetic Ophthalmitis",
-"Lid entropion",
-"Purulent Conjunctivitis"
+"Keratic precipitates",
+"Heterochromia iridis",
+"Sympathetic Ophthalmitis"
 ],
 "type": "dx"
 },
@@ -251,10 +248,9 @@
 }
 ],
 "near": [
+"Shield corneal ulcer",
 "Sympathetic Ophthalmitis",
-"Orbital cellulitis",
-"Lid entropion",
-"Purulent Conjunctivitis"
+"Orbital cellulitis"
 ],
 "type": "dx"
 },
@@ -276,10 +272,9 @@
 }
 ],
 "near": [
+"Shield corneal ulcer",
 "Sympathetic Ophthalmitis",
-"Lid entropion",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum"
+"Neuropathic keratopathy"
 ],
 "type": "dx"
 },
@@ -326,9 +321,8 @@
 ],
 "near": [
 "Keratomalacia",
-"Lid entropion",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum"
+"Shield corneal ulcer",
+"Corneal ulcer with a greyish pit"
 ],
 "type": "dx"
 },
@@ -338,9 +332,8 @@
 "label": "Exposure keratopathy",
 "near": [
 "Keratomalacia",
-"Lid entropion",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum"
+"Trichiasis",
+"Symblepharon"
 ],
 "type": "dx"
 },
@@ -365,7 +358,7 @@
 "Exposure keratopathy",
 "Neuropathic keratopathy",
 "Keratomalacia",
-"Lid entropion"
+"Pannus with Herbert's pits"
 ],
 "type": "dx"
 },
@@ -389,8 +382,8 @@
 "near": [
 "Neuropathic keratopathy",
 "Exposure keratopathy",
-"Lid entropion",
-"Purulent Conjunctivitis"
+"Dense Corneal Leucoma",
+"Corneal ulcer with a greyish pit"
 ],
 "type": "dx"
 },
@@ -425,8 +418,7 @@
 "near": [
 "Necrotizing scleritis",
 "Scleromalacia perforans",
-"Sympathetic Ophthalmitis",
-"Lid entropion"
+"Sympathetic Ophthalmitis"
 ],
 "type": "dx"
 },
@@ -450,8 +442,7 @@
 "near": [
 "Nodular Scleritis",
 "Diffuse scleritis",
-"Orbital cellulitis",
-"Lid entropion"
+"Orbital cellulitis"
 ],
 "type": "dx"
 },
@@ -461,9 +452,9 @@
 "label": "Branch Retinal Vein Occlusion",
 "near": [
 "Central retinal vein occlusion",
+"Fluorescein angiography in CRVO",
 "Retinal breaks & Detachment",
-"Tractional Retinal Detachment",
-"Lid entropion"
+"Tractional Retinal Detachment"
 ],
 "type": "dx"
 },
@@ -473,9 +464,8 @@
 "label": "Rhegmatogenous retinal detachment",
 "near": [
 "Tractional Retinal Detachment",
-"Commotio retinae",
-"Lid entropion",
-"Purulent Conjunctivitis"
+"Vitreous Hemorrhage",
+"Commotio retinae"
 ],
 "type": "dx"
 },
@@ -486,8 +476,8 @@
 "near": [
 "Rhegmatogenous retinal detachment",
 "Retinal breaks & Detachment",
-"Central retinal vein occlusion",
-"Lid entropion"
+"Vitreous Hemorrhage",
+"Central retinal vein occlusion"
 ],
 "type": "dx"
 },
@@ -536,8 +526,7 @@
 "near": [
 "Secondary Optic Atrophy",
 "Post-papilloedemic optic atrophy",
-"Central retinal vein occlusion",
-"Lid entropion"
+"Central retinal vein occlusion"
 ],
 "type": "dx"
 },
@@ -546,10 +535,9 @@
 "img": "a031.jpg",
 "label": "Secondary Optic Atrophy",
 "near": [
+"Papilledema",
 "Papillitis",
-"Primary congenital glaucoma",
-"Lid entropion",
-"Purulent Conjunctivitis"
+"Primary congenital glaucoma"
 ],
 "type": "dx"
 },
@@ -582,10 +570,9 @@
 "img": "a034.jpg",
 "label": "Corneal Rupture",
 "near": [
-"Lid entropion",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum",
-"Viral Conjunctivitis"
+"Shield corneal ulcer",
+"Apical protrusion of Cornea",
+"Neuropathic keratopathy"
 ],
 "type": "dx"
 },
@@ -594,10 +581,9 @@
 "img": "a035.jpg",
 "label": "Scleral Rupture",
 "near": [
-"Lid entropion",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum",
-"Viral Conjunctivitis"
+"Subconjunctival petechial haemorrhage",
+"Irido-dialysis",
+"Neuropathic keratopathy"
 ],
 "type": "dx"
 },
@@ -657,9 +643,8 @@
 "label": "Retinal breaks & Detachment",
 "near": [
 "Tractional Retinal Detachment",
-"Commotio retinae",
-"Lid entropion",
-"Purulent Conjunctivitis"
+"Vitreous Hemorrhage",
+"Commotio retinae"
 ],
 "type": "dx"
 },
@@ -668,10 +653,9 @@
 "img": "a039.jpg",
 "label": "Corneal Laceration",
 "near": [
-"Lid entropion",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum",
-"Viral Conjunctivitis"
+"Shield corneal ulcer",
+"Symblepharon",
+"Neuropathic keratopathy"
 ],
 "type": "dx"
 },
@@ -707,8 +691,8 @@
 "near": [
 "Endophthalmitis",
 "Panophthalmitis",
-"Nodular Scleritis",
-"Lid entropion"
+"Keratic precipitates",
+"Nodular Scleritis"
 ],
 "type": "dx"
 },
@@ -730,10 +714,10 @@
 }
 ],
 "near": [
+"Epicanthus causing pseudo-convergent squint",
 "Congenital ptosis",
 "Pseudo ptosis",
-"Mechanical ptosis",
-"Lid entropion"
+"Mechanical ptosis"
 ],
 "type": "dx"
 },
@@ -744,8 +728,7 @@
 "near": [
 "Cicatricial entropion",
 "Senile Ectropion",
-"Lid entropion",
-"Purulent Conjunctivitis"
+"Trichiasis"
 ],
 "type": "dx"
 },
@@ -781,8 +764,8 @@
 "near": [
 "Chalazion",
 "Angular Conjunctivitis",
-"Lid entropion",
-"Purulent Conjunctivitis"
+"Trichiasis",
+"Lid entropion"
 ],
 "type": "dx"
 },
@@ -831,8 +814,8 @@
 "near": [
 "Acute dacryocystitis",
 "Canaliculitis",
-"Chalazion",
-"Lid entropion"
+"Regurgitation test",
+"Chalazion"
 ],
 "type": "dx"
 },
@@ -868,8 +851,8 @@
 "near": [
 "Chronic Dacryocystitis",
 "Acute dacryocystitis",
-"Chalazion",
-"Lid entropion"
+"Regurgitation test",
+"Chalazion"
 ],
 "type": "dx"
 },
@@ -905,8 +888,7 @@
 "near": [
 "Viral Conjunctivitis",
 "Angular Conjunctivitis",
-"Giant papillary conjunctivitis",
-"Lid entropion"
+"Neuropathic keratopathy"
 ],
 "type": "dx"
 },
@@ -954,8 +936,7 @@
 "near": [
 "Necrotizing scleritis",
 "Scleromalacia perforans",
-"Orbital cellulitis",
-"Lid entropion"
+"Orbital cellulitis"
 ],
 "type": "dx"
 },
@@ -966,8 +947,7 @@
 "near": [
 "Nodular Scleritis",
 "Diffuse scleritis",
-"Lid entropion",
-"Purulent Conjunctivitis"
+"Corneal ulcer with a greyish pit"
 ],
 "type": "dx"
 },
@@ -977,9 +957,9 @@
 "label": "Senile nuclear cataract",
 "near": [
 "Senile hypermature cataract",
-"Lid entropion",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum"
+"Anterior lens dislocation",
+"Apical protrusion of Cornea",
+"Vossius ring"
 ],
 "type": "dx"
 },
@@ -989,9 +969,9 @@
 "label": "Senile hypermature cataract",
 "near": [
 "Senile nuclear cataract",
-"Left leukocoria with retinoblastoma",
-"Lid entropion",
-"Purulent Conjunctivitis"
+"Anterior lens dislocation",
+"Left leucocoria",
+"Left leukocoria with retinoblastoma"
 ],
 "type": "dx"
 },
@@ -1001,9 +981,9 @@
 "label": "Central retinal vein occlusion",
 "near": [
 "Branch Retinal Vein Occlusion",
-"Lid entropion",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum"
+"Fluorescein angiography in CRVO",
+"Papilledema",
+"Vitreous Hemorrhage"
 ],
 "type": "dx"
 },
@@ -1049,10 +1029,9 @@
 "img": "a061.jpg",
 "label": "Post-papilloedemic optic atrophy",
 "near": [
+"Papilledema",
 "Papillitis",
-"Primary congenital glaucoma",
-"Lid entropion",
-"Purulent Conjunctivitis"
+"Primary congenital glaucoma"
 ],
 "type": "dx"
 },
@@ -1061,10 +1040,9 @@
 "img": "a062.jpg",
 "label": "Horner's syndrome",
 "near": [
+"Neuropathic keratopathy",
 "Congenital Esotropia",
-"Lid entropion",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum"
+"Rhegmatogenous retinal detachment"
 ],
 "type": "dx"
 },
@@ -1074,9 +1052,9 @@
 "label": "Commotio retinae",
 "near": [
 "Retinal breaks & Detachment",
+"Vitreous Hemorrhage",
 "Tractional Retinal Detachment",
-"Rhegmatogenous retinal detachment",
-"Lid entropion"
+"Rhegmatogenous retinal detachment"
 ],
 "type": "dx"
 },
@@ -1111,8 +1089,7 @@
 "near": [
 "Senile ptosis",
 "Mechanical ptosis",
-"Pseudo ptosis",
-"Lid entropion"
+"Pseudo ptosis"
 ],
 "type": "dx"
 },
@@ -1136,8 +1113,7 @@
 "near": [
 "Congenital ptosis",
 "Mechanical ptosis",
-"Pseudo ptosis",
-"Lid entropion"
+"Pseudo ptosis"
 ],
 "type": "dx"
 },
@@ -1160,8 +1136,7 @@
 "near": [
 "Congenital ptosis",
 "Senile ptosis",
-"Mechanical ptosis",
-"Lid entropion"
+"Mechanical ptosis"
 ],
 "type": "dx"
 },
@@ -1182,10 +1157,9 @@
 "img": "a071.jpg",
 "label": "Cicatricial entropion",
 "near": [
+"Trichiasis",
 "Senile Entropion",
-"Lid entropion",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum"
+"Symblepharon"
 ],
 "type": "dx"
 },
@@ -1196,8 +1170,7 @@
 "near": [
 "Endophthalmitis",
 "Acute dacryocystitis",
-"Mechanical ptosis",
-"Lid entropion"
+"Mechanical ptosis"
 ],
 "type": "dx"
 },
@@ -1219,10 +1192,9 @@
 }
 ],
 "near": [
+"Shield corneal ulcer",
 "Sympathetic Ophthalmitis",
-"Lid entropion",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum"
+"Neuropathic keratopathy"
 ],
 "type": "dx"
 },
@@ -1256,10 +1228,9 @@
 "img": "a075.jpg",
 "label": "Left leukocoria with retinoblastoma",
 "near": [
+"Vitreous Hemorrhage",
 "Senile hypermature cataract",
-"Retinal breaks & Detachment",
-"Lid entropion",
-"Purulent Conjunctivitis"
+"Retinal breaks & Detachment"
 ],
 "type": "dx"
 },
@@ -1282,9 +1253,9 @@
 ],
 "near": [
 "Rubeosis iridis with neovascular glaucoma",
-"Lid entropion",
-"Purulent Conjunctivitis",
-"Ophthalmia Neonatorum"
+"Apical protrusion of Cornea",
+"Anterior lens dislocation",
+"Laser peripheral iridotomy"
 ],
 "type": "dx"
 }
