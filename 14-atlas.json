@@ -2192,5 +2192,1521 @@
   ],
   "sib": [],
   "h": "2d0c0e4c4c460713"
+ },
+ {
+  "id": "a081",
+  "img": "a081.jpg",
+  "label": "Conjunctival Xerosis",
+  "type": "dx",
+  "fam": "xerosis",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "xerosis",
+  "near": [
+   "Viral Conjunctivitis",
+   "Conjunctival laceration",
+   "Acute allergic Conjunctivitis",
+   "Bitot's spots"
+  ],
+  "nearEasy": [
+   "Viral Conjunctivitis",
+   "Conjunctival laceration",
+   "Acute allergic Conjunctivitis",
+   "Bitot's spots"
+  ],
+  "sib": [],
+  "h": "3c78d89818181b5c"
+ },
+ {
+  "id": "a082",
+  "img": "a082.jpg",
+  "label": "Membranous Conjunctivitis",
+  "type": "dx",
+  "fam": "conj",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "conj",
+  "near": [
+   "Conjunctival follicles",
+   "Acute allergic Conjunctivitis",
+   "Ophthalmia Neonatorum",
+   "Inclusion Conjunctivitis"
+  ],
+  "nearEasy": [
+   "Conjunctival follicles",
+   "Acute allergic Conjunctivitis",
+   "Ophthalmia Neonatorum",
+   "Inclusion Conjunctivitis"
+  ],
+  "sib": [],
+  "h": "3b7b69ddde6c7353"
+ },
+ {
+  "id": "a083",
+  "img": "a083.jpg",
+  "label": "Acute allergic Conjunctivitis",
+  "type": "dx",
+  "fam": "conj",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "conj",
+  "near": [
+   "Conjunctival laceration",
+   "Angular Conjunctivitis",
+   "Bitot's spots",
+   "Conjunctival follicles"
+  ],
+  "nearEasy": [
+   "Conjunctival laceration",
+   "Angular Conjunctivitis",
+   "Bitot's spots",
+   "Conjunctival follicles"
+  ],
+  "sib": [],
+  "h": "236944f0b43e71db"
+ },
+ {
+  "id": "a084",
+  "img": "a084.jpg",
+  "label": "Inclusion Conjunctivitis",
+  "type": "dx",
+  "fam": "conj",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "conj",
+  "near": [
+   "Acute allergic Conjunctivitis",
+   "Conjunctival follicles",
+   "Bitot's spots",
+   "Subconjunctival petechial haemorrhage"
+  ],
+  "nearEasy": [
+   "Acute allergic Conjunctivitis",
+   "Conjunctival follicles",
+   "Bitot's spots",
+   "Subconjunctival petechial haemorrhage"
+  ],
+  "sib": [],
+  "h": "1f1f1f3f1b370f0f"
+ },
+ {
+  "id": "a085",
+  "img": "a085.jpg",
+  "label": "Conjunctival phlycten",
+  "type": "sign",
+  "fam": "phlycten",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "phlycten",
+  "near": [
+   "Membranous Conjunctivitis",
+   "Symblepharon",
+   "Conjunctival Xerosis",
+   "Rose bengal staining of conjunctiva"
+  ],
+  "nearEasy": [
+   "Membranous Conjunctivitis",
+   "Symblepharon",
+   "Conjunctival Xerosis",
+   "Rose bengal staining of conjunctiva"
+  ],
+  "sib": [],
+  "h": "8e0e0c1c1c1c0e0e"
+ },
+ {
+  "id": "a086",
+  "img": "a086.jpg",
+  "label": "Corneal phlycten",
+  "type": "sign",
+  "fam": "phlycten",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "phlycten",
+  "near": [
+   "Corneal foreign body",
+   "Corneal Laceration",
+   "Iris prolapse",
+   "Fluorescein staining of cornea"
+  ],
+  "nearEasy": [
+   "Corneal foreign body",
+   "Corneal Laceration",
+   "Iris prolapse",
+   "Fluorescein staining of cornea"
+  ],
+  "sib": [],
+  "h": "3f3e7e7861713f3e"
+ },
+ {
+  "id": "a087",
+  "img": "a087.jpg",
+  "label": "Post-traumatic iris prolapse",
+  "type": "sign",
+  "fam": "iristrauma",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "iristrauma",
+  "near": [
+   "Coronary cataract",
+   "Traumatic rosette-shaped cataract",
+   "Iris sphincter tears",
+   "Traumatic hyphema"
+  ],
+  "nearEasy": [
+   "Coronary cataract",
+   "Traumatic rosette-shaped cataract",
+   "Iris sphincter tears",
+   "Traumatic hyphema"
+  ],
+  "sib": [],
+  "h": "67010707060687c7"
+ },
+ {
+  "id": "a088",
+  "img": "a088.jpg",
+  "label": "Granulomatous uveitis",
+  "type": "dx",
+  "fam": "uveitis",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "uveitis",
+  "near": [
+   "Anterior lens dislocation",
+   "Senile nuclear cataract",
+   "Siderotic cataract",
+   "Vossius ring"
+  ],
+  "nearEasy": [
+   "Anterior lens dislocation",
+   "Senile nuclear cataract",
+   "Siderotic cataract",
+   "Vossius ring"
+  ],
+  "sib": [],
+  "h": "357175f1b2b27549"
+ },
+ {
+  "id": "a089",
+  "img": "a089.jpg",
+  "label": "Conjunctival follicles",
+  "type": "sign",
+  "fam": "follicles",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "follicles",
+  "near": [
+   "Membranous Conjunctivitis",
+   "Conjunctival Xerosis",
+   "Bitot's spots",
+   "Subconjunctival petechial haemorrhage"
+  ],
+  "nearEasy": [
+   "Membranous Conjunctivitis",
+   "Conjunctival Xerosis",
+   "Bitot's spots",
+   "Subconjunctival petechial haemorrhage"
+  ],
+  "sib": [],
+  "h": "0785050d0d0b0b0b"
+ },
+ {
+  "id": "a090",
+  "img": "a090.jpg",
+  "label": "Intumescent cataract with phacomorphic glaucoma",
+  "type": "dx",
+  "fam": "cataract",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "cataract",
+  "near": [
+   "Senile nuclear cataract",
+   "Traumatic rosette-shaped cataract",
+   "Siderotic cataract"
+  ],
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Traumatic rosette-shaped cataract",
+   "Siderotic cataract"
+  ],
+  "sib": [],
+  "h": "32089496968c4101"
+ },
+ {
+  "id": "a091",
+  "img": "a091.jpg",
+  "label": "Peripheral Iridectomy",
+  "type": "proc",
+  "fam": "p-surg",
+  "chap": "proc",
+  "zone": "proc",
+  "grp": "p-surg",
+  "near": [
+   "Laser peripheral iridotomy",
+   "Sector Iridectomy",
+   "Trabeculectomy"
+  ],
+  "nearEasy": [
+   "Laser peripheral iridotomy",
+   "Sector Iridectomy",
+   "Trabeculectomy"
+  ],
+  "sib": [],
+  "h": "0e33336969793317"
+ },
+ {
+  "id": "a092",
+  "img": "a092.jpg",
+  "label": "Funnel-shaped pupil",
+  "type": "sign",
+  "fam": "synechiae",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "synechiae",
+  "near": [
+   "Sunflower cataract",
+   "Irido-dialysis",
+   "Senile nuclear cataract",
+   "Lamellar cataract"
+  ],
+  "nearEasy": [
+   "Sunflower cataract",
+   "Irido-dialysis",
+   "Senile nuclear cataract",
+   "Lamellar cataract"
+  ],
+  "sib": [],
+  "h": "4e9f362e66361f8f"
+ },
+ {
+  "id": "a094",
+  "img": "a094.jpg",
+  "label": "Iris prolapse",
+  "type": "sign",
+  "fam": "iristrauma",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "iristrauma",
+  "near": [
+   "Corneal Laceration",
+   "Anterior Staphyloma",
+   "Kayser-Fleischer ring",
+   "Central corneal leucoma with vascularization"
+  ],
+  "nearEasy": [
+   "Corneal Laceration",
+   "Anterior Staphyloma",
+   "Kayser-Fleischer ring",
+   "Central corneal leucoma with vascularization"
+  ],
+  "sib": [],
+  "h": "33d8d8dcbc58595b"
+ },
+ {
+  "id": "a095",
+  "img": "a095.jpg",
+  "label": "Leucoma adherens",
+  "type": "sign",
+  "fam": "scar",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "scar",
+  "near": [
+   "Kayser-Fleischer ring",
+   "Shield corneal ulcer",
+   "Apical protrusion of Cornea",
+   "Anterior Staphyloma"
+  ],
+  "nearEasy": [
+   "Kayser-Fleischer ring",
+   "Shield corneal ulcer",
+   "Apical protrusion of Cornea",
+   "Anterior Staphyloma"
+  ],
+  "sib": [],
+  "h": "932d2c7d3c3c1e24"
+ },
+ {
+  "id": "a096",
+  "img": "a096.jpg",
+  "label": "Anterior Staphyloma",
+  "type": "sign",
+  "fam": "ectasia",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "ectasia",
+  "near": [
+   "Iris prolapse",
+   "Kayser-Fleischer ring",
+   "Neuropathic keratopathy",
+   "Fluorescein staining of cornea"
+  ],
+  "nearEasy": [
+   "Iris prolapse",
+   "Kayser-Fleischer ring",
+   "Neuropathic keratopathy",
+   "Fluorescein staining of cornea"
+  ],
+  "sib": [],
+  "h": "1e332b0f0f2d1b0e"
+ },
+ {
+  "id": "a097",
+  "img": "a097.jpg",
+  "label": "Bitot's spots",
+  "type": "sign",
+  "fam": "xerosis",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "xerosis",
+  "near": [
+   "Membranous Conjunctivitis",
+   "Conjunctival laceration",
+   "Subconjunctival petechial haemorrhage",
+   "Symblepharon"
+  ],
+  "nearEasy": [
+   "Membranous Conjunctivitis",
+   "Conjunctival laceration",
+   "Subconjunctival petechial haemorrhage",
+   "Symblepharon"
+  ],
+  "sib": [],
+  "h": "040c0f0b4f060601"
+ },
+ {
+  "id": "a098",
+  "img": "a098.jpg",
+  "label": "Central corneal leucoma with vascularization",
+  "type": "sign",
+  "fam": "scar",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "scar",
+  "near": [
+   "Kayser-Fleischer ring",
+   "Dense Corneal Leucoma",
+   "Pannus with Herbert's pits",
+   "Shield corneal ulcer"
+  ],
+  "nearEasy": [
+   "Kayser-Fleischer ring",
+   "Dense Corneal Leucoma",
+   "Pannus with Herbert's pits",
+   "Shield corneal ulcer"
+  ],
+  "sib": [],
+  "h": "f92ccc8e8ecc7973"
+ },
+ {
+  "id": "a099",
+  "img": "a099.jpg",
+  "label": "Mutton's sign",
+  "type": "sign",
+  "fam": "ectasia",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "ectasia",
+  "near": [
+   "Corneal foreign body",
+   "Fluorescein staining of cornea",
+   "Apical protrusion of Cornea",
+   "Exposure keratopathy"
+  ],
+  "nearEasy": [
+   "Corneal foreign body",
+   "Fluorescein staining of cornea",
+   "Apical protrusion of Cornea",
+   "Exposure keratopathy"
+  ],
+  "sib": [],
+  "h": "1c3e1e3d6569330f"
+ },
+ {
+  "id": "a100",
+  "img": "a100.jpg",
+  "label": "Central retinal artery occlusion",
+  "type": "dx",
+  "fam": "crao",
+  "chap": "retina",
+  "zone": "retina",
+  "grp": "crao",
+  "near": [
+   "Vitreous Hemorrhage",
+   "Exudative retinal detachment",
+   "Branch Retinal Vein Occlusion",
+   "Left leucocoria"
+  ],
+  "nearEasy": [
+   "Vitreous Hemorrhage",
+   "Exudative retinal detachment",
+   "Branch Retinal Vein Occlusion",
+   "Left leucocoria"
+  ],
+  "sib": [],
+  "h": "2f1f7f6f731f5f1f"
+ },
+ {
+  "id": "a101",
+  "img": "a101.jpg",
+  "label": "Branch retinal artery occlusion",
+  "type": "dx",
+  "fam": "crao",
+  "chap": "retina",
+  "zone": "retina",
+  "grp": "crao",
+  "near": [
+   "Commotio retinae",
+   "Fluorescein angiography in CRVO",
+   "Retinal breaks & Detachment",
+   "Left leukocoria with retinoblastoma"
+  ],
+  "nearEasy": [
+   "Commotio retinae",
+   "Fluorescein angiography in CRVO",
+   "Retinal breaks & Detachment",
+   "Left leukocoria with retinoblastoma"
+  ],
+  "sib": [],
+  "h": "2d5d4d4fc3c34326"
+ },
+ {
+  "id": "a103",
+  "img": "a103.jpg",
+  "label": "Exudative retinal detachment",
+  "type": "dx",
+  "fam": "rd",
+  "chap": "retina",
+  "zone": "retina",
+  "grp": "rd",
+  "near": [
+   "Branch retinal artery occlusion",
+   "Fluorescein angiography in CRVO",
+   "Tractional Retinal Detachment",
+   "Commotio retinae"
+  ],
+  "nearEasy": [
+   "Branch retinal artery occlusion",
+   "Fluorescein angiography in CRVO",
+   "Tractional Retinal Detachment",
+   "Commotio retinae"
+  ],
+  "sib": [],
+  "h": "162f1f1313432312"
+ },
+ {
+  "id": "a104",
+  "img": "a104.jpg",
+  "label": "Ischaemic optic neuropathy",
+  "type": "dx",
+  "fam": "disc",
+  "chap": "optic",
+  "zone": "optic",
+  "grp": "disc",
+  "near": [
+   "Secondary Optic Atrophy",
+   "Optic nerve avulsion",
+   "Papillitis"
+  ],
+  "nearEasy": [
+   "Secondary Optic Atrophy",
+   "Optic nerve avulsion",
+   "Papillitis"
+  ],
+  "sib": [],
+  "h": "360e0e1e0e1a069e"
+ },
+ {
+  "id": "a105",
+  "img": "a105.jpg",
+  "label": "Lid ecchymosis",
+  "type": "sign",
+  "fam": "lidtruama",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "lidtruama",
+  "near": [
+   "Pseudo ptosis",
+   "Lid laceration",
+   "Trichiasis",
+   "Senile Ectropion"
+  ],
+  "nearEasy": [
+   "Pseudo ptosis",
+   "Lid laceration",
+   "Trichiasis",
+   "Senile Ectropion"
+  ],
+  "sib": [],
+  "h": "1660d0d2c6617163"
+ },
+ {
+  "id": "a106",
+  "img": "a106.jpg",
+  "label": "Lid laceration",
+  "type": "sign",
+  "fam": "lidtruama",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "lidtruama",
+  "near": [
+   "Left lagophthalmos",
+   "Cicatricial Ectropion",
+   "Distichiasis",
+   "Dermatochalasis"
+  ],
+  "nearEasy": [
+   "Left lagophthalmos",
+   "Cicatricial Ectropion",
+   "Distichiasis",
+   "Dermatochalasis"
+  ],
+  "sib": [],
+  "h": "076361e5c5636377"
+ },
+ {
+  "id": "a107",
+  "img": "a107.jpg",
+  "label": "Conjunctival laceration",
+  "type": "sign",
+  "fam": "conjtruama",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "conjtruama",
+  "near": [
+   "Angular Conjunctivitis",
+   "Subconjunctival petechial haemorrhage",
+   "Conjunctival follicles",
+   "Symblepharon"
+  ],
+  "nearEasy": [
+   "Angular Conjunctivitis",
+   "Subconjunctival petechial haemorrhage",
+   "Conjunctival follicles",
+   "Symblepharon"
+  ],
+  "sib": [],
+  "h": "97170d8b0b0f05b3"
+ },
+ {
+  "id": "a108",
+  "img": "a108.jpg",
+  "label": "Blow-out fracture with ecchymosis",
+  "type": "dx",
+  "fam": "orbittrauma",
+  "chap": "orbit",
+  "zone": "orbit",
+  "grp": "orbittrauma",
+  "near": [
+   "Carotid-cavernous fistula",
+   "Inactive thyroid eye disease",
+   "Active thyroid eye disease",
+   "Panophthalmitis"
+  ],
+  "nearEasy": [
+   "Carotid-cavernous fistula",
+   "Inactive thyroid eye disease",
+   "Active thyroid eye disease",
+   "Panophthalmitis"
+  ],
+  "sib": [],
+  "h": "0f0f4fcd0e2f1b3a"
+ },
+ {
+  "id": "a109",
+  "img": "a109.jpg",
+  "label": "Corneal foreign body",
+  "type": "sign",
+  "fam": "fb",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "fb",
+  "near": [
+   "Photophthalmia",
+   "Shield corneal ulcer",
+   "Mutton's sign",
+   "Keratic precipitates"
+  ],
+  "nearEasy": [
+   "Photophthalmia",
+   "Shield corneal ulcer",
+   "Mutton's sign",
+   "Keratic precipitates"
+  ],
+  "sib": [],
+  "h": "3b73ce96969ed479"
+ },
+ {
+  "id": "a110",
+  "img": "a110.jpg",
+  "label": "Traumatic hyphema",
+  "type": "sign",
+  "fam": "hyphema",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "hyphema",
+  "near": [
+   "Vossius ring",
+   "Traumatic rosette-shaped cataract",
+   "Coronary cataract",
+   "Sunflower cataract"
+  ],
+  "nearEasy": [
+   "Vossius ring",
+   "Traumatic rosette-shaped cataract",
+   "Coronary cataract",
+   "Sunflower cataract"
+  ],
+  "sib": [],
+  "h": "392d7d5d7d693111"
+ },
+ {
+  "id": "a111",
+  "img": "a111.jpg",
+  "label": "Iris sphincter tears",
+  "type": "sign",
+  "fam": "iristrauma",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "iristrauma",
+  "near": [
+   "Siderotic cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Rubeosis iridis",
+   "Vossius ring"
+  ],
+  "nearEasy": [
+   "Siderotic cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Rubeosis iridis",
+   "Vossius ring"
+  ],
+  "sib": [],
+  "h": "d934766afc6866f4"
+ },
+ {
+  "id": "a112",
+  "img": "a112.jpg",
+  "label": "Traumatic rosette-shaped cataract",
+  "type": "sign",
+  "fam": "cataract",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "cataract",
+  "near": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Siderotic cataract"
+  ],
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Siderotic cataract"
+  ],
+  "sib": [],
+  "h": "61d0b84c68b0f172"
+ },
+ {
+  "id": "a113",
+  "img": "a113.jpg",
+  "label": "Subhyaloid hemorrhage",
+  "type": "sign",
+  "fam": "vitreous",
+  "chap": "retina",
+  "zone": "retina",
+  "grp": "vitreous",
+  "near": [
+   "Central retinal vein occlusion",
+   "Left leucocoria",
+   "Commotio retinae",
+   "Tractional Retinal Detachment"
+  ],
+  "nearEasy": [
+   "Central retinal vein occlusion",
+   "Left leucocoria",
+   "Commotio retinae",
+   "Tractional Retinal Detachment"
+  ],
+  "sib": [],
+  "h": "839b5131e3c14543"
+ },
+ {
+  "id": "a114",
+  "img": "a114.jpg",
+  "label": "Optic nerve avulsion",
+  "type": "sign",
+  "fam": "disc",
+  "chap": "optic",
+  "zone": "optic",
+  "grp": "disc",
+  "near": [
+   "Papilledema",
+   "Papillitis",
+   "Secondary Optic Atrophy"
+  ],
+  "nearEasy": [
+   "Papilledema",
+   "Papillitis",
+   "Secondary Optic Atrophy"
+  ],
+  "sib": [],
+  "h": "1f3339393d752323"
+ },
+ {
+  "id": "a115",
+  "img": "a115.jpg",
+  "label": "Scleral laceration",
+  "type": "sign",
+  "fam": "rupture",
+  "chap": "sclera",
+  "zone": "sclera",
+  "grp": "rupture",
+  "near": [
+   "Diffuse scleritis",
+   "Scleral Rupture",
+   "Scleromalacia perforans"
+  ],
+  "nearEasy": [
+   "Diffuse scleritis",
+   "Scleral Rupture",
+   "Scleromalacia perforans"
+  ],
+  "sib": [],
+  "h": "79e3c7c7c7cdcd33"
+ },
+ {
+  "id": "a116",
+  "img": "a116.jpg",
+  "label": "Siderotic cataract",
+  "type": "dx",
+  "fam": "cataract",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "cataract",
+  "near": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "sib": [],
+  "h": "c8cc8c948ccce8e0"
+ },
+ {
+  "id": "a117",
+  "img": "a117.jpg",
+  "label": "Kayser-Fleischer ring",
+  "type": "sign",
+  "fam": "pigment",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "pigment",
+  "near": [
+   "Corneal foreign body",
+   "Neuropathic keratopathy",
+   "Iris prolapse",
+   "Leucoma adherens"
+  ],
+  "nearEasy": [
+   "Corneal foreign body",
+   "Neuropathic keratopathy",
+   "Iris prolapse",
+   "Leucoma adherens"
+  ],
+  "sib": [],
+  "h": "3379f1ccccf17337"
+ },
+ {
+  "id": "a118",
+  "img": "a118.jpg",
+  "label": "Sunflower cataract",
+  "type": "dx",
+  "fam": "cataract",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "cataract",
+  "near": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "sib": [],
+  "h": "8f861a3e3632361e"
+ },
+ {
+  "id": "a119",
+  "img": "a119.jpg",
+  "label": "Dacryocystography",
+  "type": "inv",
+  "fam": "lacimg",
+  "chap": "lacrimal",
+  "zone": "lacrimal",
+  "grp": "lacimg",
+  "near": [
+   "Schirmer’s test",
+   "Regurgitation test",
+   "Syringing test"
+  ],
+  "nearEasy": [
+   "Schirmer’s test",
+   "Regurgitation test",
+   "Syringing test"
+  ],
+  "sib": [],
+  "h": "8e8cf1b2b2ba8e0e"
+ },
+ {
+  "id": "a121",
+  "img": "a121.jpg",
+  "label": "Accommodative esotropia corrected by glasses",
+  "type": "dx",
+  "fam": "squint",
+  "chap": "squint",
+  "zone": "squint",
+  "grp": "squint",
+  "near": [
+   "Congenital Esotropia",
+   "Right sixth nerve palsy",
+   "Epicanthus causing pseudo-convergent squint"
+  ],
+  "nearEasy": [
+   "Congenital Esotropia",
+   "Right sixth nerve palsy",
+   "Epicanthus causing pseudo-convergent squint"
+  ],
+  "sib": [],
+  "h": "0f0f0f4d4d2d2123"
+ },
+ {
+  "id": "a122",
+  "img": "a122.jpg",
+  "label": "Right sixth nerve palsy",
+  "type": "dx",
+  "fam": "palsy",
+  "chap": "squint",
+  "zone": "squint",
+  "grp": "palsy",
+  "near": [
+   "Left oculomotor nerve palsy",
+   "Accommodative esotropia corrected by glasses",
+   "Congenital Esotropia"
+  ],
+  "nearEasy": [
+   "Left oculomotor nerve palsy",
+   "Accommodative esotropia corrected by glasses",
+   "Congenital Esotropia"
+  ],
+  "sib": [],
+  "h": "170d0f2b4e4e1632"
+ },
+ {
+  "id": "a123",
+  "img": "a123.jpg",
+  "label": "Left oculomotor nerve palsy",
+  "type": "dx",
+  "fam": "palsy",
+  "chap": "squint",
+  "zone": "squint",
+  "grp": "palsy",
+  "near": [
+   "Right sixth nerve palsy",
+   "Accommodative esotropia corrected by glasses",
+   "Congenital Esotropia"
+  ],
+  "nearEasy": [
+   "Right sixth nerve palsy",
+   "Accommodative esotropia corrected by glasses",
+   "Congenital Esotropia"
+  ],
+  "sib": [],
+  "h": "0b6b0b8b9e9e0f0b"
+ },
+ {
+  "id": "a124",
+  "img": "a124.jpg",
+  "label": "Coloboma of the lid",
+  "type": "sign",
+  "fam": "coloboma",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "coloboma",
+  "near": [
+   "Pseudo ptosis",
+   "Xanthelasma",
+   "Poliosis",
+   "Squamous blepharitis"
+  ],
+  "nearEasy": [
+   "Pseudo ptosis",
+   "Xanthelasma",
+   "Poliosis",
+   "Squamous blepharitis"
+  ],
+  "sib": [],
+  "h": "7d53f1f171f07161"
+ },
+ {
+  "id": "a125",
+  "img": "a125.jpg",
+  "label": "Distichiasis",
+  "type": "sign",
+  "fam": "lashes",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "lashes",
+  "near": [
+   "Xanthelasma",
+   "Senile Ectropion",
+   "Senile ptosis",
+   "Dermatochalasis"
+  ],
+  "nearEasy": [
+   "Xanthelasma",
+   "Senile Ectropion",
+   "Senile ptosis",
+   "Dermatochalasis"
+  ],
+  "sib": [],
+  "h": "50b4353d3f1f1f3f"
+ },
+ {
+  "id": "a126",
+  "img": "a126.jpg",
+  "label": "Madarosis",
+  "type": "sign",
+  "fam": "lashes",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "lashes",
+  "near": [
+   "Lid laceration",
+   "Left lagophthalmos",
+   "Dermatochalasis",
+   "Poliosis"
+  ],
+  "nearEasy": [
+   "Lid laceration",
+   "Left lagophthalmos",
+   "Dermatochalasis",
+   "Poliosis"
+  ],
+  "sib": [],
+  "h": "8687b30d3662338f"
+ },
+ {
+  "id": "a127",
+  "img": "a127.jpg",
+  "label": "Poliosis",
+  "type": "sign",
+  "fam": "lashes",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "lashes",
+  "near": [
+   "Congenital Esotropia",
+   "Lid laceration",
+   "Senile ptosis",
+   "Senile Ectropion"
+  ],
+  "nearEasy": [
+   "Congenital Esotropia",
+   "Lid laceration",
+   "Senile ptosis",
+   "Senile Ectropion"
+  ],
+  "sib": [],
+  "h": "0703c1c4c4d0614b"
+ },
+ {
+  "id": "a128",
+  "img": "a128.jpg",
+  "label": "Cicatricial Ectropion",
+  "type": "dx",
+  "fam": "ectropion",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "ectropion",
+  "near": [
+   "Pseudo ptosis",
+   "Lid laceration",
+   "Squamous blepharitis",
+   "Chalazion"
+  ],
+  "nearEasy": [
+   "Pseudo ptosis",
+   "Lid laceration",
+   "Squamous blepharitis",
+   "Chalazion"
+  ],
+  "sib": [],
+  "h": "306c4bf1918b8b83"
+ },
+ {
+  "id": "a129",
+  "img": "a129.jpg",
+  "label": "Parasitic blepharitis",
+  "type": "dx",
+  "fam": "blepharitis",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "blepharitis",
+  "near": [
+   "Trichiasis",
+   "Lid ecchymosis",
+   "Cicatricial Ectropion",
+   "Chalazion"
+  ],
+  "nearEasy": [
+   "Trichiasis",
+   "Lid ecchymosis",
+   "Cicatricial Ectropion",
+   "Chalazion"
+  ],
+  "sib": [],
+  "h": "0909412562431304"
+ },
+ {
+  "id": "a130",
+  "img": "a130.jpg",
+  "label": "Left lagophthalmos",
+  "type": "sign",
+  "fam": "lidtruama",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "lidtruama",
+  "near": [
+   "Stye",
+   "Chalazion",
+   "Cicatricial entropion",
+   "Coloboma of the lid"
+  ],
+  "nearEasy": [
+   "Stye",
+   "Chalazion",
+   "Cicatricial entropion",
+   "Coloboma of the lid"
+  ],
+  "sib": [],
+  "h": "1c5c062e04266667"
+ },
+ {
+  "id": "a131",
+  "img": "a131.jpg",
+  "label": "Xanthelasma",
+  "type": "sign",
+  "fam": "lidmass",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "lidmass",
+  "near": [
+   "Madarosis",
+   "Trichiasis",
+   "Chalazion",
+   "Stye"
+  ],
+  "nearEasy": [
+   "Madarosis",
+   "Trichiasis",
+   "Chalazion",
+   "Stye"
+  ],
+  "sib": [],
+  "h": "070e0e2d6d0e2769"
+ },
+ {
+  "id": "a132",
+  "img": "a132.jpg",
+  "label": "Dermatochalasis",
+  "type": "sign",
+  "fam": "lidmass",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "lidmass",
+  "near": [
+   "Parasitic blepharitis",
+   "Lid ecchymosis",
+   "Lid entropion",
+   "Xanthelasma"
+  ],
+  "nearEasy": [
+   "Parasitic blepharitis",
+   "Lid ecchymosis",
+   "Lid entropion",
+   "Xanthelasma"
+  ],
+  "sib": [],
+  "h": "ce6f69cbcecacadb"
+ },
+ {
+  "id": "a133",
+  "img": "a133.jpg",
+  "label": "Stye",
+  "type": "dx",
+  "fam": "lidmass",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "lidmass",
+  "near": [
+   "Madarosis",
+   "Senile Ectropion",
+   "Senile ptosis",
+   "Senile Entropion"
+  ],
+  "nearEasy": [
+   "Madarosis",
+   "Senile Ectropion",
+   "Senile ptosis",
+   "Senile Entropion"
+  ],
+  "sib": [],
+  "h": "7cfe78d8f878f879"
+ },
+ {
+  "id": "a134",
+  "img": "a134.jpg",
+  "label": "Left traumatic proptosis",
+  "type": "sign",
+  "fam": "orbittrauma",
+  "chap": "orbit",
+  "zone": "orbit",
+  "grp": "orbittrauma",
+  "near": [
+   "Cavernous sinus thrombosis",
+   "Orbital cellulitis",
+   "Inactive thyroid eye disease",
+   "Endophthalmitis"
+  ],
+  "nearEasy": [
+   "Cavernous sinus thrombosis",
+   "Orbital cellulitis",
+   "Inactive thyroid eye disease",
+   "Endophthalmitis"
+  ],
+  "sib": [],
+  "h": "110d0f4f1f3b333f"
+ },
+ {
+  "id": "a135",
+  "img": "a135.jpg",
+  "label": "Carotid-cavernous fistula",
+  "type": "dx",
+  "fam": "orbitvasc",
+  "chap": "orbit",
+  "zone": "orbit",
+  "grp": "orbitvasc",
+  "near": [
+   "Inactive thyroid eye disease",
+   "Panophthalmitis",
+   "Blow-out fracture with ecchymosis",
+   "Cavernous sinus thrombosis"
+  ],
+  "nearEasy": [
+   "Inactive thyroid eye disease",
+   "Panophthalmitis",
+   "Blow-out fracture with ecchymosis",
+   "Cavernous sinus thrombosis"
+  ],
+  "sib": [],
+  "h": "03010911910d1f67"
+ },
+ {
+  "id": "a136",
+  "img": "a136.jpg",
+  "label": "Cavernous sinus thrombosis",
+  "type": "dx",
+  "fam": "orbitvasc",
+  "chap": "orbit",
+  "zone": "orbit",
+  "grp": "orbitvasc",
+  "near": [
+   "Left traumatic proptosis",
+   "Active thyroid eye disease",
+   "Endophthalmitis",
+   "Carotid-cavernous fistula"
+  ],
+  "nearEasy": [
+   "Left traumatic proptosis",
+   "Active thyroid eye disease",
+   "Endophthalmitis",
+   "Carotid-cavernous fistula"
+  ],
+  "sib": [],
+  "h": "07270f8cce32322a"
+ },
+ {
+  "id": "a137",
+  "img": "a137.jpg",
+  "label": "Active thyroid eye disease",
+  "type": "dx",
+  "fam": "orbitthyroid",
+  "chap": "orbit",
+  "zone": "orbit",
+  "grp": "orbitthyroid",
+  "near": [
+   "Left traumatic proptosis",
+   "Inactive thyroid eye disease",
+   "Orbital cellulitis",
+   "Panophthalmitis"
+  ],
+  "nearEasy": [
+   "Left traumatic proptosis",
+   "Inactive thyroid eye disease",
+   "Orbital cellulitis",
+   "Panophthalmitis"
+  ],
+  "sib": [],
+  "h": "07076c0c8e8b1b89"
+ },
+ {
+  "id": "a138",
+  "img": "a138.jpg",
+  "label": "Inactive thyroid eye disease",
+  "type": "dx",
+  "fam": "orbitthyroid",
+  "chap": "orbit",
+  "zone": "orbit",
+  "grp": "orbitthyroid",
+  "near": [
+   "Active thyroid eye disease",
+   "Left traumatic proptosis",
+   "Orbital cellulitis",
+   "Panophthalmitis"
+  ],
+  "nearEasy": [
+   "Active thyroid eye disease",
+   "Left traumatic proptosis",
+   "Orbital cellulitis",
+   "Panophthalmitis"
+  ],
+  "sib": [],
+  "h": "0f0d0d0f17332929"
+ },
+ {
+  "id": "a139",
+  "img": "a139.jpg",
+  "label": "Rose bengal staining of conjunctiva",
+  "type": "inv",
+  "fam": "stain",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "stain",
+  "near": [
+   "Fluorescein staining of cornea",
+   "Schirmer’s test",
+   "Fluorescein angiography in CRVO"
+  ],
+  "nearEasy": [
+   "Fluorescein staining of cornea",
+   "Schirmer’s test",
+   "Fluorescein angiography in CRVO"
+  ],
+  "sib": [],
+  "h": "9b3333594b430713"
+ },
+ {
+  "id": "a140",
+  "img": "a140.jpg",
+  "label": "Fluorescein staining of cornea",
+  "type": "inv",
+  "fam": "stain",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "stain",
+  "near": [
+   "Rose bengal staining of conjunctiva",
+   "Blood Staining of Cornea",
+   "Corneal foreign body"
+  ],
+  "nearEasy": [
+   "Rose bengal staining of conjunctiva",
+   "Blood Staining of Cornea",
+   "Corneal foreign body"
+  ],
+  "sib": [],
+  "h": "8e364ececece6b0e"
+ },
+ {
+  "id": "a141",
+  "img": "a141.jpg",
+  "label": "Lamellar cataract",
+  "type": "dx",
+  "fam": "cataract",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "cataract",
+  "near": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "sib": [],
+  "h": "71c8cc8eacdcf173"
+ },
+ {
+  "id": "a142",
+  "img": "a142.jpg",
+  "label": "Posterior polar cataract",
+  "type": "dx",
+  "fam": "cataract",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "cataract",
+  "near": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "sib": [],
+  "h": "f1fcccacace8f4f9"
+ },
+ {
+  "id": "a143",
+  "img": "a143.jpg",
+  "label": "Total cataract",
+  "type": "dx",
+  "fam": "cataract",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "cataract",
+  "near": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "sib": [],
+  "h": "3361cd8405691103"
+ },
+ {
+  "id": "a144",
+  "img": "a144.jpg",
+  "label": "Coronary cataract",
+  "type": "dx",
+  "fam": "cataract",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "cataract",
+  "near": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "sib": [],
+  "h": "c1b0326f23b2ccf0"
+ },
+ {
+  "id": "a145",
+  "img": "a145.jpg",
+  "label": "Blue dot cataract",
+  "type": "dx",
+  "fam": "cataract",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "cataract",
+  "near": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "sib": [],
+  "h": "787c7664646c3ccc"
+ },
+ {
+  "id": "a146",
+  "img": "a146.jpg",
+  "label": "Sutural cataract",
+  "type": "dx",
+  "fam": "cataract",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "cataract",
+  "near": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Traumatic rosette-shaped cataract"
+  ],
+  "sib": [],
+  "h": "63f0d8dcc8c0e2f0"
+ },
+ {
+  "id": "a147",
+  "img": "a147.jpg",
+  "label": "Acute closed-angle glaucoma",
+  "type": "dx",
+  "fam": "aacg",
+  "chap": "glaucoma",
+  "zone": "glaucoma",
+  "grp": "aacg",
+  "near": [
+   "Absolute glaucoma",
+   "Rubeosis iridis with neovascular glaucoma",
+   "Primary congenital glaucoma"
+  ],
+  "nearEasy": [
+   "Absolute glaucoma",
+   "Rubeosis iridis with neovascular glaucoma",
+   "Primary congenital glaucoma"
+  ],
+  "sib": [],
+  "h": "0e3773d1dd696173"
+ },
+ {
+  "id": "a148",
+  "img": "a148.jpg",
+  "label": "Absolute glaucoma",
+  "type": "dx",
+  "fam": "absolute",
+  "chap": "glaucoma",
+  "zone": "glaucoma",
+  "grp": "absolute",
+  "near": [
+   "Acute closed-angle glaucoma",
+   "Rubeosis iridis with neovascular glaucoma",
+   "Primary congenital glaucoma"
+  ],
+  "nearEasy": [
+   "Acute closed-angle glaucoma",
+   "Rubeosis iridis with neovascular glaucoma",
+   "Primary congenital glaucoma"
+  ],
+  "sib": [],
+  "h": "346c6e5e3e369f9b"
  }
 ]

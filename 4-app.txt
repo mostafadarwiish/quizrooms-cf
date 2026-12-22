@@ -366,7 +366,7 @@ if (AE('a-reset')) AE('a-reset').onclick = () => {
 const A_SEEN_KEY = 'qzAseen2';
 function aSeenLoad() { try { return JSON.parse(localStorage.getItem(A_SEEN_KEY) || '{}') || {}; } catch (e) { return {}; } }
 function aSeenSave(o) { try { localStorage.setItem(A_SEEN_KEY, JSON.stringify(o)); } catch (e) {} }
-const A_CHAP_AR = { conj: 'ملتحمة', cornea: 'قرنية', uvea: 'عنبية', sclera: 'صلبة', retina: 'شبكية', optic: 'عصب بصري', lid: 'جفون', lacrimal: 'جهاز دمعي', orbit: 'حجاج', proc: 'عمليات' };
+const A_CHAP_AR = { conj: 'ملتحمة', cornea: 'قرنية', uvea: 'عنبية', sclera: 'صلبة', retina: 'شبكية', optic: 'عصب بصري', lid: 'جفون', lacrimal: 'جهاز دمعي', orbit: 'حجاج', proc: 'عمليات', squint: 'حول', glaucoma: 'زرق' };
 function aUpdateSeen(items) {
   const el = AE('a-count'); if (!el) return;
   const list = items || AITEMS || [];
@@ -374,7 +374,7 @@ function aUpdateSeen(items) {
   const byChap = {};
   let got = 0, tot = 0;
   list.forEach(it => { const c = it.chap || '-'; const o = byChap[c] = byChap[c] || [0, 0]; o[1]++; tot++; if (seen[it.id]) { o[0]++; got++; } });
-  let html = 'شفت ' + arA(got) + ' من ' + arA(tot) + ' صورة <span class="small muted" style="opacity:.6">v1.8.0</span>';
+  let html = 'شفت ' + arA(got) + ' من ' + arA(tot) + ' صورة <span class="small muted" style="opacity:.6">v1.9.0</span>';
   const parts = Object.keys(byChap).map(c => A_CHAP_AR[c] ? (A_CHAP_AR[c] + ' ' + arA(byChap[c][0]) + '/' + arA(byChap[c][1])) : null).filter(Boolean);
   if (parts.length) html += '<div class="small muted" style="margin-top:6px">' + parts.join(' · ') + '</div>';
   el.innerHTML = html;
