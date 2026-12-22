@@ -494,8 +494,8 @@ function aStep() {
   ASTEP = st;
   const isDx = st.kind === 'dx';
   if (isDx) {
-    const QT = { dx: ['What is the diagnosis?', 'Write the diagnosis shown in the image.'], sign: ['What sign is shown in the image?', 'Write the sign shown in the image.'], inv: ['What investigation is shown?', 'Write the investigation shown in the image.'], proc: ['What procedure is shown?', 'Write the procedure shown in the image.'] };
-    const QTM = { dx: ['What do these images show?', 'Write the diagnosis shown in these images.'], sign: ['What signs are shown in these images?', 'Write the signs shown in these images.'], inv: ['What investigations are shown?', 'Write the investigations shown in these images.'], proc: ['What procedures are shown?', 'Write the procedures shown in these images.'] };
+    const QT = { obj: ['What is shown in the image?', 'Write what is shown in the image.'], dx: ['What is the diagnosis?', 'Write the diagnosis shown in the image.'], sign: ['What sign is shown in the image?', 'Write the sign shown in the image.'], inv: ['What investigation is shown?', 'Write the investigation shown in the image.'], proc: ['What procedure is shown?', 'Write the procedure shown in the image.'] };
+    const QTM = { obj: ['What are these images?', 'Write what these images show.'], dx: ['What do these images show?', 'Write the diagnosis shown in these images.'], sign: ['What signs are shown in these images?', 'Write the signs shown in these images.'], inv: ['What investigations are shown?', 'Write the investigations shown in these images.'], proc: ['What procedures are shown?', 'Write the procedures shown in these images.'] };
     const qt = (cur.it.multi ? (QTM[cur.it.type] || QTM.dx) : (QT[cur.it.type] || QT.dx));
     AE('a-q').textContent = AS.fmt === 'm' ? qt[0] : qt[1];
   } else {

@@ -3638,5 +3638,225 @@
   ],
   "sib": [],
   "h": "e2a4e2f17363ea86"
+ },
+ {
+  "id": "a159",
+  "img": "a159.jpg",
+  "label": "Central scotoma on perimetry",
+  "type": "sign",
+  "fam": "field",
+  "chap": "optic",
+  "zone": "optic",
+  "grp": "field",
+  "near": [
+   "Centrocecal scotoma",
+   "Enlargement of the blind spot",
+   "Progressive contraction of the visual field"
+  ],
+  "nearEasy": [
+   "Centrocecal scotoma",
+   "Enlargement of the blind spot",
+   "Progressive contraction of the visual field"
+  ],
+  "sib": [],
+  "h": "9aac1e1a1eac98d2"
+ },
+ {
+  "id": "a160",
+  "img": "a160.jpg",
+  "label": "Centrocecal scotoma on perimetry",
+  "type": "sign",
+  "fam": "field",
+  "chap": "optic",
+  "zone": "optic",
+  "grp": "field",
+  "near": [
+   "Central scotoma",
+   "Enlargement of the blind spot",
+   "Progressive contraction of the visual field"
+  ],
+  "nearEasy": [
+   "Central scotoma",
+   "Enlargement of the blind spot",
+   "Progressive contraction of the visual field"
+  ],
+  "sib": [],
+  "h": "44ceca8687cac654"
+ },
+ {
+  "id": "a161",
+  "img": "a161.jpg",
+  "label": "Enlargement of the blind spot",
+  "type": "sign",
+  "fam": "field",
+  "chap": "optic",
+  "zone": "optic",
+  "grp": "field",
+  "near": [
+   "Central scotoma",
+   "Centrocecal scotoma",
+   "Progressive contraction of the visual field"
+  ],
+  "nearEasy": [
+   "Central scotoma",
+   "Centrocecal scotoma",
+   "Progressive contraction of the visual field"
+  ],
+  "sib": [],
+  "h": "ccccba9a989e9ccc"
+ },
+ {
+  "id": "a162",
+  "img": "a162.jpg",
+  "label": "Progressive contraction of the visual field",
+  "type": "sign",
+  "fam": "field",
+  "chap": "optic",
+  "zone": "optic",
+  "grp": "field",
+  "near": [
+   "Central scotoma",
+   "Centrocecal scotoma",
+   "Enlargement of the blind spot"
+  ],
+  "nearEasy": [
+   "Central scotoma",
+   "Centrocecal scotoma",
+   "Enlargement of the blind spot"
+  ],
+  "sib": [],
+  "h": "86b2232129239286"
+ },
+ {
+  "id": "a163",
+  "img": "a163.jpg",
+  "label": "Intracorneal rings",
+  "type": "obj",
+  "fam": "device",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "device",
+  "near": [
+   "Soft & rigid contact lens",
+   "Phakic intraocular lens",
+   "Bandage contact lens"
+  ],
+  "nearEasy": [
+   "Soft & rigid contact lens",
+   "Phakic intraocular lens",
+   "Bandage contact lens"
+  ],
+  "sib": [],
+  "h": "cc8aabddddebb6cc"
+ },
+ {
+  "id": "a164",
+  "img": "a164.jpg",
+  "label": "Soft & rigid contact lens",
+  "type": "obj",
+  "fam": "device",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "device",
+  "near": [
+   "Intracorneal rings",
+   "Phakic intraocular lens",
+   "Bandage contact lens"
+  ],
+  "nearEasy": [
+   "Intracorneal rings",
+   "Phakic intraocular lens",
+   "Bandage contact lens"
+  ],
+  "sib": [],
+  "h": "88c8e0a080808001"
+ },
+ {
+  "id": "a165",
+  "img": "a165.jpg",
+  "label": "Peripheral iridectomy",
+  "type": "proc",
+  "fam": "p-surg",
+  "chap": "proc",
+  "zone": "proc",
+  "grp": "p-surg",
+  "near": [
+   "Sector iridectomy",
+   "Laser peripheral iridotomy",
+   "Trabeculectomy"
+  ],
+  "nearEasy": [
+   "Sector iridectomy",
+   "Laser peripheral iridotomy",
+   "Trabeculectomy"
+  ],
+  "sib": [],
+  "h": "f1cccc969686cce8"
+ },
+ {
+  "id": "a166",
+  "img": "a166.jpg",
+  "label": "Reticulated nebula",
+  "type": "sign",
+  "fam": "scar",
+  "chap": "cornea",
+  "zone": "cornea",
+  "grp": "scar",
+  "near": [
+   "Dense corneal leucoma",
+   "Band-shaped keratopathy",
+   "Corneal laceration"
+  ],
+  "nearEasy": [
+   "Dense corneal leucoma",
+   "Band-shaped keratopathy",
+   "Corneal laceration"
+  ],
+  "sib": [],
+  "h": "8e3b5b3379693b9e"
+ },
+ {
+  "id": "a167",
+  "img": "a167.jpg",
+  "label": "Subluxation of lens",
+  "type": "sign",
+  "fam": "lensdisloc",
+  "chap": "uvea",
+  "zone": "uvea",
+  "grp": "lensdisloc",
+  "near": [
+   "Anterior lens dislocation",
+   "Intumescent cataract",
+   "Aphakia"
+  ],
+  "nearEasy": [
+   "Anterior lens dislocation",
+   "Intumescent cataract",
+   "Aphakia"
+  ],
+  "sib": [],
+  "h": "c4c2d9d9c9c3c3c6"
+ },
+ {
+  "id": "a169",
+  "img": "a169.jpg",
+  "label": "Angular blepharoconjunctivitis",
+  "type": "dx",
+  "fam": "lidinf",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "lidinf",
+  "near": [
+   "Blepharitis",
+   "Chalazion",
+   "Trichiasis"
+  ],
+  "nearEasy": [
+   "Blepharitis",
+   "Chalazion",
+   "Trichiasis"
+  ],
+  "sib": [],
+  "h": "72d86d67e6f6f5d8"
  }
 ]
