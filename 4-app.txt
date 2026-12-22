@@ -357,17 +357,29 @@ AE('a-back').onclick = () => show('home');
 AE('a-home').onclick = () => show('home');
 AE('a-again').onclick = () => { aBegin(); };
 AE('a-start').onclick = () => aBegin();
+if (AE('a-reset')) AE('a-reset').onclick = () => {
+  try { localStorage.removeItem(A_SEEN_KEY); } catch (e) {}
+  toast('اتمسح تاريخ الصور، هتبدأ من الأول');
+};
+
+const A_SEEN_KEY = 'qzAseen2';
+function aSeenLoad() { try { return JSON.parse(localStorage.getItem(A_SEEN_KEY) || '{}') || {}; } catch (e) { return {}; } }
+function aSeenSave(o) { try { localStorage.setItem(A_SEEN_KEY, JSON.stringify(o)); } catch (e) {} }
 
 function aBegin() {
   if (!AITEMS || !AITEMS.length) { toast('الأطلس لسه فاضي'); return; }
+  const seen = aSeenLoad();
+  const now = Date.now();
   // one photo per session: dedupe by image fingerprint
-  const seen = {};
+  const seenH = {};
   const uniq = [];
-  aShuffle(AITEMS.slice()).forEach(it => {
+  AITEMS.forEach(it => {
     const k = it.h || it.img;
-    if (seen[k]) return;
-    seen[k] = 1; uniq.push(it);
+    if (seenH[k]) return;
+    seenH[k] = 1; uniq.push(it);
   });
+  // least recently shown first: unseen cards, then oldest
+  uniq.sort((a, b) => (seen[a.id] || 0) - (seen[b.id] || 0));
   // spread the draw over the chapters, then top up from whatever is left
   const byChap = {};
   uniq.forEach(it => { const c = it.chap || '-'; (byChap[c] = byChap[c] || []).push(it); });
@@ -378,10 +390,12 @@ function aBegin() {
     let added = false;
     for (let i = 0; i < chaps.length && picked.length < n; i++) {
       const arr = byChap[chaps[i]];
-      if (arr && arr.length) { picked.push(arr.pop()); added = true; }
+      if (arr && arr.length) { picked.push(arr.shift()); added = true; }
     }
     if (!added) break;
   }
+  picked.forEach(it => { seen[it.id] = now; });
+  aSeenSave(seen);
   AS.list = aShuffle(picked).map(it => ({
     it,
     steps: [{ kind: 'dx' }].concat((it.qs || []).map(q => ({ kind: 'q', q })))
@@ -391,42 +405,7 @@ function aBegin() {
   aItem();
   if (AS.list.length < AS.n) toast('العدد المتاح ' + AS.list.length + ' صورة بس، مافيش تكرار للصور');
 }
-function aItem() {
-  if (AS.i >= AS.list.length) { aFinish(); return; }
-  AS.step = 0;
-  const cur = AS.list[AS.i];
-  AE('a-prog').textContent = 'صورة ' + arA(AS.i + 1) + ' من ' + arA(AS.list.length);
-  AE('a-score').textContent = arA(AS.score);
-  const qid = cur.it.id;
-  const list = (cur.it.imgs && cur.it.imgs.length > 1) ? cur.it.imgs : [cur.it.img];
-  const put = (el, src) => {
-    el.dataset.qid = qid;
-    el.alt = '';
-    el.classList.add('a-pending');
-    el.onload = () => { if (el.dataset.qid === qid) el.classList.remove('a-pending'); };
-    el.onerror = () => { if (el.dataset.qid === qid) el.classList.remove('a-pending'); };
-    el.src = '/' + src;
-    if (el.complete && el.naturalWidth) el.classList.remove('a-pending');
-  };
-  const wrap = AE('a-wrap');
-  wrap.classList.add('loading');
-  let pending = list.length > 1 ? 2 : 1;
-  const done = () => { pending--; if (pending <= 0) wrap.classList.remove('loading'); };
-  const img = AE('a-img');
-  put(img, list[0]);
-  img.addEventListener('load', done, { once: true });
-  img.addEventListener('error', done, { once: true });
-  const img2 = AE('a-img2');
-  if (list[1]) {
-    img2.classList.remove('hidden'); put(img2, list[1]);
-    img2.addEventListener('load', done, { once: true });
-    img2.addEventListener('error', done, { once: true });
-  } else { img2.classList.add('hidden'); img2.removeAttribute('src'); img2.dataset.qid = ''; }
-  const nx = AS.list[AS.i + 1];
-  if (nx) { const pre = new Image(); pre.src = '/' + nx.it.img; }
-  aStep();
-}
-function aStopTimer() { clearInterval(ATICK); ATICK = null; AE('a-tleft').textContent = ''; }
+
 function aStartTimer() {
   aStopTimer();
   if (!AS.tmr) return;
