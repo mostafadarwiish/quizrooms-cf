@@ -488,7 +488,7 @@ AE('a-skip').onclick = () => {
 function aFinish() {
   aStopTimer();
   const pct = AS.total ? Math.round(AS.score / AS.total * 100) : 0;
-  AE('a-res').innerHTML = '<div class="bigscore">' + AS.score + ' / ' + AS.total + '</div><div class="small muted">' + arA(pct) + '٪ صح</div>';
+  AE('a-res').innerHTML = '<div class="bigscore">' + AS.score + ' / ' + AS.total + '</div><div class="small muted">' + arA(AS.score) + ' من ' + arA(AS.total) + ' صح · <span dir="ltr">' + pct + '%</span></div>';
   AE('a-wrong').innerHTML = AS.wrong.length
     ? AS.wrong.map(w => '<li><b dir="ltr">' + aEsc(w.label) + '</b>' + (w.picked ? '<span class="small muted" dir="ltr">' + aEsc(w.picked) + '</span>' : '') + '</li>').join('')
     : '<li class="small muted">مفيش غلط.</li>';
