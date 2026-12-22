@@ -1526,7 +1526,7 @@
  },
  {
   "id": "a053",
-  "img": "a053-1.jpg",
+  "img": "a053.jpg",
   "label": "Keratic precipitates",
   "qs": [
    {
@@ -1547,12 +1547,8 @@
    "Apical protrusion of Cornea"
   ],
   "type": "sign",
-  "imgs": [
-   "a053-1.jpg",
-   "a053-2.jpg"
-  ],
   "grp": "kp",
-  "multi": true,
+  "multi": false,
   "fam": "kp",
   "chap": "cornea",
   "zone": "anterior",
@@ -1562,7 +1558,7 @@
    "Apical protrusion of Cornea"
   ],
   "sib": [],
-  "h": "1c270f0707030703"
+  "h": "591f7f7f7e1e1c11"
  },
  {
   "id": "a054",
@@ -3753,23 +3749,37 @@
   "id": "a170",
   "img": "a170.jpg",
   "label": "CRAO with sparing of cilio-retinal artery",
-  "type": "dx",
-  "fam": "crao",
-  "chap": "retina",
-  "zone": "retina",
-  "grp": "crao",
+  "qs": [
+   {
+    "q": "The retina here is pale and oedematous with a cherry-red spot at the macula, yet one wedge keeps its normal colour. What accounts for that wedge?",
+    "opts": [
+     "A patent cilio-retinal artery still perfusing that sector",
+     "A branch retinal vein occlusion that spares that sector",
+     "Recovery of the central retinal artery in that sector",
+     "Choroidal collateral flow across the whole retina"
+    ],
+    "a": 0,
+    "exp": "In central retinal artery occlusion the whole retina goes pale except the sector supplied by a patent cilio-retinal artery, so that wedge keeps its colour."
+   }
+  ],
   "near": [
    "Central retinal artery occlusion",
    "Branch retinal artery occlusion",
    "Branch retinal vein occlusion"
   ],
+  "type": "dx",
+  "grp": "crao",
+  "multi": false,
+  "fam": "crao",
+  "chap": "retina",
+  "zone": "retina",
   "nearEasy": [
    "Central retinal artery occlusion",
    "Branch retinal artery occlusion",
    "Branch retinal vein occlusion"
   ],
   "sib": [],
-  "h": "70fceeced6f0f878"
+  "h": "8e070331210d0707"
  },
  {
   "id": "a171",
