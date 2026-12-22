@@ -26,6 +26,7 @@
       <button class="btn big pop-a" id="btn-create">اعمل غرفة</button>
       <button class="btn big pop-b" id="btn-join">ادخل بكود</button>
     </div>
+    <button class="btn big atlasbtn" id="btn-atlas">أطلس الصور · Atlas</button>
     <div id="joinbox" class="card hidden">
       <label class="field">كود الغرفة<input id="code" maxlength="5" class="codein" placeholder="•••••" autocomplete="off" autocapitalize="characters"></label>
       <button class="btn pop-b" id="btn-join-go">انضم</button>
@@ -110,6 +111,58 @@
     </div>
   </section>
 
+
+  <!-- ATLAS SETUP -->
+  <section id="s-atlas-setup" class="screen hidden">
+    <div class="ahdr"><button class="btn mini ghost" id="a-back">رجوع</button><h2>أطلس الصور</h2></div>
+    <div class="acard">
+      <div class="lbl">عدد الأسئلة</div>
+      <div class="seg as" id="a-nseg"><button data-v="5">٥</button><button data-v="10" class="on">١٠</button><button data-v="15">١٥</button><button data-v="20">٢٠</button></div>
+      <div class="lbl">نوع الامتحان</div>
+      <div class="seg as" id="a-fseg"><button data-v="m" class="on">MCQ</button><button data-v="w">Written</button></div>
+      <div class="lbl">التايمر</div>
+      <div class="seg as" id="a-tseg"><button data-v="0" class="on">بدون تايمر</button><button data-v="1">مع تايمر</button></div>
+      <div id="a-tbox" class="hidden">
+        <div class="lbl">وقت السؤال</div>
+        <div class="seg as" id="a-segsec"><button data-v="30">٣٠ ث</button><button data-v="45" class="on">٤٥ ث</button><button data-v="60">٦٠ ث</button></div>
+      </div>
+      <div class="small muted acount" id="a-count"></div>
+    </div>
+    <button class="btn big pop-a" id="a-start">ابدأ</button>
+  </section>
+
+  <!-- ATLAS QUIZ -->
+  <section id="s-atlas" class="screen hidden">
+    <div class="gtop"><span id="a-prog"></span><span id="a-tleft" class="small"></span><span id="a-score" class="score"></span></div>
+    <div class="aimgwrap"><img id="a-img" alt=""><button class="azoom" id="a-zoomb" aria-label="تكبير">⤢</button></div>
+    <div id="a-q" class="aqtext" dir="ltr"></div>
+    <div id="a-opts" class="aopts"></div>
+    <form id="a-form" class="aform hidden" autocomplete="off">
+      <input id="a-in" dir="ltr" placeholder="Type your answer…" maxlength="60" autocapitalize="off" autocorrect="off" spellcheck="false">
+      <button class="btn pop-a" id="a-check" type="submit">تحقق</button>
+    </form>
+    <div id="a-rev" class="hidden">
+      <div class="arev">
+        <div class="small muted">الإجابة</div>
+        <div id="a-fb" class="afb"></div>
+        <div id="a-ans" class="aans" dir="ltr"></div>
+        <div id="a-exp" class="aexp" dir="ltr"></div>
+      </div>
+      <button class="btn pop-b" id="a-next">التالي</button>
+    </div>
+    <div class="arow"><button class="btn ghost" id="a-skip">سكيب</button></div>
+  </section>
+
+  <!-- ATLAS RESULT -->
+  <section id="s-atlas-done" class="screen hidden">
+    <h2>النتيجة</h2>
+    <div id="a-res" class="ares"></div>
+    <div class="lbl">اللي غلطت فيه</div>
+    <ol id="a-wrong" class="mini awrong"></ol>
+    <button class="btn big pop-a" id="a-again">من الأول</button>
+    <button class="btn ghost" id="a-home">للرئيسية</button>
+  </section>
+
   <!-- DONE -->
   <section id="s-done" class="screen hidden">
     <h2>النتيجة النهائية</h2>
@@ -119,6 +172,7 @@
     <button class="btn ghost" id="btn-leave2">اخرج</button>
   </section>
   </main>
+<div id="a-zoom" class="hidden"><img alt=""></div>
 </div>
 
 <!-- CHAT -->

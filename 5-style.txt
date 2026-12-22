@@ -112,3 +112,40 @@ details summary{font-weight:800;cursor:pointer}
 .dxitem:last-child{border-bottom:0}
 .dxitem.on,.dxitem:hover{background:#efe9ff}
 .dxitem:active{background:#e2d8ff}
+
+/* ================= ATLAS ================= */
+.ahdr{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+.ahdr h2{flex:1;margin:0;font-size:20px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ahdr .btn{flex:0 0 auto;width:auto;order:-1}
+.acard{background:#fff;border:1px solid #eceef2;border-radius:16px;padding:12px;margin-bottom:14px}
+.acard .lbl{margin-top:16px;line-height:1.6}
+.acard .lbl:first-child{margin-top:0}
+.acount{margin-top:12px}
+.seg.as{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;margin-top:6px}
+.seg.as button{width:100%;padding:9px 4px;font-size:14px;white-space:nowrap}
+#btn-atlas{width:100%;margin-top:10px}
+.aimgwrap{position:relative;background:#f1f3f6;border-radius:16px;overflow:hidden;display:grid;place-items:center;margin:8px 0 10px}
+.aimgwrap img{display:block;width:100%;max-height:44vh;object-fit:contain}
+.azoom{position:absolute;inset-inline-start:8px;top:8px;width:34px;height:34px;padding:0;display:grid;place-items:center;background:rgba(255,255,255,.92);border:1px solid #e6e8ec;border-radius:10px;font-size:16px;line-height:1;color:#374151}
+.aqtext{font-size:16px;font-weight:700;line-height:1.4;margin:0 0 10px}
+.aopts{display:grid;gap:8px;margin-bottom:10px}
+.aopt{width:100%;text-align:left;padding:11px 12px;border:1px solid #e2e5ea;border-radius:12px;background:#fff;font-size:14.5px;line-height:1.35;white-space:normal;word-break:break-word}
+.aopt.ok{background:#e8f7ee;border-color:#16a34a}
+.aopt.bad{background:#fdeaea;border-color:#dc2626}
+.aopt[disabled]{opacity:1}
+.aform{display:flex;gap:8px;margin-bottom:10px;align-items:stretch}
+.aform input{flex:1 1 auto;min-width:0;width:auto;padding:11px 12px;border:1px solid #e2e5ea;border-radius:12px;font-size:15px}
+.aform .btn{flex:0 0 auto;width:auto;padding:11px 18px}
+.arev{background:#f7f8fa;border:1px solid #eceef2;border-radius:14px;padding:12px;margin-bottom:10px}
+.aans{font-weight:800;font-size:16px;margin:2px 0 4px;word-break:break-word}
+.aexp{font-size:13.5px;color:#4b5563;line-height:1.45}
+.arow{margin-top:6px;display:flex;justify-content:center}
+.arow .btn{width:auto;padding:9px 26px;font-size:14px}
+.ares{text-align:center;margin:8px 0 18px}
+.bigscore{font-size:34px;font-weight:800;direction:ltr}
+.afb{font-weight:800;font-size:15px;margin-top:6px}
+.afb.ok{color:#16a34a}.afb.bad{color:#dc2626}
+.awrong li{display:flex;flex-direction:column;gap:2px;padding:7px 0;border-bottom:1px solid #f0f1f4}
+#a-zoom{position:fixed;inset:0;z-index:60;background:#0b0d12;display:grid;place-items:center;padding:10px}
+#a-zoom.hidden{display:none}
+#a-zoom img{max-width:100%;max-height:92vh;object-fit:contain}

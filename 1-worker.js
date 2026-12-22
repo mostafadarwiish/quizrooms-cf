@@ -8,6 +8,7 @@ import MEDB from './2-med.json';
 import INDEX from './3-index.html';
 import APPJS from './4-app.txt';
 import CSS from './5-style.txt';
+import ATLAS from './14-atlas.json';
 const MAX_PLAYERS = 10;
 const CATS = { all: 'كل المجالات', science: 'طب وعلوم', living: 'كائنات حية', geo: 'جغرافيا', nature: 'طبيعة', history: 'تاريخ', art: 'فن وترفيه', med: 'تخصصات طبية', cases: 'حالات (Cases)' };
 const SUBS = { mix: 'Mix', anatomy: 'Anatomy', physiology: 'Physiology', pathology: 'Pathology', pharmacology: 'Pharmacology', microbiology: 'Microbiology', biochemistry: 'Biochemistry', cardiology: 'Cardiology', neurology: 'Neurology', pediatrics: 'Pediatrics', internal: 'Internal Medicine', surgery: 'General Surgery', obgyn: 'Obstetrics & Gynecology', psychiatry: 'Psychiatry', dermatology: 'Dermatology', orthopedics: 'Orthopedics', ent: 'ENT (Otolaryngology)', radiology: 'Radiology', anesthesia: 'Anesthesia', immunology: 'Immunology', emergency: 'Emergency Medicine' };
@@ -432,11 +433,15 @@ export default {
     }
     const p = url.pathname;
     if (p === '/health') return new Response('ok');
+    if (p === '/api/atlas') {
+      return Response.json({ items: ATLAS, count: ATLAS.length }, { headers: { 'cache-control': 'public, max-age=300' } });
+    }
     if (p === '/api/info') {
       const counts = {};
       for (const k in BANK) counts[k] = { e: BANK[k].filter(x => x.d === 'e').length, h: BANK[k].filter(x => x.d === 'h').length };
       counts.med = {}; for (const k in MED) counts.med[k] = { e: MED[k].filter(x => x.d === 'e').length, h: MED[k].filter(x => x.d === 'h').length };
       counts.cases = { e: CASES.length, h: 0 };
+      counts.atlas = { e: ATLAS.length, h: 0 };
       return Response.json({ cats: CATS, subs: SUBS, counts, v: CASES_V });
     }
     if (p === '/api/dx' && req.method === 'POST') {

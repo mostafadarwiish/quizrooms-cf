@@ -4,5 +4,6 @@
   "compatibility_date": "2025-01-01",
   "durable_objects": { "bindings": [{ "name": "HUB", "class_name": "Hub" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Hub"] }],
+  "assets": { "directory": "./img", "binding": "ASSETS" },
   "rules": [{ "type": "Text", "globs": ["**/*.txt"], "fallthrough": true }]
 }
