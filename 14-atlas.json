@@ -1080,24 +1080,6 @@
 "multi": false
 },
 {
-"id": "a057",
-"img": "a057-1.jpg",
-"label": "Senile hypermature cataract",
-"near": [
-"Senile nuclear cataract",
-"Anterior lens dislocation",
-"Left leucocoria",
-"Left leukocoria with retinoblastoma"
-],
-"type": "dx",
-"imgs": [
-"a057-1.jpg",
-"a057-2.jpg"
-],
-"grp": "cataract",
-"multi": true
-},
-{
 "id": "a058",
 "img": "a058.jpg",
 "label": "Central retinal vein occlusion",
