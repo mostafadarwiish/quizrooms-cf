@@ -488,9 +488,13 @@ function aPick(k) {
   });
   aReveal(ok, false, k);
 }
-AE('a-in').addEventListener('focus', () => {
-  setTimeout(() => { try { AE('a-in').scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) {} }, 350);
-});
+const aKeepField = () => {
+  const i = AE('a-in');
+  if (!i || AE('a-form').classList.contains('hidden')) return;
+  setTimeout(() => { try { i.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) {} }, 120);
+};
+AE('a-in').addEventListener('focus', aKeepField);
+if (window.visualViewport) { window.visualViewport.addEventListener('resize', aKeepField); }
 AE('a-form').onsubmit = e => {
   e.preventDefault();
   if (AS.answered) return;
