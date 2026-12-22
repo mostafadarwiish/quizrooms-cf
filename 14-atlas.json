@@ -3550,5 +3550,71 @@
   ],
   "sib": [],
   "h": "79ecd67ad9d898ed"
+ },
+ {
+  "id": "a155",
+  "img": "a155.jpg",
+  "label": "Subconjunctival haemorrhage from ocular trauma",
+  "type": "sign",
+  "fam": "subconj",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "subconj",
+  "near": [
+   "Subconjunctival haemorrhage from base-of-skull fracture",
+   "Subconjunctival petechial haemorrhage",
+   "Conjunctival laceration"
+  ],
+  "nearEasy": [
+   "Subconjunctival haemorrhage from base-of-skull fracture",
+   "Subconjunctival petechial haemorrhage",
+   "Conjunctival laceration"
+  ],
+  "sib": [],
+  "h": "09262373361e2cf0"
+ },
+ {
+  "id": "a156",
+  "img": "a156.jpg",
+  "label": "Subconjunctival haemorrhage from base-of-skull fracture",
+  "type": "sign",
+  "fam": "subconj",
+  "chap": "conj",
+  "zone": "conj",
+  "grp": "subconj",
+  "near": [
+   "Subconjunctival haemorrhage from ocular trauma",
+   "Subconjunctival petechial haemorrhage",
+   "Symblepharon"
+  ],
+  "nearEasy": [
+   "Subconjunctival haemorrhage from ocular trauma",
+   "Subconjunctival petechial haemorrhage",
+   "Symblepharon"
+  ],
+  "sib": [],
+  "h": "c4b0286d6191c2e6"
+ },
+ {
+  "id": "a157",
+  "img": "a157.jpg",
+  "label": "Horner's syndrome",
+  "type": "dx",
+  "fam": "horner",
+  "chap": "lid",
+  "zone": "lid",
+  "grp": "horner",
+  "near": [
+   "Senile ptosis",
+   "Congenital ptosis",
+   "Pseudo ptosis"
+  ],
+  "nearEasy": [
+   "Senile ptosis",
+   "Congenital ptosis",
+   "Pseudo ptosis"
+  ],
+  "sib": [],
+  "h": "f0e0b0b0e9ccccc4"
  }
 ]
