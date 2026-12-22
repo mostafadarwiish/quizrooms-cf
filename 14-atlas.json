@@ -366,8 +366,8 @@
   "label": "Laser peripheral iridotomy",
   "near": [
    "Sector Iridectomy",
-   "Argon laser trabeculoplasty",
-   "Trabeculectomy"
+   "Trabeculectomy",
+   "Argon laser trabeculoplasty"
   ],
   "type": "proc",
   "grp": "p-laser",
@@ -377,8 +377,8 @@
   "zone": "anterior",
   "nearEasy": [
    "Sector Iridectomy",
-   "Argon laser trabeculoplasty",
-   "Trabeculectomy"
+   "Trabeculectomy",
+   "Argon laser trabeculoplasty"
   ],
   "sib": [],
   "h": "581f7174756b331f"
@@ -389,8 +389,8 @@
   "label": "Sector Iridectomy",
   "near": [
    "Laser peripheral iridotomy",
-   "Argon laser trabeculoplasty",
-   "Trabeculectomy"
+   "Trabeculectomy",
+   "Argon laser trabeculoplasty"
   ],
   "type": "proc",
   "grp": "p-surg",
@@ -400,8 +400,8 @@
   "zone": "anterior",
   "nearEasy": [
    "Laser peripheral iridotomy",
-   "Argon laser trabeculoplasty",
-   "Trabeculectomy"
+   "Trabeculectomy",
+   "Argon laser trabeculoplasty"
   ],
   "sib": [],
   "h": "9f37333111131306"
@@ -1488,8 +1488,8 @@
   "label": "Schirmer’s test",
   "near": [
    "Regurgitation test",
-   "Syringing test",
-   "Dacryocystography"
+   "Dacryocystography",
+   "Chronic Dacryocystitis"
   ],
   "type": "inv",
   "grp": "schirmer",
@@ -1499,8 +1499,8 @@
   "zone": "adnexa",
   "nearEasy": [
    "Regurgitation test",
-   "Syringing test",
-   "Dacryocystography"
+   "Dacryocystography",
+   "Chronic Dacryocystitis"
   ],
   "sib": [],
   "h": "0f073d2b2369692b"
@@ -1837,8 +1837,8 @@
   "label": "Regurgitation test",
   "near": [
    "Schirmer’s test",
-   "Syringing test",
-   "Dacryocystography"
+   "Dacryocystography",
+   "Canaliculitis"
   ],
   "type": "inv",
   "imgs": [
@@ -1852,8 +1852,8 @@
   "zone": "adnexa",
   "nearEasy": [
    "Schirmer’s test",
-   "Syringing test",
-   "Dacryocystography"
+   "Dacryocystography",
+   "Canaliculitis"
   ],
   "sib": [],
   "h": "cf0ff1f446c79b9b"
@@ -2227,13 +2227,11 @@
   "zone": "conj",
   "grp": "conj",
   "near": [
-   "Conjunctival follicles",
    "Acute allergic Conjunctivitis",
    "Ophthalmia Neonatorum",
    "Inclusion Conjunctivitis"
   ],
   "nearEasy": [
-   "Conjunctival follicles",
    "Acute allergic Conjunctivitis",
    "Ophthalmia Neonatorum",
    "Inclusion Conjunctivitis"
@@ -2253,14 +2251,12 @@
   "near": [
    "Conjunctival laceration",
    "Angular Conjunctivitis",
-   "Bitot's spots",
-   "Conjunctival follicles"
+   "Bitot's spots"
   ],
   "nearEasy": [
    "Conjunctival laceration",
    "Angular Conjunctivitis",
-   "Bitot's spots",
-   "Conjunctival follicles"
+   "Bitot's spots"
   ],
   "sib": [],
   "h": "236944f0b43e71db"
@@ -2276,13 +2272,11 @@
   "grp": "conj",
   "near": [
    "Acute allergic Conjunctivitis",
-   "Conjunctival follicles",
    "Bitot's spots",
    "Subconjunctival petechial haemorrhage"
   ],
   "nearEasy": [
    "Acute allergic Conjunctivitis",
-   "Conjunctival follicles",
    "Bitot's spots",
    "Subconjunctival petechial haemorrhage"
   ],
@@ -2301,14 +2295,12 @@
   "near": [
    "Membranous Conjunctivitis",
    "Symblepharon",
-   "Conjunctival Xerosis",
-   "Rose bengal staining of conjunctiva"
+   "Conjunctival Xerosis"
   ],
   "nearEasy": [
    "Membranous Conjunctivitis",
    "Symblepharon",
-   "Conjunctival Xerosis",
-   "Rose bengal staining of conjunctiva"
+   "Conjunctival Xerosis"
   ],
   "sib": [],
   "h": "8e0e0c1c1c1c0e0e"
@@ -2338,30 +2330,6 @@
   "h": "3f3e7e7861713f3e"
  },
  {
-  "id": "a087",
-  "img": "a087.jpg",
-  "label": "Post-traumatic iris prolapse",
-  "type": "sign",
-  "fam": "iristrauma",
-  "chap": "uvea",
-  "zone": "uvea",
-  "grp": "iristrauma",
-  "near": [
-   "Coronary cataract",
-   "Traumatic rosette-shaped cataract",
-   "Iris sphincter tears",
-   "Traumatic hyphema"
-  ],
-  "nearEasy": [
-   "Coronary cataract",
-   "Traumatic rosette-shaped cataract",
-   "Iris sphincter tears",
-   "Traumatic hyphema"
-  ],
-  "sib": [],
-  "h": "67010707060687c7"
- },
- {
   "id": "a088",
   "img": "a088.jpg",
   "label": "Granulomatous uveitis",
@@ -2386,30 +2354,6 @@
   "h": "357175f1b2b27549"
  },
  {
-  "id": "a089",
-  "img": "a089.jpg",
-  "label": "Conjunctival follicles",
-  "type": "sign",
-  "fam": "follicles",
-  "chap": "conj",
-  "zone": "conj",
-  "grp": "follicles",
-  "near": [
-   "Membranous Conjunctivitis",
-   "Conjunctival Xerosis",
-   "Bitot's spots",
-   "Subconjunctival petechial haemorrhage"
-  ],
-  "nearEasy": [
-   "Membranous Conjunctivitis",
-   "Conjunctival Xerosis",
-   "Bitot's spots",
-   "Subconjunctival petechial haemorrhage"
-  ],
-  "sib": [],
-  "h": "0785050d0d0b0b0b"
- },
- {
   "id": "a090",
   "img": "a090.jpg",
   "label": "Intumescent cataract with phacomorphic glaucoma",
@@ -2430,28 +2374,6 @@
   ],
   "sib": [],
   "h": "32089496968c4101"
- },
- {
-  "id": "a091",
-  "img": "a091.jpg",
-  "label": "Peripheral Iridectomy",
-  "type": "proc",
-  "fam": "p-surg",
-  "chap": "proc",
-  "zone": "proc",
-  "grp": "p-surg",
-  "near": [
-   "Laser peripheral iridotomy",
-   "Sector Iridectomy",
-   "Trabeculectomy"
-  ],
-  "nearEasy": [
-   "Laser peripheral iridotomy",
-   "Sector Iridectomy",
-   "Trabeculectomy"
-  ],
-  "sib": [],
-  "h": "0e33336969793317"
  },
  {
   "id": "a092",
@@ -2775,13 +2697,11 @@
   "near": [
    "Angular Conjunctivitis",
    "Subconjunctival petechial haemorrhage",
-   "Conjunctival follicles",
    "Symblepharon"
   ],
   "nearEasy": [
    "Angular Conjunctivitis",
    "Subconjunctival petechial haemorrhage",
-   "Conjunctival follicles",
    "Symblepharon"
   ],
   "sib": [],
@@ -2798,13 +2718,11 @@
   "grp": "orbittrauma",
   "near": [
    "Carotid-cavernous fistula",
-   "Inactive thyroid eye disease",
    "Active thyroid eye disease",
    "Panophthalmitis"
   ],
   "nearEasy": [
    "Carotid-cavernous fistula",
-   "Inactive thyroid eye disease",
    "Active thyroid eye disease",
    "Panophthalmitis"
   ],
@@ -3053,12 +2971,12 @@
   "near": [
    "Schirmer’s test",
    "Regurgitation test",
-   "Syringing test"
+   "Acute dacryocystitis"
   ],
   "nearEasy": [
    "Schirmer’s test",
    "Regurgitation test",
-   "Syringing test"
+   "Acute dacryocystitis"
   ],
   "sib": [],
   "h": "8e8cf1b2b2ba8e0e"
@@ -3073,13 +2991,13 @@
   "zone": "squint",
   "grp": "squint",
   "near": [
-   "Congenital Esotropia",
    "Right sixth nerve palsy",
+   "Left oculomotor nerve palsy",
    "Epicanthus causing pseudo-convergent squint"
   ],
   "nearEasy": [
-   "Congenital Esotropia",
    "Right sixth nerve palsy",
+   "Left oculomotor nerve palsy",
    "Epicanthus causing pseudo-convergent squint"
   ],
   "sib": [],
@@ -3097,12 +3015,12 @@
   "near": [
    "Left oculomotor nerve palsy",
    "Accommodative esotropia corrected by glasses",
-   "Congenital Esotropia"
+   "Epicanthus causing pseudo-convergent squint"
   ],
   "nearEasy": [
    "Left oculomotor nerve palsy",
    "Accommodative esotropia corrected by glasses",
-   "Congenital Esotropia"
+   "Epicanthus causing pseudo-convergent squint"
   ],
   "sib": [],
   "h": "170d0f2b4e4e1632"
@@ -3119,12 +3037,12 @@
   "near": [
    "Right sixth nerve palsy",
    "Accommodative esotropia corrected by glasses",
-   "Congenital Esotropia"
+   "Epicanthus causing pseudo-convergent squint"
   ],
   "nearEasy": [
    "Right sixth nerve palsy",
    "Accommodative esotropia corrected by glasses",
-   "Congenital Esotropia"
+   "Epicanthus causing pseudo-convergent squint"
   ],
   "sib": [],
   "h": "0b6b0b8b9e9e0f0b"
@@ -3381,13 +3299,11 @@
   "near": [
    "Cavernous sinus thrombosis",
    "Orbital cellulitis",
-   "Inactive thyroid eye disease",
    "Endophthalmitis"
   ],
   "nearEasy": [
    "Cavernous sinus thrombosis",
    "Orbital cellulitis",
-   "Inactive thyroid eye disease",
    "Endophthalmitis"
   ],
   "sib": [],
@@ -3403,13 +3319,11 @@
   "zone": "orbit",
   "grp": "orbitvasc",
   "near": [
-   "Inactive thyroid eye disease",
    "Panophthalmitis",
    "Blow-out fracture with ecchymosis",
    "Cavernous sinus thrombosis"
   ],
   "nearEasy": [
-   "Inactive thyroid eye disease",
    "Panophthalmitis",
    "Blow-out fracture with ecchymosis",
    "Cavernous sinus thrombosis"
@@ -3452,64 +3366,16 @@
   "grp": "orbitthyroid",
   "near": [
    "Left traumatic proptosis",
-   "Inactive thyroid eye disease",
    "Orbital cellulitis",
    "Panophthalmitis"
   ],
   "nearEasy": [
    "Left traumatic proptosis",
-   "Inactive thyroid eye disease",
    "Orbital cellulitis",
    "Panophthalmitis"
   ],
   "sib": [],
   "h": "07076c0c8e8b1b89"
- },
- {
-  "id": "a138",
-  "img": "a138.jpg",
-  "label": "Inactive thyroid eye disease",
-  "type": "dx",
-  "fam": "orbitthyroid",
-  "chap": "orbit",
-  "zone": "orbit",
-  "grp": "orbitthyroid",
-  "near": [
-   "Active thyroid eye disease",
-   "Left traumatic proptosis",
-   "Orbital cellulitis",
-   "Panophthalmitis"
-  ],
-  "nearEasy": [
-   "Active thyroid eye disease",
-   "Left traumatic proptosis",
-   "Orbital cellulitis",
-   "Panophthalmitis"
-  ],
-  "sib": [],
-  "h": "0f0d0d0f17332929"
- },
- {
-  "id": "a139",
-  "img": "a139.jpg",
-  "label": "Rose bengal staining of conjunctiva",
-  "type": "inv",
-  "fam": "stain",
-  "chap": "conj",
-  "zone": "conj",
-  "grp": "stain",
-  "near": [
-   "Fluorescein staining of cornea",
-   "Schirmer’s test",
-   "Fluorescein angiography in CRVO"
-  ],
-  "nearEasy": [
-   "Fluorescein staining of cornea",
-   "Schirmer’s test",
-   "Fluorescein angiography in CRVO"
-  ],
-  "sib": [],
-  "h": "9b3333594b430713"
  },
  {
   "id": "a140",
@@ -3521,14 +3387,14 @@
   "zone": "cornea",
   "grp": "stain",
   "near": [
-   "Rose bengal staining of conjunctiva",
    "Blood Staining of Cornea",
-   "Corneal foreign body"
+   "Corneal foreign body",
+   "Corneal Xerosis"
   ],
   "nearEasy": [
-   "Rose bengal staining of conjunctiva",
    "Blood Staining of Cornea",
-   "Corneal foreign body"
+   "Corneal foreign body",
+   "Corneal Xerosis"
   ],
   "sib": [],
   "h": "8e364ececece6b0e"
@@ -3676,13 +3542,13 @@
   "grp": "aacg",
   "near": [
    "Absolute glaucoma",
-   "Rubeosis iridis with neovascular glaucoma",
-   "Primary congenital glaucoma"
+   "Primary congenital glaucoma",
+   "Rubeosis iridis with neovascular glaucoma"
   ],
   "nearEasy": [
    "Absolute glaucoma",
-   "Rubeosis iridis with neovascular glaucoma",
-   "Primary congenital glaucoma"
+   "Primary congenital glaucoma",
+   "Rubeosis iridis with neovascular glaucoma"
   ],
   "sib": [],
   "h": "0e3773d1dd696173"
@@ -3698,13 +3564,13 @@
   "grp": "absolute",
   "near": [
    "Acute closed-angle glaucoma",
-   "Rubeosis iridis with neovascular glaucoma",
-   "Primary congenital glaucoma"
+   "Primary congenital glaucoma",
+   "Rubeosis iridis with neovascular glaucoma"
   ],
   "nearEasy": [
    "Acute closed-angle glaucoma",
-   "Rubeosis iridis with neovascular glaucoma",
-   "Primary congenital glaucoma"
+   "Primary congenital glaucoma",
+   "Rubeosis iridis with neovascular glaucoma"
   ],
   "sib": [],
   "h": "346c6e5e3e369f9b"
