@@ -458,8 +458,10 @@ function aStep() {
       [...AE('a-opts').querySelectorAll('.aopt')].forEach(b => b.onclick = () => aPick(+b.dataset.k));
     } else {
       AE('a-form').classList.remove('hidden');
+      AE('a-in').disabled = false;
+      AE('a-check').disabled = false;
       AE('a-in').value = '';
-      setTimeout(() => { try { AE('a-in').focus(); } catch (e) {} }, 60);
+      setTimeout(() => { try { AE('a-in').focus({ preventScroll: true }); } catch (e) {} }, 60);
     }
   } else {
     const q = st.q;
@@ -481,6 +483,9 @@ function aPick(k) {
   });
   aReveal(ok, false, k);
 }
+AE('a-in').addEventListener('focus', () => {
+  setTimeout(() => { try { AE('a-in').scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) {} }, 350);
+});
 AE('a-form').onsubmit = e => {
   e.preventDefault();
   if (AS.answered) return;
