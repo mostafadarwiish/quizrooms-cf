@@ -71,7 +71,7 @@
 "Necrotizing scleritis",
 "Rubeosis iridis with neovascular glaucoma",
 "Photophthalmia",
-"Senile nuclear cataract"
+"Keratic precipitates"
 ],
 "type": "dx",
 "grp": "conj",
@@ -105,11 +105,11 @@
 }
 ],
 "near": [
-"Rubeosis iridis with neovascular glaucoma",
 "Keratomalacia",
 "Nodular Scleritis",
-"Corneal Rupture",
-"Senile nuclear cataract"
+"Rubeosis iridis with neovascular glaucoma",
+"Photophthalmia",
+"Keratic precipitates"
 ],
 "type": "dx",
 "grp": "conj",
@@ -146,8 +146,8 @@
 "Diffuse scleritis",
 "Photophthalmia",
 "Exposure keratopathy",
-"Senile nuclear cataract",
-"Corneal Rupture"
+"Keratic precipitates",
+"Rubeosis iridis"
 ],
 "type": "dx",
 "grp": "conj",
@@ -209,8 +209,8 @@
 "Corneal Rupture",
 "Nodular Scleritis",
 "Primary congenital glaucoma",
-"Senile nuclear cataract",
-"Scleromalacia perforans"
+"Keratic precipitates",
+"Photophthalmia"
 ],
 "type": "dx",
 "grp": "conj",
@@ -248,7 +248,7 @@
 "Scleral Rupture",
 "Diffuse scleritis",
 "Exposure keratopathy",
-"Senile nuclear cataract"
+"Keratic precipitates"
 ],
 "type": "dx",
 "grp": "conj",
@@ -334,9 +334,9 @@
 "near": [
 "Senile nuclear cataract",
 "Viral Conjunctivitis",
-"Scleral Rupture",
-"Nodular Scleritis",
-"Neuropathic keratopathy"
+"Neuropathic keratopathy",
+"Keratic precipitates",
+"Anterior lens dislocation"
 ],
 "type": "dx",
 "grp": "glaucoma",
@@ -358,10 +358,10 @@
 "label": "Laser peripheral iridotomy",
 "near": [
 "Sector Iridectomy",
-"Ophthalmia Neonatorum",
-"Keratomalacia",
-"Subconjunctival petechial haemorrhage",
-"Pannus with Herbert's pits"
+"Schirmer’s test",
+"Regurgitation test",
+"Fluorescein angiography in CRVO",
+"Keratic precipitates"
 ],
 "type": "proc",
 "grp": "p-laser",
@@ -383,10 +383,10 @@
 "label": "Sector Iridectomy",
 "near": [
 "Laser peripheral iridotomy",
-"Viral Conjunctivitis",
-"Diffuse scleritis",
+"Regurgitation test",
+"Schirmer’s test",
 "Irido-dialysis",
-"Central Corneal Nebula"
+"Fluorescein angiography in CRVO"
 ],
 "type": "proc",
 "grp": "p-surg",
@@ -421,10 +421,9 @@
 ],
 "near": [
 "Orbital cellulitis",
-"Papillitis",
-"Squamous blepharitis",
-"Ophthalmia Neonatorum",
-"Necrotizing scleritis"
+"Shield corneal ulcer",
+"Rubeosis iridis with neovascular glaucoma",
+"Keratic precipitates"
 ],
 "type": "dx",
 "grp": "ophthalmitis",
@@ -459,10 +458,9 @@
 ],
 "near": [
 "Orbital cellulitis",
-"Neuropathic keratopathy",
-"Squamous blepharitis",
-"Lid entropion",
-"Diffuse scleritis"
+"Shield corneal ulcer",
+"Rubeosis iridis with neovascular glaucoma",
+"Keratic precipitates"
 ],
 "type": "dx",
 "grp": "ophthalmitis",
@@ -549,8 +547,8 @@
 "Photophthalmia",
 "Giant papillary conjunctivitis",
 "Necrotizing scleritis",
-"Primary congenital glaucoma",
-"Senile nuclear cataract"
+"Keratic precipitates",
+"Primary congenital glaucoma"
 ],
 "type": "dx",
 "grp": "melt",
@@ -575,7 +573,7 @@
 "Ophthalmia Neonatorum",
 "Diffuse scleritis",
 "Rubeosis iridis with neovascular glaucoma",
-"Senile nuclear cataract"
+"Keratic precipitates"
 ],
 "type": "dx",
 "grp": "melt",
@@ -650,8 +648,8 @@
 "Photophthalmia",
 "Angular Conjunctivitis",
 "Diffuse scleritis",
-"Senile nuclear cataract",
-"Primary congenital glaucoma"
+"Keratic precipitates",
+"Blood Staining of Cornea"
 ],
 "type": "dx",
 "grp": "melt",
@@ -726,7 +724,7 @@
 "Scleral Rupture",
 "Mucopurulent conjunctivitis",
 "Rubeosis iridis with neovascular glaucoma",
-"Senile nuclear cataract"
+"Photophthalmia"
 ],
 "type": "dx",
 "grp": "scleritis",
@@ -762,9 +760,9 @@
 "near": [
 "Scleral Rupture",
 "Scleromalacia perforans",
-"Senile nuclear cataract",
 "Angular Conjunctivitis",
-"Primary congenital glaucoma"
+"Photophthalmia",
+"Rubeosis iridis with neovascular glaucoma"
 ],
 "type": "dx",
 "grp": "scleritis",
@@ -1015,7 +1013,7 @@
 "Diffuse scleritis",
 "Rubeosis iridis with neovascular glaucoma",
 "Purulent Conjunctivitis",
-"Senile nuclear cataract"
+"Keratic precipitates"
 ],
 "type": "dx",
 "grp": "rupture",
@@ -1040,7 +1038,7 @@
 "Rubeosis iridis with neovascular glaucoma",
 "Mucopurulent conjunctivitis",
 "Photophthalmia",
-"Senile nuclear cataract"
+"Keratic precipitates"
 ],
 "type": "dx",
 "grp": "rupture",
@@ -1164,9 +1162,9 @@
 "near": [
 "Photophthalmia",
 "Nodular Scleritis",
-"Senile nuclear cataract",
+"Keratic precipitates",
 "Purulent Conjunctivitis",
-"Primary congenital glaucoma"
+"Blood Staining of Cornea"
 ],
 "type": "dx",
 "grp": "rupture",
@@ -1478,10 +1476,10 @@
 "label": "Schirmer’s test",
 "near": [
 "Regurgitation test",
-"Acute dacryocystitis",
-"Canaliculitis",
-"Chalazion",
-"Lid entropion"
+"Fluorescein angiography in CRVO",
+"Laser peripheral iridotomy",
+"Sector Iridectomy",
+"Canaliculitis"
 ],
 "type": "inv",
 "grp": "schirmer",
@@ -1609,9 +1607,9 @@
 "near": [
 "Scleral Rupture",
 "Scleromalacia perforans",
-"Primary congenital glaucoma",
 "Photophthalmia",
-"Giant papillary conjunctivitis"
+"Giant papillary conjunctivitis",
+"Rubeosis iridis with neovascular glaucoma"
 ],
 "type": "dx",
 "grp": "scleritis",
@@ -1635,8 +1633,8 @@
 "Necrotizing scleritis",
 "Giant papillary conjunctivitis",
 "Rubeosis iridis with neovascular glaucoma",
-"Senile nuclear cataract",
-"Photophthalmia"
+"Photophthalmia",
+"Keratic precipitates"
 ],
 "type": "dx",
 "grp": "melt",
@@ -1658,10 +1656,10 @@
 "label": "Senile nuclear cataract",
 "near": [
 "Primary congenital glaucoma",
-"Ophthalmia Neonatorum",
 "Keratomalacia",
-"Necrotizing scleritis",
-"Scleral Rupture"
+"Anterior lens dislocation",
+"Vossius ring",
+"Heterochromia iridis"
 ],
 "type": "dx",
 "grp": "cataract",
@@ -1720,11 +1718,11 @@
 }
 ],
 "near": [
-"Vitreous Hemorrhage",
-"Retinal breaks & Detachment",
-"Left leukocoria with retinoblastoma",
-"Commotio retinae",
-"Post-papilloedemic optic atrophy"
+"Schirmer’s test",
+"Regurgitation test",
+"Laser peripheral iridotomy",
+"Sector Iridectomy",
+"Vitreous Hemorrhage"
 ],
 "type": "inv",
 "grp": "crvo",
@@ -1748,8 +1746,8 @@
 "Irido-dialysis",
 "Anterior lens dislocation",
 "Heterochromia iridis",
-"Corneal ulcer with a greyish pit",
-"Apical protrusion of Cornea"
+"Keratic precipitates",
+"Nodular Scleritis"
 ],
 "type": "sign",
 "grp": "glaucoma",
@@ -1821,10 +1819,10 @@
 "label": "Regurgitation test",
 "near": [
 "Schirmer’s test",
-"Acute dacryocystitis",
+"Fluorescein angiography in CRVO",
+"Laser peripheral iridotomy",
 "Canaliculitis",
-"Senile Entropion",
-"Squamous blepharitis"
+"Sector Iridectomy"
 ],
 "type": "inv",
 "imgs": [
@@ -2038,10 +2036,10 @@
 "label": "Orbital cellulitis",
 "near": [
 "Panophthalmitis",
-"Viral Conjunctivitis",
-"Rhegmatogenous retinal detachment",
-"Neuropathic keratopathy",
-"Mechanical ptosis"
+"Mechanical ptosis",
+"Acute dacryocystitis",
+"Chalazion",
+"Neuropathic keratopathy"
 ],
 "type": "dx",
 "grp": "orbitcellulitis",
@@ -2143,10 +2141,10 @@
 ],
 "near": [
 "Senile nuclear cataract",
-"Exposure keratopathy",
 "Photophthalmia",
-"Purulent Conjunctivitis",
-"Diffuse scleritis"
+"Apical protrusion of Cornea",
+"Keratomalacia",
+"Keratic precipitates"
 ],
 "type": "dx",
 "imgs": [
