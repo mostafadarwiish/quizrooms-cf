@@ -425,50 +425,55 @@ function aStep() {
   AE('a-opts').innerHTML = '';
   AE('a-form').classList.add('hidden');
   ASTEP = st;
-  if (st.kind === 'dx') {
+  const isDx = st.kind === 'dx';
+  if (isDx) {
     const QT = { dx: ['What is the diagnosis?', 'Write the diagnosis shown in the image.'], sign: ['What sign is shown in the image?', 'Write the sign shown in the image.'], inv: ['What investigation is shown?', 'Write the investigation shown in the image.'], proc: ['What procedure is shown?', 'Write the procedure shown in the image.'] };
     const QTM = { dx: ['What do these images show?', 'Write the diagnosis shown in these images.'], sign: ['What signs are shown in these images?', 'Write the signs shown in these images.'], inv: ['What investigations are shown?', 'Write the investigations shown in these images.'], proc: ['What procedures are shown?', 'Write the procedures shown in these images.'] };
     const qt = (cur.it.multi ? (QTM[cur.it.type] || QTM.dx) : (QT[cur.it.type] || QT.dx));
     AE('a-q').textContent = AS.fmt === 'm' ? qt[0] : qt[1];
-    if (AS.fmt === 'm') {
+  } else {
+    AE('a-q').textContent = st.q.q;
+    st.opts = st.q.opts; st.a = st.q.a;
+  }
+  if (AS.fmt === 'm') {
+    if (isDx) {
       const near = (cur.it.near || []);
-      const grpOf = (label) => { const it = AITEMS.filter(x => x.label === label)[0]; return it ? it.grp : label; };
+      const nearEasy = (cur.it.nearEasy || []);
+      const famOf = (label) => { const it = AITEMS.filter(x => x.label === label)[0]; return it ? (it.fam || it.grp || label) : label; };
       const pool = [];
-      const used = {}; used[cur.it.grp] = 1;
+      const used = {}; used[cur.it.fam || cur.it.grp] = 1;
       const take = (labels) => {
         aShuffle(labels).forEach(l => {
           if (pool.length >= 3) return;
           if (!l || l === cur.it.label || pool.indexOf(l) >= 0) return;
-          const g = grpOf(l);
+          const g = famOf(l);
           if (used[g]) return;
           used[g] = 1; pool.push(l);
         });
       };
       if (AS.lvl === 'h') {
         take(near);
+        if (pool.length < 3) take(AITEMS.filter(x => x.type === cur.it.type && x.chap === cur.it.chap).map(x => x.label));
         if (pool.length < 3) take(AITEMS.filter(x => x.type === cur.it.type).map(x => x.label));
       } else {
-        take(AITEMS.filter(x => x.type !== cur.it.type).map(x => x.label));
+        take(nearEasy);
+        if (pool.length < 3) take(AITEMS.filter(x => x.zone === cur.it.zone).map(x => x.label));
         if (pool.length < 3) take(AITEMS.map(x => x.label));
       }
-      const others = pool;
-      const opts = aShuffle([cur.it.label].concat(others));
+      const opts = aShuffle([cur.it.label].concat(pool));
       st.opts = opts; st.a = opts.indexOf(cur.it.label);
       AE('a-opts').innerHTML = opts.map((o, k) => '<button class="aopt" data-k="' + k + '" dir="ltr">' + aEsc(o) + '</button>').join('');
       [...AE('a-opts').querySelectorAll('.aopt')].forEach(b => b.onclick = () => aPick(+b.dataset.k));
     } else {
-      AE('a-form').classList.remove('hidden');
-      AE('a-in').disabled = false;
-      AE('a-check').disabled = false;
-      AE('a-in').value = '';
-      setTimeout(() => { try { AE('a-in').focus({ preventScroll: true }); } catch (e) {} }, 60);
+      AE('a-opts').innerHTML = st.opts.map((o, k) => '<button class="aopt" data-k="' + k + '" dir="ltr">' + aEsc(o) + '</button>').join('');
+      [...AE('a-opts').querySelectorAll('.aopt')].forEach(b => b.onclick = () => aPick(+b.dataset.k));
     }
   } else {
-    const q = st.q;
-    AE('a-q').textContent = q.q;
-    st.opts = q.opts; st.a = q.a;
-    AE('a-opts').innerHTML = q.opts.map((o, k) => '<button class="aopt" data-k="' + k + '" dir="ltr">' + aEsc(o) + '</button>').join('');
-    [...AE('a-opts').querySelectorAll('.aopt')].forEach(b => b.onclick = () => aPick(+b.dataset.k));
+    AE('a-form').classList.remove('hidden');
+    AE('a-in').disabled = false;
+    AE('a-check').disabled = false;
+    AE('a-in').value = '';
+    setTimeout(() => { try { AE('a-in').focus({ preventScroll: true }); } catch (e) {} }, 60);
   }
   aStartTimer();
 }
@@ -491,8 +496,9 @@ AE('a-form').onsubmit = e => {
   if (AS.answered) return;
   const v = AE('a-in').value.trim();
   if (v.length < 2) { toast('اكتب التشخيص الأول'); return; }
-  const cur = AS.list[AS.i];
-  const ok = aMatch(v, cur.it.label);
+  const cur = AS.list[AS.i], st = ASTEP;
+  const expected = (st && st.kind === 'dx') ? cur.it.label : (st && st.opts ? st.opts[st.a] : cur.it.label);
+  const ok = aMatch(v, expected);
   AE('a-in').disabled = true;
   AE('a-check').disabled = true;
   aReveal(ok, false);
