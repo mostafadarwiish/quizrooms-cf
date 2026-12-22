@@ -155,3 +155,6 @@ details summary{font-weight:800;cursor:pointer}
 
 .aimgwrap img.a-pending{opacity:0}
 .aimgwrap{min-height:170px}
+
+.aimgwrap{grid-auto-flow:row;gap:6px}
+#a-img2{max-height:44vh}

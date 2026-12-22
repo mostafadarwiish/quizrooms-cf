@@ -906,7 +906,7 @@
 },
 {
 "id": "a053",
-"img": "a053.jpg",
+"img": "a053-1.jpg",
 "label": "Keratic precipitates",
 "qs": [
 {
@@ -927,7 +927,11 @@
 "Hypopyon",
 "Blood Staining of Cornea"
 ],
-"type": "sign"
+"type": "sign",
+"imgs": [
+"a053-1.jpg",
+"a053-2.jpg"
+]
 },
 {
 "id": "a054",
@@ -1060,7 +1064,7 @@
 },
 {
 "id": "a064",
-"img": "a064.jpg",
+"img": "a064-1.jpg",
 "label": "Regurgitation test",
 "near": [
 "Schirmer’s test",
@@ -1068,7 +1072,11 @@
 "Gonioscopy",
 "Visual field testing"
 ],
-"type": "inv"
+"type": "inv",
+"imgs": [
+"a064-1.jpg",
+"a064-2.jpg"
+]
 },
 {
 "id": "a065",
@@ -1225,18 +1233,22 @@
 },
 {
 "id": "a075",
-"img": "a075.jpg",
+"img": "a075-1.jpg",
 "label": "Left leukocoria with retinoblastoma",
 "near": [
 "Vitreous Hemorrhage",
 "Senile hypermature cataract",
 "Retinal breaks & Detachment"
 ],
-"type": "dx"
+"type": "dx",
+"imgs": [
+"a075-1.jpg",
+"a075-2.jpg"
+]
 },
 {
 "id": "a076",
-"img": "a076.jpg",
+"img": "a076-1.jpg",
 "label": "Primary congenital glaucoma",
 "qs": [
 {
@@ -1257,6 +1269,10 @@
 "Anterior lens dislocation",
 "Laser peripheral iridotomy"
 ],
-"type": "dx"
+"type": "dx",
+"imgs": [
+"a076-1.jpg",
+"a076-2.jpg"
+]
 }
 ]

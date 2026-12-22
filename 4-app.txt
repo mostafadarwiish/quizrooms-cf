@@ -376,15 +376,22 @@ function aItem() {
   const cur = AS.list[AS.i];
   AE('a-prog').textContent = 'صورة ' + arA(AS.i + 1) + ' من ' + arA(AS.list.length);
   AE('a-score').textContent = arA(AS.score);
-  const img = AE('a-img');
   const qid = cur.it.id;
-  img.dataset.qid = qid;
-  img.alt = '';
-  img.classList.add('a-pending');
-  img.onload = () => { if (img.dataset.qid === qid) img.classList.remove('a-pending'); };
-  img.onerror = () => { if (img.dataset.qid === qid) img.classList.remove('a-pending'); };
-  img.src = '/' + cur.it.img;
-  if (img.complete && img.naturalWidth) img.classList.remove('a-pending');
+  const list = (cur.it.imgs && cur.it.imgs.length > 1) ? cur.it.imgs : [cur.it.img];
+  const put = (el, src) => {
+    el.dataset.qid = qid;
+    el.alt = '';
+    el.classList.add('a-pending');
+    el.onload = () => { if (el.dataset.qid === qid) el.classList.remove('a-pending'); };
+    el.onerror = () => { if (el.dataset.qid === qid) el.classList.remove('a-pending'); };
+    el.src = '/' + src;
+    if (el.complete && el.naturalWidth) el.classList.remove('a-pending');
+  };
+  const img = AE('a-img');
+  put(img, list[0]);
+  const img2 = AE('a-img2');
+  if (list[1]) { img2.classList.remove('hidden'); put(img2, list[1]); }
+  else { img2.classList.add('hidden'); img2.removeAttribute('src'); img2.dataset.qid = ''; }
   const nx = AS.list[AS.i + 1];
   if (nx) { const pre = new Image(); pre.src = '/' + nx.it.img; }
   aStep();
