@@ -4132,5 +4132,185 @@
   ],
   "sib": [],
   "h": "471968c797880b41"
+ },
+ {
+  "id": "a201",
+  "img": "a201.jpg",
+  "label": "Senile hypermature cataract",
+  "qs": [
+   {
+    "q": "This lens is shrunken, wrinkled and totally opaque, with a milky, calcified appearance. What is it?",
+    "opts": [
+     "Senile hypermature cataract",
+     "Senile intumescent cataract",
+     "Senile incipient cataract",
+     "Posterior polar cataract"
+    ],
+    "a": 0,
+    "exp": "In hypermature cataract the cortex liquefies and the shrunken capsule wrinkles; the lens is completely opaque and calcified."
+   }
+  ],
+  "near": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Total cataract"
+  ],
+  "type": "dx",
+  "grp": "cataract",
+  "multi": false,
+  "fam": "cataract",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Intumescent cataract with phacomorphic glaucoma",
+   "Total cataract"
+  ],
+  "sib": [],
+  "h": "4cce8713868cd070"
+ },
+ {
+  "id": "a202",
+  "img": "a202.jpg",
+  "label": "Posterior capsular opacification",
+  "qs": [
+   {
+    "q": "This is the retroillumination view months after cataract surgery: a wrinkled, semi-opaque membrane sits in the pupillary axis behind the implant. What is it?",
+    "opts": [
+     "Posterior capsular opacification",
+     "Posterior polar cataract",
+     "Anterior capsular phimosis",
+     "Posterior dislocation of the lens"
+    ],
+    "a": 0,
+    "exp": "Proliferating lens epithelial cells opacify the posterior capsule after extracapsular surgery, giving a wrinkled membrane on retroillumination."
+   }
+  ],
+  "near": [
+   "Senile nuclear cataract",
+   "Posterior polar cataract",
+   "Total cataract"
+  ],
+  "type": "dx",
+  "grp": "pco",
+  "multi": false,
+  "fam": "pco",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Senile nuclear cataract",
+   "Posterior polar cataract",
+   "Total cataract"
+  ],
+  "sib": [],
+  "h": "8118c4d6ce6c0c81"
+ },
+ {
+  "id": "a203",
+  "img": "a203.jpg",
+  "label": "Posterior capsular opacification treated by YAG laser capsulotomy",
+  "qs": [
+   {
+    "q": "The same eye after treatment: the central membrane has been cleared, leaving a round opening in the capsule. Which treatment does this?",
+    "opts": [
+     "Neodymium:YAG laser posterior capsulotomy",
+     "Argon laser pan-retinal photocoagulation",
+     "Neodymium:YAG laser peripheral iridotomy",
+     "Surgical capsulorhexis"
+    ],
+    "a": 0,
+    "exp": "A YAG laser punches a central opening in the opacified posterior capsule, restoring the visual axis without surgery."
+   }
+  ],
+  "near": [
+   "Posterior capsular opacification",
+   "Total cataract",
+   "Senile nuclear cataract"
+  ],
+  "type": "proc",
+  "grp": "pco",
+  "multi": false,
+  "fam": "pco",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Posterior capsular opacification",
+   "Total cataract",
+   "Senile nuclear cataract"
+  ],
+  "sib": [],
+  "h": "0e33316d6d33170e"
+ },
+ {
+  "id": "a204",
+  "img": "a204.jpg",
+  "label": "Posterior dislocation of the crystalline lens",
+  "qs": [
+   {
+    "q": "This is a view of the fundus. Where has the crystalline lens gone?",
+    "opts": [
+     "It has dislocated backwards into the vitreous cavity",
+     "It has dislocated forwards into the anterior chamber",
+     "It is in its normal position behind the iris",
+     "It has been removed and the eye is aphakic"
+    ],
+    "a": 0,
+    "exp": "The lens lies in the vitreous cavity, seen against the fundus reflex; anterior dislocation would put it in the anterior chamber."
+   }
+  ],
+  "near": [
+   "Anterior lens dislocation",
+   "Subluxation of lens",
+   "Aphakia"
+  ],
+  "type": "dx",
+  "grp": "lenspos",
+  "multi": false,
+  "fam": "lenspos",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Anterior lens dislocation",
+   "Subluxation of lens",
+   "Total cataract"
+  ],
+  "sib": [],
+  "h": "fae20619894d0f06"
+ },
+ {
+  "id": "a205",
+  "img": "a205.jpg",
+  "label": "Aphakia",
+  "qs": [
+   {
+    "q": "The pupil is black, the anterior chamber is deep and no lens is seen in the pupillary area. What is this?",
+    "opts": [
+     "Aphakia (the crystalline lens is absent)",
+     "Total cataract",
+     "Posterior dislocation of the lens",
+     "Pseudophakia"
+    ],
+    "a": 0,
+    "exp": "With no lens in the pupillary axis the pupil stays black and the anterior chamber is deep; a cataract would be white and a pseudophakia would show an implant reflex."
+   }
+  ],
+  "near": [
+   "Total cataract",
+   "Posterior dislocation of the crystalline lens",
+   "Subluxation of lens"
+  ],
+  "type": "dx",
+  "grp": "aphakia",
+  "multi": false,
+  "fam": "aphakia",
+  "chap": "uvea",
+  "zone": "anterior",
+  "nearEasy": [
+   "Total cataract",
+   "Subluxation of lens",
+   "Senile nuclear cataract"
+  ],
+  "sib": [],
+  "h": "0d46c3e1d1d14143"
  }
 ]
