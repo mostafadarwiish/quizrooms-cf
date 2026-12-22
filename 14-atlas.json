@@ -4223,8 +4223,8 @@
    }
   ],
   "near": [
-   "Neodymium:YAG laser posterior capsulotomy",
    "Argon laser pan-retinal photocoagulation",
+   "Phacoemulsification with intraocular lens implantation",
    "Neodymium:YAG laser peripheral iridotomy"
   ],
   "type": "proc",
@@ -4234,8 +4234,8 @@
   "chap": "uvea",
   "zone": "anterior",
   "nearEasy": [
-   "Neodymium:YAG laser posterior capsulotomy",
    "Argon laser pan-retinal photocoagulation",
+   "Phacoemulsification with intraocular lens implantation",
    "Neodymium:YAG laser peripheral iridotomy"
   ],
   "sib": [],
