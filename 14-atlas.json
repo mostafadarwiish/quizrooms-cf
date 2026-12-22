@@ -29,10 +29,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
-   "Trichiasis",
-   "Epicanthus causing pseudo-convergent squint",
-   "Regurgitation test",
-   "Schirmer’s test"
+   "Chalazion",
+   "Congenital Esotropia",
+   "Congenital ptosis",
+   "Squamous blepharitis"
   ],
   "sib": [],
   "h": "11387064cb8b0919"
@@ -53,10 +53,9 @@
   "chap": "conj",
   "zone": "anterior",
   "nearEasy": [
-   "Ophthalmia Neonatorum",
-   "Mucopurulent conjunctivitis",
-   "Keratomalacia",
-   "Corneal Rupture"
+   "Subconjunctival petechial haemorrhage",
+   "Giant papillary conjunctivitis",
+   "Angular Conjunctivitis"
   ],
   "sib": [],
   "h": "78b9190dcb16391b"
@@ -77,10 +76,9 @@
   "chap": "conj",
   "zone": "anterior",
   "nearEasy": [
-   "Symblepharon",
-   "Subconjunctival petechial haemorrhage",
-   "Corneal ulcer with a greyish pit",
-   "Pannus with Herbert's pits"
+   "Giant papillary conjunctivitis",
+   "Viral Conjunctivitis",
+   "Angular Conjunctivitis"
   ],
   "sib": [
    "Angular Conjunctivitis",
@@ -118,10 +116,9 @@
   "chap": "conj",
   "zone": "anterior",
   "nearEasy": [
-   "Subconjunctival petechial haemorrhage",
-   "Symblepharon",
-   "Sector Iridectomy",
-   "Vossius ring"
+   "Angular Conjunctivitis",
+   "Viral Conjunctivitis",
+   "Subconjunctival petechial haemorrhage"
   ],
   "sib": [
    "Angular Conjunctivitis",
@@ -158,10 +155,9 @@
   "chap": "conj",
   "zone": "anterior",
   "nearEasy": [
-   "Symblepharon",
-   "Subconjunctival petechial haemorrhage",
-   "Shield corneal ulcer",
-   "Laser peripheral iridotomy"
+   "Giant papillary conjunctivitis",
+   "Purulent Conjunctivitis",
+   "Angular Conjunctivitis"
   ],
   "sib": [
    "Angular Conjunctivitis",
@@ -187,10 +183,9 @@
   "chap": "conj",
   "zone": "anterior",
   "nearEasy": [
-   "Purulent Conjunctivitis",
-   "Ophthalmia Neonatorum",
-   "Photophthalmia",
-   "Corneal Rupture"
+   "Symblepharon",
+   "Mucopurulent conjunctivitis",
+   "Angular Conjunctivitis"
   ],
   "sib": [],
   "h": "0307010101010000"
@@ -224,10 +219,9 @@
   "chap": "conj",
   "zone": "anterior",
   "nearEasy": [
-   "Subconjunctival petechial haemorrhage",
-   "Symblepharon",
-   "Apical protrusion of Cornea",
-   "Rubeosis iridis"
+   "Mucopurulent conjunctivitis",
+   "Viral Conjunctivitis",
+   "Giant papillary conjunctivitis"
   ],
   "sib": [
    "Giant papillary conjunctivitis",
@@ -267,10 +261,9 @@
   "chap": "conj",
   "zone": "anterior",
   "nearEasy": [
-   "Symblepharon",
-   "Subconjunctival petechial haemorrhage",
-   "Blood Staining of Cornea",
-   "Apical protrusion of Cornea"
+   "Purulent Conjunctivitis",
+   "Viral Conjunctivitis",
+   "Angular Conjunctivitis"
   ],
   "sib": [
    "Angular Conjunctivitis",
@@ -298,10 +291,10 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Photophthalmia",
-   "Corneal Rupture",
-   "Corneal Laceration",
-   "Purulent Conjunctivitis"
+   "Blood Staining of Cornea",
+   "Keratic precipitates",
+   "Central Corneal Nebula",
+   "Apical protrusion of Cornea"
   ],
   "sib": [],
   "h": "3b1bcffb73773f1e"
@@ -336,10 +329,10 @@
   "chap": "uvea",
   "zone": "anterior",
   "nearEasy": [
-   "Primary congenital glaucoma",
-   "Senile nuclear cataract",
-   "Rubeosis iridis with neovascular glaucoma",
-   "Photophthalmia"
+   "Rubeosis iridis",
+   "Vossius ring",
+   "Irido-dialysis",
+   "Heterochromia iridis"
   ],
   "sib": [],
   "h": "6e7379596963330b"
@@ -360,10 +353,9 @@
   "chap": "uvea",
   "zone": "anterior",
   "nearEasy": [
-   "Irido-dialysis",
-   "Anterior lens dislocation",
-   "Vossius ring",
-   "Heterochromia iridis"
+   "Senile nuclear cataract",
+   "Primary congenital glaucoma",
+   "Anterior lens dislocation"
   ],
   "sib": [],
   "h": "1623637141713333"
@@ -384,10 +376,9 @@
   "chap": "proc",
   "zone": "anterior",
   "nearEasy": [
-   "Senile nuclear cataract",
-   "Dense Corneal Leucoma",
-   "Primary congenital glaucoma",
-   "Scleromalacia perforans"
+   "Sector Iridectomy",
+   "Argon laser trabeculoplasty",
+   "Trabeculectomy"
   ],
   "sib": [],
   "h": "581f7174756b331f"
@@ -408,10 +399,9 @@
   "chap": "proc",
   "zone": "anterior",
   "nearEasy": [
-   "Irido-dialysis",
-   "Photophthalmia",
-   "Rubeosis iridis with neovascular glaucoma",
-   "Giant papillary conjunctivitis"
+   "Laser peripheral iridotomy",
+   "Argon laser trabeculoplasty",
+   "Trabeculectomy"
   ],
   "sib": [],
   "h": "9f37333111131306"
@@ -505,10 +495,10 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Corneal Laceration",
-   "Corneal Rupture",
-   "Photophthalmia",
-   "Angular Conjunctivitis"
+   "Apical protrusion of Cornea",
+   "Keratic precipitates",
+   "Pannus with Herbert's pits",
+   "Blood Staining of Cornea"
   ],
   "sib": [],
   "h": "ce8733191a17bfdf"
@@ -530,10 +520,10 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Keratomalacia",
-   "Neuropathic keratopathy",
-   "Photophthalmia",
-   "Corneal Rupture"
+   "Corneal ulcer with a greyish pit",
+   "Apical protrusion of Cornea",
+   "Shield corneal ulcer",
+   "Central Corneal Nebula"
   ],
   "sib": [
    "Central Corneal Nebula"
@@ -569,10 +559,9 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Blood Staining of Cornea",
-   "Dense Corneal Leucoma",
-   "Keratic precipitates",
-   "Central Corneal Nebula"
+   "Corneal Rupture",
+   "Photophthalmia",
+   "Shield corneal ulcer"
   ],
   "sib": [],
   "h": "3170c8c4456d6933"
@@ -593,10 +582,9 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Apical protrusion of Cornea",
-   "Pannus with Herbert's pits",
-   "Central Corneal Nebula",
-   "Dense Corneal Leucoma"
+   "Corneal Rupture",
+   "Photophthalmia",
+   "Shield corneal ulcer"
   ],
   "sib": [],
   "h": "063230261a0e0c2a"
@@ -630,10 +618,9 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Central Corneal Nebula",
-   "Pannus with Herbert's pits",
-   "Shield corneal ulcer",
-   "Blood Staining of Cornea"
+   "Neuropathic keratopathy",
+   "Exposure keratopathy",
+   "Corneal Laceration"
   ],
   "sib": [],
   "h": "163d5c9e5c793b1e"
@@ -667,10 +654,9 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Apical protrusion of Cornea",
-   "Pannus with Herbert's pits",
-   "Dense Corneal Leucoma",
-   "Keratic precipitates"
+   "Photophthalmia",
+   "Shield corneal ulcer",
+   "Neuropathic keratopathy"
   ],
   "sib": [],
   "h": "591c5c66674f278d"
@@ -692,10 +678,10 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Exposure keratopathy",
-   "Corneal Rupture",
-   "Neuropathic keratopathy",
-   "Corneal Laceration"
+   "Pannus with Herbert's pits",
+   "Keratic precipitates",
+   "Dense Corneal Leucoma",
+   "Apical protrusion of Cornea"
   ],
   "sib": [
    "Dense Corneal Leucoma"
@@ -719,10 +705,10 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Exposure keratopathy",
-   "Photophthalmia",
-   "Corneal Laceration",
-   "Keratomalacia"
+   "Central Corneal Nebula",
+   "Pannus with Herbert's pits",
+   "Shield corneal ulcer",
+   "Dense Corneal Leucoma"
   ],
   "sib": [],
   "h": "c5676163c1436101"
@@ -744,10 +730,10 @@
   "chap": "sclera",
   "zone": "anterior",
   "nearEasy": [
-   "Shield corneal ulcer",
-   "Dense Corneal Leucoma",
-   "Vossius ring",
-   "Rubeosis iridis"
+   "Diffuse scleritis",
+   "Scleromalacia perforans",
+   "Scleral Rupture",
+   "Necrotizing scleritis"
   ],
   "sib": [
    "Diffuse scleritis",
@@ -785,10 +771,10 @@
   "chap": "sclera",
   "zone": "anterior",
   "nearEasy": [
-   "Vossius ring",
-   "Dense Corneal Leucoma",
-   "Anterior lens dislocation",
-   "Central Corneal Nebula"
+   "Scleral Rupture",
+   "Nodular Scleritis",
+   "Scleromalacia perforans",
+   "Diffuse scleritis"
   ],
   "sib": [
    "Diffuse scleritis",
@@ -812,10 +798,9 @@
   "chap": "retina",
   "zone": "posterior",
   "nearEasy": [
-   "Fluorescein angiography in CRVO",
-   "Left leucocoria",
-   "Vitreous Hemorrhage",
-   "Papilledema"
+   "Commotio retinae",
+   "Rhegmatogenous retinal detachment",
+   "Central retinal vein occlusion"
   ],
   "sib": [
    "Central retinal vein occlusion",
@@ -840,10 +825,10 @@
   "chap": "retina",
   "zone": "posterior",
   "nearEasy": [
-   "Vitreous Hemorrhage",
-   "Fluorescein angiography in CRVO",
-   "Left leucocoria",
-   "Papilledema"
+   "Left leukocoria with retinoblastoma",
+   "Central retinal vein occlusion",
+   "Branch Retinal Vein Occlusion",
+   "Commotio retinae"
   ],
   "sib": [],
   "h": "162b6f3b7a3e2e2e"
@@ -865,10 +850,10 @@
   "chap": "retina",
   "zone": "posterior",
   "nearEasy": [
-   "Fluorescein angiography in CRVO",
-   "Vitreous Hemorrhage",
-   "Left leucocoria",
-   "Papilledema"
+   "Central retinal vein occlusion",
+   "Left leukocoria with retinoblastoma",
+   "Commotio retinae",
+   "Branch Retinal Vein Occlusion"
   ],
   "sib": [],
   "h": "ae0e8e8e86261e9a"
@@ -902,10 +887,9 @@
   "chap": "retina",
   "zone": "posterior",
   "nearEasy": [
+   "Central retinal vein occlusion",
    "Tractional Retinal Detachment",
-   "Branch Retinal Vein Occlusion",
-   "Commotio retinae",
-   "Fluorescein angiography in CRVO"
+   "Branch Retinal Vein Occlusion"
   ],
   "sib": [],
   "h": "0e07070f0f1f5f2f"
@@ -939,10 +923,9 @@
   "chap": "optic",
   "zone": "posterior",
   "nearEasy": [
-   "Left leucocoria",
-   "Vitreous Hemorrhage",
-   "Fluorescein angiography in CRVO",
-   "Commotio retinae"
+   "Secondary Optic Atrophy",
+   "Post-papilloedemic optic atrophy",
+   "Central retinal vein occlusion"
   ],
   "sib": [
    "Secondary Optic Atrophy",
@@ -966,10 +949,9 @@
   "chap": "optic",
   "zone": "posterior",
   "nearEasy": [
-   "Left leucocoria",
-   "Fluorescein angiography in CRVO",
-   "Vitreous Hemorrhage",
-   "Tractional Retinal Detachment"
+   "Papillitis",
+   "Commotio retinae",
+   "Central retinal vein occlusion"
   ],
   "sib": [
    "Papillitis",
@@ -993,10 +975,9 @@
   "chap": "optic",
   "zone": "posterior",
   "nearEasy": [
-   "Retinal breaks & Detachment",
-   "Branch Retinal Vein Occlusion",
-   "Central retinal vein occlusion",
-   "Rhegmatogenous retinal detachment"
+   "Secondary Optic Atrophy",
+   "Post-papilloedemic optic atrophy",
+   "Central retinal vein occlusion"
   ],
   "sib": [
    "Secondary Optic Atrophy",
@@ -1021,10 +1002,10 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Exposure keratopathy",
-   "Photophthalmia",
-   "Corneal Laceration",
-   "Keratomalacia"
+   "Pannus with Herbert's pits",
+   "Dense Corneal Leucoma",
+   "Apical protrusion of Cornea",
+   "Shield corneal ulcer"
   ],
   "sib": [],
   "h": "1c06b3795979371f"
@@ -1046,10 +1027,10 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Corneal ulcer with a greyish pit",
-   "Central Corneal Nebula",
-   "Keratic precipitates",
-   "Blood Staining of Cornea"
+   "Neuropathic keratopathy",
+   "Exposure keratopathy",
+   "Photophthalmia",
+   "Keratomalacia"
   ],
   "sib": [
    "Scleral Rupture"
@@ -1072,10 +1053,9 @@
   "chap": "sclera",
   "zone": "anterior",
   "nearEasy": [
-   "Keratic precipitates",
-   "Heterochromia iridis",
-   "Anterior lens dislocation",
-   "Blood Staining of Cornea"
+   "Necrotizing scleritis",
+   "Nodular Scleritis",
+   "Scleromalacia perforans"
   ],
   "sib": [
    "Corneal Laceration",
@@ -1113,10 +1093,10 @@
   "chap": "uvea",
   "zone": "anterior",
   "nearEasy": [
-   "Rubeosis iridis with neovascular glaucoma",
-   "Senile nuclear cataract",
-   "Primary congenital glaucoma",
-   "Angular Conjunctivitis"
+   "Anterior lens dislocation",
+   "Vossius ring",
+   "Rubeosis iridis",
+   "Heterochromia iridis"
   ],
   "sib": [
    "Vossius ring"
@@ -1153,10 +1133,10 @@
   "chap": "uvea",
   "zone": "anterior",
   "nearEasy": [
-   "Primary congenital glaucoma",
-   "Senile nuclear cataract",
-   "Rubeosis iridis with neovascular glaucoma",
-   "Corneal Rupture"
+   "Irido-dialysis",
+   "Anterior lens dislocation",
+   "Heterochromia iridis",
+   "Rubeosis iridis"
   ],
   "sib": [
    "Irido-dialysis"
@@ -1180,10 +1160,10 @@
   "chap": "retina",
   "zone": "posterior",
   "nearEasy": [
-   "Fluorescein angiography in CRVO",
-   "Vitreous Hemorrhage",
-   "Left leucocoria",
-   "Papilledema"
+   "Left leukocoria with retinoblastoma",
+   "Commotio retinae",
+   "Central retinal vein occlusion",
+   "Branch Retinal Vein Occlusion"
   ],
   "sib": [],
   "h": "0f0787878f9f9f87"
@@ -1204,10 +1184,9 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Shield corneal ulcer",
-   "Pannus with Herbert's pits",
-   "Blood Staining of Cornea",
-   "Corneal ulcer with a greyish pit"
+   "Neuropathic keratopathy",
+   "Photophthalmia",
+   "Keratomalacia"
   ],
   "sib": [
    "Scleral Rupture"
@@ -1231,10 +1210,10 @@
   "chap": "uvea",
   "zone": "anterior",
   "nearEasy": [
-   "Senile nuclear cataract",
-   "Primary congenital glaucoma",
-   "Rubeosis iridis with neovascular glaucoma",
-   "Scleral Rupture"
+   "Rubeosis iridis",
+   "Irido-dialysis",
+   "Vossius ring",
+   "Anterior lens dislocation"
   ],
   "sib": [],
   "h": "9f5f2d2b3a1b6b69"
@@ -1269,10 +1248,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
-   "Epicanthus causing pseudo-convergent squint",
-   "Trichiasis",
-   "Regurgitation test",
-   "Schirmer’s test"
+   "Squamous blepharitis",
+   "Senile Ectropion",
+   "Congenital ptosis",
+   "Cicatricial entropion"
   ],
   "sib": [
    "Epicanthus causing pseudo-convergent squint"
@@ -1296,10 +1275,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
-   "Epicanthus causing pseudo-convergent squint",
-   "Trichiasis",
-   "Schirmer’s test",
-   "Regurgitation test"
+   "Senile Ectropion",
+   "Congenital ptosis",
+   "Senile ptosis",
+   "Cicatricial entropion"
   ],
   "sib": [
    "Cicatricial entropion"
@@ -1336,10 +1315,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
-   "Epicanthus causing pseudo-convergent squint",
-   "Trichiasis",
-   "Schirmer’s test",
-   "Regurgitation test"
+   "Senile ptosis",
+   "Lid entropion",
+   "Congenital Esotropia",
+   "Chalazion"
   ],
   "sib": [],
   "h": "f2e6f2f0ece6e4b2"
@@ -1361,10 +1340,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
-   "Trichiasis",
-   "Epicanthus causing pseudo-convergent squint",
-   "Schirmer’s test",
-   "Regurgitation test"
+   "Senile Ectropion",
+   "Chalazion",
+   "Cicatricial entropion",
+   "Mechanical ptosis"
   ],
   "sib": [],
   "h": "0905010101010101"
@@ -1399,10 +1378,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
-   "Trichiasis",
-   "Epicanthus causing pseudo-convergent squint",
-   "Schirmer’s test",
-   "Regurgitation test"
+   "Senile Entropion",
+   "Squamous blepharitis",
+   "Senile ptosis",
+   "Senile Ectropion"
   ],
   "sib": [],
   "h": "8c9c2c2331450503"
@@ -1435,10 +1414,8 @@
   "chap": "lacrimal",
   "zone": "adnexa",
   "nearEasy": [
-   "Schirmer’s test",
-   "Regurgitation test",
-   "Trichiasis",
-   "Epicanthus causing pseudo-convergent squint"
+   "Acute dacryocystitis",
+   "Canaliculitis"
   ],
   "sib": [
    "Acute dacryocystitis"
@@ -1473,10 +1450,8 @@
   "chap": "lacrimal",
   "zone": "adnexa",
   "nearEasy": [
-   "Regurgitation test",
-   "Schirmer’s test",
-   "Trichiasis",
-   "Epicanthus causing pseudo-convergent squint"
+   "Canaliculitis",
+   "Chronic Dacryocystitis"
   ],
   "sib": [
    "Chronic Dacryocystitis"
@@ -1498,10 +1473,8 @@
   "chap": "lacrimal",
   "zone": "adnexa",
   "nearEasy": [
-   "Regurgitation test",
-   "Schirmer’s test",
-   "Trichiasis",
-   "Epicanthus causing pseudo-convergent squint"
+   "Acute dacryocystitis",
+   "Chronic Dacryocystitis"
   ],
   "sib": [
    "Acute dacryocystitis",
@@ -1525,10 +1498,9 @@
   "chap": "lacrimal",
   "zone": "adnexa",
   "nearEasy": [
-   "Chronic Dacryocystitis",
-   "Acute dacryocystitis",
-   "Canaliculitis",
-   "Squamous blepharitis"
+   "Regurgitation test",
+   "Syringing test",
+   "Dacryocystography"
   ],
   "sib": [],
   "h": "0f073d2b2369692b"
@@ -1562,10 +1534,9 @@
   "chap": "conj",
   "zone": "anterior",
   "nearEasy": [
-   "Symblepharon",
-   "Subconjunctival petechial haemorrhage",
-   "Vossius ring",
-   "Anterior lens dislocation"
+   "Angular Conjunctivitis",
+   "Viral Conjunctivitis",
+   "Giant papillary conjunctivitis"
   ],
   "sib": [
    "Angular Conjunctivitis",
@@ -1591,10 +1562,10 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Photophthalmia",
-   "Corneal Rupture",
-   "Neuropathic keratopathy",
-   "Keratomalacia"
+   "Blood Staining of Cornea",
+   "Apical protrusion of Cornea",
+   "Shield corneal ulcer",
+   "Corneal ulcer with a greyish pit"
   ],
   "sib": [],
   "h": "1f1f1f5fddd8b4b2"
@@ -1633,10 +1604,10 @@
   "chap": "cornea",
   "zone": "anterior",
   "nearEasy": [
-   "Keratomalacia",
-   "Neuropathic keratopathy",
-   "Corneal Laceration",
-   "Corneal Rupture"
+   "Shield corneal ulcer",
+   "Pannus with Herbert's pits",
+   "Apical protrusion of Cornea",
+   "Dense Corneal Leucoma"
   ],
   "sib": [],
   "h": "1c270f0707030703"
@@ -1658,10 +1629,10 @@
   "chap": "sclera",
   "zone": "anterior",
   "nearEasy": [
-   "Sector Iridectomy",
-   "Keratic precipitates",
-   "Laser peripheral iridotomy",
-   "Irido-dialysis"
+   "Necrotizing scleritis",
+   "Scleromalacia perforans",
+   "Nodular Scleritis",
+   "Scleral Rupture"
   ],
   "sib": [
    "Necrotizing scleritis",
@@ -1686,10 +1657,10 @@
   "chap": "sclera",
   "zone": "anterior",
   "nearEasy": [
-   "Central Corneal Nebula",
-   "Keratic precipitates",
-   "Apical protrusion of Cornea",
-   "Blood Staining of Cornea"
+   "Necrotizing scleritis",
+   "Scleral Rupture",
+   "Nodular Scleritis",
+   "Diffuse scleritis"
   ],
   "sib": [],
   "h": "0f0b1b57070e4e24"
@@ -1711,10 +1682,10 @@
   "chap": "uvea",
   "zone": "anterior",
   "nearEasy": [
-   "Rubeosis iridis",
-   "Heterochromia iridis",
-   "Vossius ring",
-   "Anterior lens dislocation"
+   "Primary congenital glaucoma",
+   "Rubeosis iridis with neovascular glaucoma",
+   "Anterior lens dislocation",
+   "Vossius ring"
   ],
   "sib": [],
   "h": "3269eccccc69733e"
@@ -1735,10 +1706,9 @@
   "chap": "retina",
   "zone": "posterior",
   "nearEasy": [
-   "Vitreous Hemorrhage",
-   "Fluorescein angiography in CRVO",
-   "Left leucocoria",
-   "Papilledema"
+   "Branch Retinal Vein Occlusion",
+   "Rhegmatogenous retinal detachment",
+   "Left leukocoria with retinoblastoma"
   ],
   "sib": [
    "Branch Retinal Vein Occlusion",
@@ -1775,9 +1745,8 @@
   "chap": "retina",
   "zone": "posterior",
   "nearEasy": [
+   "Vitreous Hemorrhage",
    "Retinal breaks & Detachment",
-   "Rhegmatogenous retinal detachment",
-   "Left leucocoria",
    "Branch Retinal Vein Occlusion"
   ],
   "sib": [
@@ -1803,10 +1772,10 @@
   "chap": "uvea",
   "zone": "anterior",
   "nearEasy": [
-   "Senile nuclear cataract",
-   "Ophthalmia Neonatorum",
-   "Scleromalacia perforans",
-   "Giant papillary conjunctivitis"
+   "Irido-dialysis",
+   "Vossius ring",
+   "Anterior lens dislocation",
+   "Heterochromia iridis"
   ],
   "sib": [],
   "h": "e1c9181c5860b9d9"
@@ -1827,10 +1796,9 @@
   "chap": "optic",
   "zone": "posterior",
   "nearEasy": [
-   "Vitreous Hemorrhage",
-   "Left leucocoria",
-   "Fluorescein angiography in CRVO",
-   "Commotio retinae"
+   "Papillitis",
+   "Commotio retinae",
+   "Central retinal vein occlusion"
   ],
   "sib": [
    "Papillitis",
@@ -1855,10 +1823,10 @@
   "chap": "retina",
   "zone": "posterior",
   "nearEasy": [
-   "Left leucocoria",
-   "Vitreous Hemorrhage",
-   "Fluorescein angiography in CRVO",
-   "Papilledema"
+   "Central retinal vein occlusion",
+   "Tractional Retinal Detachment",
+   "Branch Retinal Vein Occlusion",
+   "Left leukocoria with retinoblastoma"
   ],
   "sib": [],
   "h": "8eb2aaf6b29a9e8e"
@@ -1883,10 +1851,9 @@
   "chap": "lacrimal",
   "zone": "adnexa",
   "nearEasy": [
-   "Canaliculitis",
-   "Chronic Dacryocystitis",
-   "Acute dacryocystitis",
-   "Senile Ectropion"
+   "Schirmer’s test",
+   "Syringing test",
+   "Dacryocystography"
   ],
   "sib": [],
   "h": "cf0ff1f446c79b9b"
@@ -1908,10 +1875,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
-   "Pseudo ptosis",
-   "Chalazion",
+   "Trichiasis",
    "Congenital ptosis",
-   "Senile Entropion"
+   "Congenital Esotropia",
+   "Pseudo ptosis"
   ],
   "sib": [
    "Congenital Esotropia"
@@ -1935,10 +1902,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
-   "Epicanthus causing pseudo-convergent squint",
-   "Trichiasis",
-   "Schirmer’s test",
-   "Regurgitation test"
+   "Cicatricial entropion",
+   "Chalazion",
+   "Congenital Esotropia",
+   "Senile Entropion"
   ],
   "sib": [
    "Mechanical ptosis",
@@ -1977,10 +1944,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
-   "Epicanthus causing pseudo-convergent squint",
-   "Trichiasis",
-   "Schirmer’s test",
-   "Regurgitation test"
+   "Congenital ptosis",
+   "Squamous blepharitis",
+   "Lid entropion",
+   "Chalazion"
   ],
   "sib": [
    "Congenital ptosis",
@@ -2006,10 +1973,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
-   "Epicanthus causing pseudo-convergent squint",
-   "Trichiasis",
-   "Regurgitation test",
-   "Schirmer’s test"
+   "Cicatricial entropion",
+   "Senile Entropion",
+   "Chalazion",
+   "Senile ptosis"
   ],
   "sib": [
    "Congenital ptosis",
@@ -2035,10 +2002,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
-   "Trichiasis",
-   "Epicanthus causing pseudo-convergent squint",
-   "Schirmer’s test",
-   "Regurgitation test"
+   "Senile ptosis",
+   "Senile Entropion",
+   "Chalazion",
+   "Squamous blepharitis"
   ],
   "sib": [
    "Congenital ptosis",
@@ -2064,10 +2031,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
+   "Epicanthus causing pseudo-convergent squint",
+   "Squamous blepharitis",
    "Congenital Esotropia",
-   "Mechanical ptosis",
-   "Cicatricial entropion",
-   "Squamous blepharitis"
+   "Chalazion"
   ],
   "sib": [],
   "h": "0b870d070141600e"
@@ -2089,10 +2056,10 @@
   "chap": "lid",
   "zone": "adnexa",
   "nearEasy": [
-   "Trichiasis",
-   "Epicanthus causing pseudo-convergent squint",
-   "Schirmer’s test",
-   "Regurgitation test"
+   "Congenital ptosis",
+   "Senile ptosis",
+   "Squamous blepharitis",
+   "Senile Entropion"
   ],
   "sib": [
    "Senile Entropion"
@@ -2152,10 +2119,9 @@
   "chap": "retina",
   "zone": "posterior",
   "nearEasy": [
-   "Retinal breaks & Detachment",
-   "Rhegmatogenous retinal detachment",
-   "Branch Retinal Vein Occlusion",
-   "Central retinal vein occlusion"
+   "Vitreous Hemorrhage",
+   "Central retinal vein occlusion",
+   "Commotio retinae"
   ],
   "sib": [],
   "h": "0d0f0d8e8ea6435b"
@@ -2180,10 +2146,9 @@
   "chap": "retina",
   "zone": "posterior",
   "nearEasy": [
-   "Vitreous Hemorrhage",
-   "Fluorescein angiography in CRVO",
-   "Papilledema",
-   "Central retinal vein occlusion"
+   "Branch Retinal Vein Occlusion",
+   "Rhegmatogenous retinal detachment",
+   "Commotio retinae"
   ],
   "sib": [],
   "h": "797b3b3930130359"
@@ -2221,10 +2186,9 @@
   "chap": "uvea",
   "zone": "anterior",
   "nearEasy": [
-   "Anterior lens dislocation",
-   "Heterochromia iridis",
-   "Irido-dialysis",
-   "Vossius ring"
+   "Senile nuclear cataract",
+   "Rubeosis iridis",
+   "Anterior lens dislocation"
   ],
   "sib": [],
   "h": "2d0c0e4c4c460713"

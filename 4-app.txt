@@ -481,7 +481,7 @@ function aStep() {
         if (pool.length < 2) take(AITEMS.filter(x => x.type === cur.it.type && x.chap === cur.it.chap).map(x => x.label), 3);
         if (pool.length < 2) take(AITEMS.filter(x => x.type === cur.it.type).map(x => x.label), 3);
       } else {
-        take(nearEasy, 3);
+        take(nearEasy, 3, true);
         if (pool.length < 2) take(AITEMS.filter(x => x.zone === cur.it.zone).map(x => x.label), 3);
       }
       if (pool.length < 2) take(AITEMS.map(x => x.label), 3);
