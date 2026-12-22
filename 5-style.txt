@@ -124,8 +124,8 @@ details summary{font-weight:800;cursor:pointer}
 .seg.as{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;margin-top:6px}
 .seg.as button{width:100%;padding:9px 4px;font-size:14px;white-space:nowrap}
 #btn-atlas{width:100%;margin-top:10px}
-.aimgwrap{position:relative;background:#f1f3f6;border-radius:16px;overflow:hidden;display:grid;place-items:center;margin:8px 0 10px}
-.aimgwrap img{display:block;width:100%;max-height:44vh;object-fit:contain}
+.aimgwrap{position:relative;background:#f1f3f6;border-radius:16px;overflow:hidden;display:grid;place-items:center;margin:8px 0 10px;padding:6px}
+.aimgwrap img{display:block;width:auto;height:auto;max-width:100%;max-height:58vh;object-fit:contain;object-position:center}
 .azoom{position:absolute;inset-inline-start:8px;top:8px;width:34px;height:34px;padding:0;display:grid;place-items:center;background:rgba(255,255,255,.92);border:1px solid #e6e8ec;border-radius:10px;font-size:16px;line-height:1;color:#374151}
 .aqtext{font-size:16px;font-weight:700;line-height:1.4;margin:0 0 10px}
 .aopts{display:grid;gap:8px;margin-bottom:10px}
@@ -149,7 +149,7 @@ details summary{font-weight:800;cursor:pointer}
 .awrong li{display:flex;flex-direction:column;gap:2px;padding:7px 0;border-bottom:1px solid #f0f1f4}
 #a-zoom{position:fixed;inset:0;z-index:60;background:#0b0d12;display:grid;place-items:center;padding:10px}
 #a-zoom.hidden{display:none}
-#a-zoom img{max-width:100%;max-height:92vh;object-fit:contain}
+#a-zoom img{max-width:100%;max-height:92vh;width:auto;height:auto;object-fit:contain;object-position:center}
 
 #a-dbox .lbl:first-child,#a-tbox .lbl:first-child{margin-top:16px}
 
