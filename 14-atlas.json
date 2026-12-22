@@ -338,7 +338,7 @@
   "near": [
    "Rubeosis iridis",
    "Vossius ring",
-   "Funnel-shaped pupil"
+   "Ring synechiae & complicated cataract"
   ],
   "type": "dx",
   "grp": "glaucoma",
@@ -349,7 +349,7 @@
   "nearEasy": [
    "Rubeosis iridis",
    "Vossius ring",
-   "Funnel-shaped pupil"
+   "Ring synechiae & complicated cataract"
   ],
   "sib": [],
   "h": "1623637141713333"
@@ -563,7 +563,7 @@
   "near": [
    "Shield corneal ulcer",
    "Apical protrusion of Cornea",
-   "Mutton's sign"
+   "Munson's sign"
   ],
   "type": "dx",
   "grp": "melt",
@@ -574,7 +574,7 @@
   "nearEasy": [
    "Shield corneal ulcer",
    "Apical protrusion of Cornea",
-   "Mutton's sign"
+   "Munson's sign"
   ],
   "sib": [],
   "h": "063230261a0e0c2a"
@@ -2414,12 +2414,12 @@
   "grp": "ectasia",
   "near": [
    "Corneal foreign body",
-   "Apical protrusion of Cornea",
+   "Keratic precipitates",
    "Shield corneal ulcer"
   ],
   "nearEasy": [
    "Corneal foreign body",
-   "Apical protrusion of Cornea",
+   "Keratic precipitates",
    "Shield corneal ulcer"
   ],
   "sib": [],
@@ -2612,12 +2612,12 @@
   "grp": "fb",
   "near": [
    "Shield corneal ulcer",
-   "Mutton's sign",
+   "Munson's sign",
    "Keratic precipitates"
   ],
   "nearEasy": [
    "Shield corneal ulcer",
-   "Mutton's sign",
+   "Munson's sign",
    "Keratic precipitates"
   ],
   "sib": [],
@@ -3879,12 +3879,12 @@
   "zone": "uvea",
   "grp": "synechiae",
   "near": [
-   "Funnel-shaped pupil",
+   "Vossius ring",
    "Festooned shaped pupil",
    "Mature senile cataract"
   ],
   "nearEasy": [
-   "Funnel-shaped pupil",
+   "Vossius ring",
    "Festooned shaped pupil",
    "Mature senile cataract"
   ],
