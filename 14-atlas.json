@@ -17,10 +17,9 @@
 }
 ],
 "near": [
-"Cicatricial entropion",
-"Senile Entropion",
 "Senile Ectropion",
-"Trichiasis"
+"Trichiasis",
+"Squamous blepharitis"
 ]
 },
 {
@@ -39,10 +38,9 @@
 "img": "a003.jpg",
 "label": "Purulent Conjunctivitis",
 "near": [
-"Mucopurulent conjunctivitis",
-"Ophthalmia Neonatorum",
 "Angular Conjunctivitis",
-"Viral Conjunctivitis"
+"Viral Conjunctivitis",
+"Giant papillary conjunctivitis"
 ]
 },
 {
@@ -63,10 +61,9 @@
 }
 ],
 "near": [
-"Purulent Conjunctivitis",
-"Mucopurulent conjunctivitis",
 "Viral Conjunctivitis",
-"Angular Conjunctivitis"
+"Angular Conjunctivitis",
+"Giant papillary conjunctivitis"
 ]
 },
 {
@@ -157,7 +154,6 @@
 "img": "a009.jpg",
 "label": "Shield corneal ulcer",
 "near": [
-"Corneal ulcer with a greyish pit",
 "Neuropathic keratopathy",
 "Exposure keratopathy",
 "Keratomalacia"
@@ -203,7 +199,6 @@
 "img": "a012.jpg",
 "label": "Laser peripheral iridotomy",
 "near": [
-"Sector Iridectomy",
 "Primary congenital glaucoma",
 "Irido-dialysis",
 "Rubeosis iridis"
@@ -214,7 +209,6 @@
 "img": "a013.jpg",
 "label": "Sector Iridectomy",
 "near": [
-"Laser peripheral iridotomy",
 "Irido-dialysis",
 "Rubeosis iridis",
 "Heterochromia iridis"
@@ -238,7 +232,6 @@
 }
 ],
 "near": [
-"Panophthalmitis",
 "Shield corneal ulcer",
 "Sympathetic Ophthalmitis",
 "Orbital cellulitis"
@@ -262,10 +255,9 @@
 }
 ],
 "near": [
-"Endophthalmitis",
-"Orbital cellulitis",
 "Shield corneal ulcer",
-"Sympathetic Ophthalmitis"
+"Sympathetic Ophthalmitis",
+"Keratic precipitates"
 ]
 },
 {
@@ -273,7 +265,6 @@
 "img": "a016.jpg",
 "label": "Corneal ulcer with a greyish pit",
 "near": [
-"Shield corneal ulcer",
 "Neuropathic keratopathy",
 "Exposure keratopathy",
 "Keratomalacia"
@@ -284,7 +275,6 @@
 "img": "a017.jpg",
 "label": "Dense Corneal Leucoma",
 "near": [
-"Central Corneal Nebula",
 "Blood Staining of Cornea",
 "Keratomalacia",
 "Pannus with Herbert's pits"
@@ -308,7 +298,6 @@
 }
 ],
 "near": [
-"Exposure keratopathy",
 "Keratomalacia",
 "Shield corneal ulcer",
 "Corneal ulcer with a greyish pit"
@@ -319,7 +308,6 @@
 "img": "a019.jpg",
 "label": "Exposure keratopathy",
 "near": [
-"Neuropathic keratopathy",
 "Keratomalacia",
 "Trichiasis",
 "Symblepharon"
@@ -378,7 +366,6 @@
 "img": "a022.jpg",
 "label": "Central Corneal Nebula",
 "near": [
-"Dense Corneal Leucoma",
 "Pannus with Herbert's pits",
 "Keratomalacia",
 "Blood Staining of Cornea"
@@ -400,7 +387,6 @@
 "img": "a024.jpg",
 "label": "Nodular Scleritis",
 "near": [
-"Diffuse scleritis",
 "Necrotizing scleritis",
 "Scleromalacia perforans",
 "Sympathetic Ophthalmitis"
@@ -426,7 +412,6 @@
 "near": [
 "Nodular Scleritis",
 "Diffuse scleritis",
-"Scleromalacia perforans",
 "Orbital cellulitis"
 ]
 },
@@ -447,7 +432,6 @@
 "label": "Rhegmatogenous retinal detachment",
 "near": [
 "Tractional Retinal Detachment",
-"Retinal breaks & Detachment",
 "Vitreous Hemorrhage",
 "Commotio retinae"
 ]
@@ -505,7 +489,6 @@
 }
 ],
 "near": [
-"Papilledema",
 "Secondary Optic Atrophy",
 "Post-papilloedemic optic atrophy",
 "Central retinal vein occlusion"
@@ -516,7 +499,6 @@
 "img": "a031.jpg",
 "label": "Secondary Optic Atrophy",
 "near": [
-"Post-papilloedemic optic atrophy",
 "Papilledema",
 "Papillitis",
 "Primary congenital glaucoma"
@@ -527,7 +509,6 @@
 "img": "a032.jpg",
 "label": "Papilledema",
 "near": [
-"Papillitis",
 "Post-papilloedemic optic atrophy",
 "Secondary Optic Atrophy",
 "Central retinal vein occlusion"
@@ -549,10 +530,9 @@
 "img": "a034.jpg",
 "label": "Corneal Rupture",
 "near": [
-"Scleral Rupture",
-"Corneal Laceration",
 "Shield corneal ulcer",
-"Apical protrusion of Cornea"
+"Apical protrusion of Cornea",
+"Irido-dialysis"
 ]
 },
 {
@@ -560,10 +540,9 @@
 "img": "a035.jpg",
 "label": "Scleral Rupture",
 "near": [
-"Corneal Rupture",
-"Corneal Laceration",
 "Subconjunctival petechial haemorrhage",
-"Irido-dialysis"
+"Irido-dialysis",
+"Vossius ring"
 ]
 },
 {
@@ -619,7 +598,6 @@
 "img": "a038.jpg",
 "label": "Retinal breaks & Detachment",
 "near": [
-"Rhegmatogenous retinal detachment",
 "Tractional Retinal Detachment",
 "Vitreous Hemorrhage",
 "Commotio retinae"
@@ -630,10 +608,9 @@
 "img": "a039.jpg",
 "label": "Corneal Laceration",
 "near": [
-"Corneal Rupture",
-"Scleral Rupture",
 "Shield corneal ulcer",
-"Symblepharon"
+"Symblepharon",
+"Irido-dialysis"
 ]
 },
 {
@@ -701,7 +678,6 @@
 "label": "Senile Entropion",
 "near": [
 "Cicatricial entropion",
-"Lid entropion",
 "Senile Ectropion",
 "Trichiasis"
 ]
@@ -853,10 +829,9 @@
 }
 ],
 "near": [
-"Purulent Conjunctivitis",
 "Viral Conjunctivitis",
 "Angular Conjunctivitis",
-"Ophthalmia Neonatorum"
+"Giant papillary conjunctivitis"
 ]
 },
 {
@@ -899,7 +874,6 @@
 "img": "a054.jpg",
 "label": "Diffuse scleritis",
 "near": [
-"Nodular Scleritis",
 "Necrotizing scleritis",
 "Scleromalacia perforans",
 "Orbital cellulitis"
@@ -910,7 +884,6 @@
 "img": "a055.jpg",
 "label": "Scleromalacia perforans",
 "near": [
-"Necrotizing scleritis",
 "Nodular Scleritis",
 "Diffuse scleritis",
 "Corneal ulcer with a greyish pit"
@@ -978,7 +951,6 @@
 "img": "a060.jpg",
 "label": "Rubeosis iridis",
 "near": [
-"Rubeosis iridis with neovascular glaucoma",
 "Irido-dialysis",
 "Heterochromia iridis",
 "Keratic precipitates"
@@ -989,7 +961,6 @@
 "img": "a061.jpg",
 "label": "Post-papilloedemic optic atrophy",
 "near": [
-"Secondary Optic Atrophy",
 "Papilledema",
 "Papillitis",
 "Primary congenital glaucoma"
@@ -1000,10 +971,9 @@
 "img": "a062.jpg",
 "label": "Horner's syndrome",
 "near": [
-"Congenital ptosis",
-"Pseudo ptosis",
-"Senile ptosis",
-"Mechanical ptosis"
+"Congenital Esotropia",
+"Epicanthus causing pseudo-convergent squint",
+"Heterochromia iridis"
 ]
 },
 {
@@ -1046,8 +1016,7 @@
 "near": [
 "Senile ptosis",
 "Mechanical ptosis",
-"Pseudo ptosis",
-"Horner's syndrome"
+"Pseudo ptosis"
 ]
 },
 {
@@ -1070,8 +1039,7 @@
 "near": [
 "Congenital ptosis",
 "Mechanical ptosis",
-"Pseudo ptosis",
-"Horner's syndrome"
+"Pseudo ptosis"
 ]
 },
 {
@@ -1092,8 +1060,7 @@
 "near": [
 "Congenital ptosis",
 "Senile ptosis",
-"Mechanical ptosis",
-"Horner's syndrome"
+"Mechanical ptosis"
 ]
 },
 {
@@ -1114,7 +1081,6 @@
 "near": [
 "Trichiasis",
 "Senile Entropion",
-"Lid entropion",
 "Symblepharon"
 ]
 },
@@ -1123,7 +1089,6 @@
 "img": "a072.jpg",
 "label": "Orbital cellulitis",
 "near": [
-"Panophthalmitis",
 "Endophthalmitis",
 "Acute dacryocystitis",
 "Mechanical ptosis"
@@ -1147,10 +1112,9 @@
 }
 ],
 "near": [
-"Endophthalmitis",
-"Orbital cellulitis",
 "Shield corneal ulcer",
-"Sympathetic Ophthalmitis"
+"Sympathetic Ophthalmitis",
+"Keratic precipitates"
 ]
 },
 {
@@ -1171,7 +1135,6 @@
 }
 ],
 "near": [
-"Left leukocoria with retinoblastoma",
 "Senile hypermature cataract",
 "Vitreous Hemorrhage",
 "Retinal breaks & Detachment"
@@ -1182,7 +1145,6 @@
 "img": "a075.jpg",
 "label": "Left leukocoria with retinoblastoma",
 "near": [
-"Left leucocoria",
 "Vitreous Hemorrhage",
 "Senile hypermature cataract",
 "Retinal breaks & Detachment"
