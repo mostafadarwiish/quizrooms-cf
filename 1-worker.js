@@ -435,7 +435,7 @@ export default {
     if (p === '/health') return new Response('ok');
     if (env.ASSETS && /\.(jpg|jpeg|png|webp)$/i.test(p)) return env.ASSETS.fetch(new URL('/' + p.replace(/^\/+/, ''), url));
     if (p === '/api/atlas') {
-      return Response.json({ items: ATLAS, count: ATLAS.length }, { headers: { 'cache-control': 'public, max-age=300' } });
+      return Response.json({ items: ATLAS, count: ATLAS.length }, { headers: { 'cache-control': 'no-store' } });
     }
     if (p === '/api/info') {
       const counts = {};
