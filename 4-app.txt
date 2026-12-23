@@ -509,7 +509,7 @@ function aStep() {
     st.a = idx.indexOf(st.q.a);
     if (st.a < 0) st.a = 0;
   }
-  if (AS.fmt === 'm') {
+  if (AS.fmt === 'm' || !isDx) {
     if (isDx) {
       const near = (cur.it.near || []);
       const nearEasy = (cur.it.nearEasy || []);
