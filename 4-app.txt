@@ -374,7 +374,7 @@ function aUpdateSeen(items) {
   const byChap = {};
   let got = 0, tot = 0;
   list.forEach(it => { const c = it.chap || '-'; const o = byChap[c] = byChap[c] || [0, 0]; o[1]++; tot++; if (seen[it.id]) { o[0]++; got++; } });
-  let html = 'شفت ' + arA(got) + ' من ' + arA(tot) + ' صورة <span class="small muted" style="opacity:.6">v1.9.0</span>';
+  let html = 'شفت ' + arA(got) + ' من ' + arA(tot) + ' صورة';
   const parts = Object.keys(byChap).map(c => A_CHAP_AR[c] ? (A_CHAP_AR[c] + ' ' + arA(byChap[c][0]) + '/' + arA(byChap[c][1])) : null).filter(Boolean);
   if (parts.length) html += '<div class="small muted" style="margin-top:6px">' + parts.join(' · ') + '</div>';
   el.innerHTML = html;
@@ -502,7 +502,12 @@ function aStep() {
     AE('a-q').textContent = AS.fmt === 'm' ? qt[0] : qt[1];
   } else {
     AE('a-q').textContent = st.q.q;
-    st.opts = st.q.opts; st.a = st.q.a;
+    const src = st.q.opts || [];
+    const idx = src.map((_, k) => k);
+    for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = idx[i]; idx[i] = idx[j]; idx[j] = t; }
+    st.opts = idx.map(k => src[k]);
+    st.a = idx.indexOf(st.q.a);
+    if (st.a < 0) st.a = 0;
   }
   if (AS.fmt === 'm') {
     if (isDx) {
