@@ -43,7 +43,7 @@
     <div class="lbl">عدد الأسئلة</div>
     <div class="seg" id="nseg"><button data-v="5">٥</button><button data-v="10" class="on">١٠</button><button data-v="15">١٥</button><button data-v="20">٢٠</button><button data-v="30">٣٠</button></div>
     <div class="lbl">وقت السؤال (ثانية)</div>
-    <div class="seg" id="tseg"><button data-v="10">١٠</button><button data-v="15">١٥</button><button data-v="20" class="on">٢٠</button><button data-v="30">٣٠</button></div>
+    <div class="seg" id="tseg"><button data-v="10">١٠</button><button data-v="15">١٥</button><button data-v="20" class="on">٢٠</button><button data-v="30">٣٠</button><button data-v="0">بدون تايمر</button></div>
     <div class="row2"><button class="btn ghost" data-go="home">رجوع</button><button class="btn big pop-a" id="btn-create-go">إنشاء الغرفة</button></div>
   </section>
 
@@ -63,7 +63,7 @@
         <div class="lbl">المجال</div><div id="cats2" class="cats"></div>
         <div class="lbl">الصعوبة</div><div class="seg" id="diffseg2"><button data-v="e">سهل (متوسط)</button><button data-v="h">صعب جدًا</button></div>
         <div class="lbl">عدد الأسئلة</div><div class="seg" id="nseg2"><button data-v="5">٥</button><button data-v="10">١٠</button><button data-v="15">١٥</button><button data-v="20">٢٠</button><button data-v="30">٣٠</button></div>
-        <div class="lbl">الوقت</div><div class="seg" id="tseg2"><button data-v="10">١٠</button><button data-v="15">١٥</button><button data-v="20">٢٠</button><button data-v="30">٣٠</button></div>
+        <div class="lbl">الوقت</div><div class="seg" id="tseg2"><button data-v="10">١٠</button><button data-v="15">١٥</button><button data-v="20">٢٠</button><button data-v="30">٣٠</button><button data-v="0">بدون تايمر</button></div>
       </details>
       <button class="btn big pop-a" id="btn-start">ابدأ اللعبة</button>
     </div>
@@ -76,8 +76,10 @@
     <div class="gtop"><span id="qnum"></span><span id="ansinfo" class="small"></span><span id="myscore" class="score"></span></div>
     <div class="timer"><i id="tbar"></i><b id="tnum"></b></div>
     <div id="qlec" class="qlec hidden"></div>
+    <div id="qcase" class="qcase hidden" dir="auto"></div>
     <div id="qtext" class="qtext"></div>
     <div id="choices" class="choices"></div>
+    <button class="btn ghost hidden" id="btn-reveal">اظهر الإجابة</button>
     <div id="revealbox" class="hidden">
       <div id="gainmsg" class="gain"></div>
       <ol id="mini" class="mini"></ol>
@@ -134,6 +136,6 @@
 </div>
 <div id="toast" class="toast hidden"></div>
 <script src="app.js"></script>
-  <div id="ver-badge" style="position:fixed;bottom:5px;left:8px;font-size:10px;opacity:.45;pointer-events:none">v1.13.0</div>
+  <div id="ver-badge" style="position:fixed;bottom:5px;left:8px;font-size:10px;opacity:.45;pointer-events:none">v1.14.0</div>
 </body>
 </html>

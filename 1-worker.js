@@ -118,7 +118,7 @@ function pickQuestions(cat, diff, n, subs) {
   return pool.map(q => {
     const correct = q.c[0];
     const ch = shuffle(q.c.slice());
-    return { q: q.q, ch, a: ch.indexOf(correct), lec: q.lec };
+    return { q: q.q, ch, a: ch.indexOf(correct), lec: q.lec, cs: q.cs };
   });
 }
 
@@ -139,9 +139,9 @@ function startQuestion(room) {
   room.answers = new Map();
   for (const p of room.players.values()) p.last = null;
   bcastState(room);
-  bcast(room, { t: 'q', i: room.i, total: room.qs.length, q: q.q, ch: q.ch, lec: q.lec, time: room.time, left: room.time * 1000 });
+  bcast(room, { t: 'q', i: room.i, total: room.qs.length, q: q.q, ch: q.ch, lec: q.lec, cs: q.cs, time: room.time, left: room.time * 1000 });
   clearTimeout(room.timer);
-  room.timer = setTimeout(() => reveal(room), room.time * 1000 + 300);
+  if (room.time > 0) room.timer = setTimeout(() => reveal(room), room.time * 1000 + 300);
 }
 function reveal(room) {
   if (room.state !== 'question') return;
@@ -152,7 +152,7 @@ function reveal(room) {
   for (const p of room.players.values()) {
     const a = room.answers.get(p.id);
     let gain = 0;
-    if (a && a.k === q.a) gain = 500 + Math.round(500 * Math.max(0, 1 - a.ms / (room.time * 1000)));
+    if (a && a.k === q.a) gain = room.time > 0 ? 500 + Math.round(500 * Math.max(0, 1 - a.ms / (room.time * 1000))) : 1000;
     p.score += gain;
     res[p.id] = { k: a ? a.k : -1, gain };
   }
@@ -246,7 +246,7 @@ function onConn(ws) {
         if (rooms.size > 2000) return send(ws, { t: 'err', text: 'السيرفر مزدحم، جرب بعد شوية' });
         const diff = m.diff === 'h' ? 'h' : 'e';
         const n = [5, 10, 15, 20, 30].includes(m.n) ? m.n : 10;
-        const time = m.cat === 'cases' ? (CASE_TIMES.includes(m.time) ? m.time : 120) : ([10, 15, 20, 30].includes(m.time) ? m.time : 20);
+        const time = m.cat === 'cases' ? (CASE_TIMES.includes(m.time) ? m.time : 120) : (m.cat === 'fam' && [0, 10, 15, 20, 30].includes(m.time) ? m.time : ([10, 15, 20, 30].includes(m.time) ? m.time : 20));
         const code = newCode();
         const id = rhex();
         const r = { code, cat: m.cat, subs: m.cat === 'cases' ? (Array.isArray(m.subs) ? m.subs.filter(x => CASE_SPECS.includes(x) || x === 'mix').slice(0, 5) : []) : cleanSubs(m.subs, m.cat === 'fam' ? FSUBS : SUBS), diff, n, time, ctime: m.cat === 'cases' ? time : 120, state: 'lobby', players: new Map(), host: id, qs: [], i: 0, answers: new Map(), chat: [], cases: [], ci: 0, tries: new Map() };
@@ -320,12 +320,17 @@ function onConn(ws) {
         startQuestion(room);
         break;
       }
+      case 'revealnow': {
+        if (!room || room.host !== ws.pid || room.state !== 'question' || room.time > 0) return;
+        reveal(room);
+        break;
+      }
       case 'answer': {
         if (!room || room.state !== 'question' || room.answers.has(ws.pid)) return;
         const q = room.qs[room.i]; const k = m.k | 0;
         if (k < 0 || k >= q.ch.length) return;
         const ms = Date.now() - room.qStart;
-        if (ms > room.time * 1000 + 400) return;
+        if (room.time > 0 && ms > room.time * 1000 + 400) return;
         room.answers.set(ws.pid, { k, ms });
         send(ws, { t: 'ack', k });
         bcast(room, { t: 'answered', count: room.answers.size, id: ws.pid });
@@ -379,7 +384,8 @@ function onConn(ws) {
         if (m.diff === 'e' || m.diff === 'h') room.diff = m.diff;
         if ([5, 10, 15, 20, 30].includes(m.n)) room.n = m.n;
         if (room.cat === 'cases') { if (CASE_TIMES.includes(m.time)) room.ctime = m.time; }
-        else if ([10, 15, 20, 30].includes(m.time)) room.time = m.time;
+        else if (room.cat === 'fam' && [0, 10, 15, 20, 30].includes(m.time)) room.time = m.time;
+        else if (room.cat !== 'fam' && [10, 15, 20, 30].includes(m.time)) room.time = m.time;
         bcastState(room);
         break;
       }
@@ -442,7 +448,7 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (req.headers.get('Upgrade') === 'websocket') {
-      return env.HUB.get(env.HUB.idFromName('main')).fetch(req);
+      return env.HUB.get(env.HUB.idFromName('main3')).fetch(req);
     }
     const p = url.pathname;
     if (p === '/health') return new Response('ok');

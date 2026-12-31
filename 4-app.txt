@@ -44,7 +44,7 @@ function cats(el, key, onPick) {
     if (prev !== b.dataset.v) {
       mySettings.subs = (b.dataset.v === 'med' || b.dataset.v === 'cases' || b.dataset.v === 'fam') ? ['mix'] : [];
       if (b.dataset.v === 'cases' && ![60, 90, 120].includes(+mySettings.time)) mySettings.time = 120;
-      if (b.dataset.v !== 'cases' && ![10, 15, 20, 30].includes(+mySettings.time)) mySettings.time = 20;
+      if (b.dataset.v !== 'cases' && ![10, 15, 20, 30].includes(+mySettings.time) && !(b.dataset.v === 'fam' && +mySettings.time === 0)) mySettings.time = 20;
       cats(el, key, onPick); onPick && onPick(); return;
     }
     mark(); onPick && onPick();
@@ -65,10 +65,10 @@ function cats(el, key, onPick) {
 }
 function seg(id, key, onPick) {
   const el = $(id);
-  const isCase = mySettings.cat === 'cases';
-  const opts = key === 'time' ? (isCase ? [60, 90, 120] : [10, 15, 20, 30]) : null;
+  const isCase = mySettings.cat === 'cases', isFamCat = mySettings.cat === 'fam';
+  const opts = key === 'time' ? (isCase ? [60, 90, 120] : (isFamCat ? [0, 10, 15, 20, 30] : [10, 15, 20, 30])) : null;
   if (opts) {
-    el.innerHTML = opts.map(v => `<button data-v="${v}">${ar(v)}</button>`).join('');
+    el.innerHTML = opts.map(v => `<button data-v="${v}">${v === 0 ? 'بدون تايمر' : ar(v)}</button>`).join('');
     if (!opts.includes(+mySettings[key])) mySettings[key] = isCase ? 120 : 20;
   }
   const mark = () => $$(id + ' button').forEach(b => b.classList.toggle('on', String(mySettings[key]) === b.dataset.v));
@@ -87,6 +87,7 @@ $('#btn-join-go').onclick = () => { const name = needName(); const code = $('#co
 $('#code').addEventListener('keydown', e => { if (e.key === 'Enter') $('#btn-join-go').click(); });
 $('#btn-start').onclick = () => send({ t: 'start', solo: room && room.players.length < 2 && confirm('انت لوحدك في الغرفة. تبدأ للتجربة؟') });
 $('#btn-next').onclick = () => send({ t: 'skip' });
+const rvb = $('#btn-reveal'); if (rvb) rvb.onclick = () => send({ t: 'revealnow' });
 $('#caseform').onsubmit = e => { e.preventDefault(); doGuess(); };
 $('#cguess').addEventListener('input', e => { clearTimeout(sugT); const v = e.target.value; sugT = setTimeout(() => sugFor(v), 350); });
 $('#cguess').addEventListener('input', e => { clearTimeout(dxT); const v = e.target.value; dxT = setTimeout(() => dxFetch(v), 140); });
@@ -259,10 +260,16 @@ function startQ(m) {
   $('#qnum').textContent = `سؤال ${ar(m.i + 1)} من ${ar(m.total)}`;
   $('#ansinfo').textContent = '';
   const lc = $('#qlec'); if (lc) { lc.textContent = m.lec || ''; lc.classList.toggle('hidden', !m.lec); }
+  const cs = $('#qcase');
+  if (cs) { cs.textContent = m.cs || ''; cs.classList.toggle('hidden', !m.cs); cs.dir = /[\u0600-\u06FF]/.test(m.cs || '') ? 'rtl' : 'ltr'; }
   $('#qtext').textContent = m.q; $('#qtext').dir = /[\u0600-\u06FF]/.test(m.q) ? 'rtl' : 'ltr';
   $('#choices').innerHTML = m.ch.map((c, i) => `<button class="ch" data-i="${i}"><i>${LET[i]}</i><span dir="auto">${esc(c)}</span></button>`).join('');
   $$('.ch').forEach(b => { if (+b.dataset.i === myAns) b.classList.add('sel'); if (myAns >= 0) b.disabled = true; b.onclick = () => answer(+b.dataset.i); });
   clearInterval(tick);
+  const noTimer = !(m.time > 0);
+  $('.timer').classList.toggle('hidden', noTimer);
+  const rv = $('#btn-reveal'); if (rv) rv.classList.toggle('hidden', !noTimer || myAns >= 0);
+  if (noTimer) return;
   const total = m.time * 1000, bar = $('#tbar'), num = $('#tnum');
   const end = Date.now() + (m.left || 0);
   const upd = () => { const left = Math.max(0, end - Date.now()); bar.style.width = (left / total * 100) + '%'; bar.classList.toggle('low', left < 5000); num.textContent = ar(Math.ceil(left / 1000)); if (left <= 0) clearInterval(tick); };
