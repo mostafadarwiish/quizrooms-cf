@@ -1,11 +1,10 @@
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-const ICO = {"med": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 3h6v6h6v6h-6v6H9v-6H3V9h6z\"/></svg>", "all": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18\"/></svg>", "science": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3\"/><path d=\"M8 15h8\"/></svg>", "living": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 19c0-8 5-14 15-14 0 10-6 15-14 15\"/><path d=\"M5 19c3-5 6-8 10-10\"/></svg>", "geo": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>", "nature": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 20l6-10 4 6 3-4 5 8z\"/><circle cx=\"17\" cy=\"6\" r=\"2\"/></svg>", "history": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M3 10l9-6 9 6z\"/></svg>", "cases": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3h9l4 4v14H6z\"/><path d=\"M9 11h7M9 15h5M9 7h3\"/></svg>", "fam": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 12h4l2-5 3 10 2-5h5\"/><path d=\"M20 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z\"/></svg>", "art": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a3 3 0 0 0 3-3c0-6-4-11-8-11z\"/><circle cx=\"7.5\" cy=\"11\" r=\"1\"/><circle cx=\"10\" cy=\"7\" r=\"1\"/><circle cx=\"15\" cy=\"7\" r=\"1\"/></svg>"};
-const CATS = [['fam','Family medicine emergency'],['all','كل المجالات'],['science','طب وعلوم'],['living','كائنات حية'],['geo','جغرافيا'],['nature','طبيعة'],['history','تاريخ'],['art','فن وترفيه'],['med','تخصصات طبية'],['cases','حالات (Cases)']];
+const ICO = {"med": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 3h6v6h6v6h-6v6H9v-6H3V9h6z\"/></svg>", "all": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18\"/></svg>", "science": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3\"/><path d=\"M8 15h8\"/></svg>", "living": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 19c0-8 5-14 15-14 0 10-6 15-14 15\"/><path d=\"M5 19c3-5 6-8 10-10\"/></svg>", "geo": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>", "nature": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 20l6-10 4 6 3-4 5 8z\"/><circle cx=\"17\" cy=\"6\" r=\"2\"/></svg>", "history": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M3 10l9-6 9 6z\"/></svg>", "cases": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3h9l4 4v14H6z\"/><path d=\"M9 11h7M9 15h5M9 7h3\"/></svg>", "art": "<svg class=\"ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a3 3 0 0 0 3-3c0-6-4-11-8-11z\"/><circle cx=\"7.5\" cy=\"11\" r=\"1\"/><circle cx=\"10\" cy=\"7\" r=\"1\"/><circle cx=\"15\" cy=\"7\" r=\"1\"/></svg>"};
+const CATS = [['all','كل المجالات'],['science','طب وعلوم'],['living','كائنات حية'],['geo','جغرافيا'],['nature','طبيعة'],['history','تاريخ'],['art','فن وترفيه'],['med','تخصصات طبية'],['cases','حالات (Cases)']];
 const SUBS = [['mix','Mix'],['anatomy','Anatomy'],['physiology','Physiology'],['pathology','Pathology'],['pharmacology','Pharmacology'],['microbiology','Microbiology'],['biochemistry','Biochemistry'],['cardiology','Cardiology'],['neurology','Neurology'],['pediatrics','Pediatrics'],['internal','Internal Medicine'],['surgery','General Surgery'],['obgyn','Obstetrics & Gynecology'],['psychiatry','Psychiatry'],['dermatology','Dermatology'],['orthopedics','Orthopedics'],['ent','ENT (Otolaryngology)'],['radiology','Radiology'],['anesthesia','Anesthesia'],['immunology','Immunology'],['emergency','Emergency Medicine']];
 const CSPECS = [['mix','Mix'],['cardiology','Cardiology'],['neurology','Neurology'],['pediatrics','Pediatrics'],['internal','Internal Medicine'],['surgery','General Surgery'],['obgyn','Obstetrics & Gynecology'],['psychiatry','Psychiatry'],['dermatology','Dermatology'],['orthopedics','Orthopedics'],['ent','ENT'],['radiology','Radiology'],['anesthesia','Anesthesia'],['emergency','Emergency Medicine']];
 const COLORS = ['#ff5c4d','#16c2a3','#ffc83d','#7b5cff','#ff9bb0','#6ec1ff','#ff9f43','#a3e635','#f472b6','#34d399'];
 const LET = ['أ','ب','ج','د','هـ','و','ز'];
-const FSUBS = [['f1','Acute Chest Pain'],['f2','Pulmonary Function Tests'],['f3','Sleep Breathing'],['f4','Health Care System'],['f5','Family Practice'],['f6','Referral & Team Care'],['f7','Screening'],['f8','Special Immunization'],['f9','Quality Improvement'],['f10','Geriatric Community'],['f11','Domestic Violence'],['f12','Medicolegal FGM'],['f13','Intro Geriatrics'],['f14','Atypical Presentation'],['f15','Frailty'],['f16','Urinary Incontinence'],['f17','Dementia & Delirium'],['f18','FGM'],['f19','Menopause'],['f20','Preconception & ANC'],['f21','Abdominal Pain / Weight'],['f22','Headache'],['f23','Limping Child'],['f24','Child Vaccination'],['f25','IMCI'],['f26','Nocturnal Enuresis'],['f27','Growth & Breastfeeding'],['f28','Fever with Rash'],['f29','Polypharmacy'],['f30','Violence in Special Pops'],['f31','Travel Medicine'],['f32','Parasitic Infections'],['f33','Heat-Related Disorders'],['f34','Approach to Fever']];
 let ws, me = null, room = null, curQ = null, myAns = -1, tick = null, unread = 0, chatOpen = false, mySettings = { cat: 'all', subs: ['mix'], diff: 'e', n: 10, time: 20 };
 let curCase = null, myClues = [], myLeft = 5, sugT = null, sugLast = '';
 const nm = $('#name'); nm.value = localStorage.getItem('qname') || '';
@@ -27,12 +26,12 @@ function cats(el, key, onPick) {
   const sid = el.id + '-sub';
   let sub = document.getElementById(sid);
   if (!sub) { sub = document.createElement('div'); sub.id = sid; sub.className = 'subs hidden'; el.insertAdjacentElement('afterend', sub); }
-  const isMed = mySettings[key] === 'med', isCases = mySettings[key] === 'cases', isFam = mySettings[key] === 'fam';
-  const list = isCases ? CSPECS : (isFam ? FSUBS : SUBS);
-  sub.innerHTML = '<div class="lbl">' + (isCases ? 'تخصص الحالات (اختار لحد ٥، أو سيب فاضي = الكل)' : (isFam ? 'المحاضرات (اختار لحد ٥، أو سيب فاضي = الكل)' : 'التخصصات (اختار لحد ٥)')) + ' <span class="subcnt"></span></div><div class="subgrid">' + list.map(x => `<button class="subb" data-v="${x[0]}" dir="ltr">${x[1]}</button>`).join('') + '</div>';
+  const isMed = mySettings[key] === 'med', isCases = mySettings[key] === 'cases';
+  const list = isCases ? CSPECS : SUBS;
+  sub.innerHTML = '<div class="lbl">' + (isCases ? 'تخصص الحالات (اختار لحد ٥، أو سيب فاضي = الكل)' : 'التخصصات (اختار لحد ٥)') + ' <span class="subcnt"></span></div><div class="subgrid">' + list.map(x => `<button class="subb" data-v="${x[0]}" dir="ltr">${x[1]}</button>`).join('') + '</div>';
   const mark = () => {
     $$('#' + el.id + ' .cat').forEach(b => b.classList.toggle('on', b.dataset.v === mySettings[key]));
-    sub.classList.toggle('hidden', !(isMed || isCases || isFam));
+    sub.classList.toggle('hidden', !(isMed || isCases));
     const mine = Array.isArray(mySettings.subs) ? mySettings.subs : [];
     $$('#' + sid + ' .subb').forEach(b => b.classList.toggle('on', mine.includes(b.dataset.v)));
     const cnt = sub.querySelector('.subcnt');
@@ -42,9 +41,9 @@ function cats(el, key, onPick) {
     const b = e.target.closest('.cat'); if (!b) return;
     const prev = mySettings[key]; mySettings[key] = b.dataset.v;
     if (prev !== b.dataset.v) {
-      mySettings.subs = (b.dataset.v === 'med' || b.dataset.v === 'cases' || b.dataset.v === 'fam') ? ['mix'] : [];
+      mySettings.subs = (b.dataset.v === 'med' || b.dataset.v === 'cases') ? ['mix'] : [];
       if (b.dataset.v === 'cases' && ![60, 90, 120].includes(+mySettings.time)) mySettings.time = 120;
-      if (b.dataset.v !== 'cases' && ![10, 15, 20, 30].includes(+mySettings.time) && !(b.dataset.v === 'fam' && +mySettings.time === 0)) mySettings.time = 20;
+      if (b.dataset.v !== 'cases' && ![10, 15, 20, 30].includes(+mySettings.time)) mySettings.time = 20;
       cats(el, key, onPick); onPick && onPick(); return;
     }
     mark(); onPick && onPick();
@@ -65,10 +64,10 @@ function cats(el, key, onPick) {
 }
 function seg(id, key, onPick) {
   const el = $(id);
-  const isCase = mySettings.cat === 'cases', isFamCat = mySettings.cat === 'fam';
-  const opts = key === 'time' ? (isCase ? [60, 90, 120] : (isFamCat ? [0, 10, 15, 20, 30] : [10, 15, 20, 30])) : null;
+  const isCase = mySettings.cat === 'cases';
+  const opts = key === 'time' ? (isCase ? [60, 90, 120] : [10, 15, 20, 30]) : null;
   if (opts) {
-    el.innerHTML = opts.map(v => `<button data-v="${v}">${v === 0 ? 'بدون تايمر' : ar(v)}</button>`).join('');
+    el.innerHTML = opts.map(v => `<button data-v="${v}">${ar(v)}</button>`).join('');
     if (!opts.includes(+mySettings[key])) mySettings[key] = isCase ? 120 : 20;
   }
   const mark = () => $$(id + ' button').forEach(b => b.classList.toggle('on', String(mySettings[key]) === b.dataset.v));
@@ -87,7 +86,6 @@ $('#btn-join-go').onclick = () => { const name = needName(); const code = $('#co
 $('#code').addEventListener('keydown', e => { if (e.key === 'Enter') $('#btn-join-go').click(); });
 $('#btn-start').onclick = () => send({ t: 'start', solo: room && room.players.length < 2 && confirm('انت لوحدك في الغرفة. تبدأ للتجربة؟') });
 $('#btn-next').onclick = () => send({ t: 'skip' });
-const rvb = $('#btn-reveal'); if (rvb) rvb.onclick = () => send({ t: 'revealnow' });
 $('#caseform').onsubmit = e => { e.preventDefault(); doGuess(); };
 $('#cguess').addEventListener('input', e => { clearTimeout(sugT); const v = e.target.value; sugT = setTimeout(() => sugFor(v), 350); });
 $('#cguess').addEventListener('input', e => { clearTimeout(dxT); const v = e.target.value; dxT = setTimeout(() => dxFetch(v), 140); });
@@ -259,17 +257,10 @@ function startQ(m) {
   show('game'); $('#revealbox').classList.add('hidden');
   $('#qnum').textContent = `سؤال ${ar(m.i + 1)} من ${ar(m.total)}`;
   $('#ansinfo').textContent = '';
-  const lc = $('#qlec'); if (lc) { lc.textContent = m.lec || ''; lc.classList.toggle('hidden', !m.lec); }
-  const cs = $('#qcase');
-  if (cs) { cs.textContent = m.cs || ''; cs.classList.toggle('hidden', !m.cs); cs.dir = /[\u0600-\u06FF]/.test(m.cs || '') ? 'rtl' : 'ltr'; }
   $('#qtext').textContent = m.q; $('#qtext').dir = /[\u0600-\u06FF]/.test(m.q) ? 'rtl' : 'ltr';
   $('#choices').innerHTML = m.ch.map((c, i) => `<button class="ch" data-i="${i}"><i>${LET[i]}</i><span dir="auto">${esc(c)}</span></button>`).join('');
   $$('.ch').forEach(b => { if (+b.dataset.i === myAns) b.classList.add('sel'); if (myAns >= 0) b.disabled = true; b.onclick = () => answer(+b.dataset.i); });
   clearInterval(tick);
-  const noTimer = !(m.time > 0);
-  $('.timer').classList.toggle('hidden', noTimer);
-  const rv = $('#btn-reveal'); if (rv) rv.classList.toggle('hidden', !noTimer || myAns >= 0);
-  if (noTimer) return;
   const total = m.time * 1000, bar = $('#tbar'), num = $('#tnum');
   const end = Date.now() + (m.left || 0);
   const upd = () => { const left = Math.max(0, end - Date.now()); bar.style.width = (left / total * 100) + '%'; bar.classList.toggle('low', left < 5000); num.textContent = ar(Math.ceil(left / 1000)); if (left <= 0) clearInterval(tick); };
